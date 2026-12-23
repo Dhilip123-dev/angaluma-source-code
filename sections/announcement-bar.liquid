@@ -31,10 +31,22 @@
       announcement-bar .announcement-slide {
         max-width: 70%;
       }
+      announcement-bar.fs-custom {
+        font-size: calc((var(--font-size) - 1) * 1px);
+      }
+      announcement-bar .countdown-announcementBar {
+        --countdown-text-size: calc((var(--font-size) - 1) * 1px);
+      }
     }
     @media screen and (max-width: 767.98px) {
       announcement-bar .announcement-slide {
         max-width: 95%;
+      }
+      announcement-bar.fs-custom {
+        font-size: max(11px, calc((var(--font-size) - 2) * 1px));
+      }
+      announcement-bar .countdown-announcementBar {
+        --countdown-text-size: max(11px, calc((var(--font-size) - 2) * 1px));
       }
     }
     .announcement-bar-close svg {
