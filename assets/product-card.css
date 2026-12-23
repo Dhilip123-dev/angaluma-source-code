@@ -74,10 +74,10 @@ variant-radios-detail {
   --swatch-width: 3.4rem;
 }
 .price-large .price-regular {
-  font-size: clamp(2.4rem, 3vw, 2.6rem);
+  font-size: clamp(1.8rem, calc(1.8rem + (22 - 18) * var(--responsive-rate)), 2.2rem);
 }
 .price-large .compare-price {
-  font-size: 1.8rem;
+  font-size: 1.5rem;
 }
 review-product.inline-loading {
   margin-top: 2px;
