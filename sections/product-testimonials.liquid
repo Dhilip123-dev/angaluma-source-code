@@ -47,16 +47,240 @@
   --section-pt: {{ section_st.padding_top }}; --section-pb: {{ section_st.padding_bottom }};--col-width: {{ img_width }}%;--rate-color: {{ section_st.rate_color }};
 {%- endcapture -%}
 {%- style -%}
-  .testimonial-product .product-item__inner {
+  {% comment %}
+    Old testimonial product CSS (commented out while product block is hidden)
+    .testimonial-product .product-item__inner {
+    }
+    .testimonial-product .product-item__media--ratio {
+      height: 6rem;
+      border-radius: 50%;
+    }
+    .testimonial-product .product-item__wrapper {
+      align-items: center;
+      --product-item__price-top: 5px;
+      --col-width: 6rem;
+    }
+  {% endcomment %}
+
+  #shopify-section-{{ section.id }} .sec__product-testimonials slide-section.swiper {
+    padding-block: 44px 48px;
   }
-  .testimonial-product .product-item__media--ratio {
-    height: 6rem;
-    border-radius: 50%;
+  #shopify-section-{{ section.id }} .sec__product-testimonials .swiper-wrapper {
+    align-items: stretch;
   }
-  .testimonial-product .product-item__wrapper {
+  #shopify-section-{{ section.id }} .sec__product-testimonials .swiper-slide {
+    height: auto;
+    display: flex;
+    z-index: 1;
+    transition: z-index 0s linear 0.1s;
+  }
+  #shopify-section-{{ section.id }} .sec__product-testimonials .swiper-slide-active {
+    z-index: 3;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card {
+    --tc-radius: 20px;
+    --tc-border: var(--border-color-base, #e5dace);
+    --tc-accent: var(--color-primary, #cb2828);
+    --tc-lines: 3;
+    position: relative;
+    display: flex;
+    flex-direction: column;
     align-items: center;
-    --product-item__price-top: 5px;
-    --col-width: 6rem;
+    text-align: center;
+    width: 100%;
+    height: 100%;
+    padding: 44px 28px 28px;
+    background: var(--color-white, #fff);
+    border: 1px solid var(--tc-border);
+    border-radius: var(--tc-radius);
+    box-shadow: 0 10px 28px rgba(41, 35, 31, 0.06);
+    transform-origin: center center;
+    transition:
+      transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.45s ease,
+      background-color 0.35s ease,
+      box-shadow 0.45s ease,
+      border-color 0.35s ease;
+    overflow: visible;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__badge {
+    position: absolute;
+    inset-block-start: -22px;
+    inset-inline-start: 50%;
+    transform: translateX(-50%);
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8eee6;
+    color: var(--tc-accent);
+    border: 2px solid var(--color-white, #fff);
+    box-shadow: 0 6px 16px rgba(41, 35, 31, 0.1);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 3rem;
+    line-height: 1;
+    padding-top: 10px;
+    user-select: none;
+    pointer-events: none;
+    transition: background-color 0.35s ease, color 0.35s ease, transform 0.35s ease;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__rating {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 16px;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__body {
+    flex: 1 1 auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 18px;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__quote {
+    width: 100%;
+    font-size: 1.5rem;
+    line-height: 1.65;
+    color: var(--color-text, #514943);
+    min-height: calc(1.65em * var(--tc-lines));
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: var(--tc-lines);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    margin: 0;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__quote p {
+    margin: 0;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__quote p + p {
+    margin-top: 0.5em;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__body.is-expanded .testimonial-card__quote {
+    display: block;
+    -webkit-line-clamp: unset;
+    overflow: visible;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__toggle {
+    margin-top: 8px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--tc-accent);
+    font-size: 1.3rem;
+    font-weight: 600;
+    line-height: 1.4;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: opacity 0.2s ease;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__toggle[hidden] {
+    display: none;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__toggle:hover {
+    opacity: 0.75;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__toggle:focus-visible {
+    outline: 2px solid var(--tc-accent);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__divider {
+    width: 36px;
+    height: 2px;
+    border-radius: 99px;
+    background: var(--tc-accent);
+    opacity: 0.35;
+    margin-top: auto;
+    margin-bottom: 14px;
+    transition: width 0.35s ease, opacity 0.35s ease;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__name {
+    font-family: var(--heading-font);
+    font-size: 1.55rem;
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--color-heading, #29231f);
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__verified {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 1.25rem;
+    color: #14854e;
+    line-height: 1.2;
+  }
+  @media screen and (min-width: 1025px) {
+    #shopify-section-{{ section.id }} .testimonial-card {
+      transform: scale(0.88);
+      opacity: 0.62;
+      background: #faf5ef;
+      box-shadow: 0 6px 18px rgba(41, 35, 31, 0.04);
+    }
+    #shopify-section-{{ section.id }} .swiper-slide-active .testimonial-card {
+      transform: scale(1.06);
+      opacity: 1;
+      background: var(--color-white, #fff);
+      border-color: color-mix(in srgb, var(--tc-accent) 32%, var(--tc-border));
+      box-shadow: 0 22px 48px rgba(41, 35, 31, 0.13);
+    }
+    #shopify-section-{{ section.id }} .swiper-slide-active .testimonial-card__badge {
+      background: var(--tc-accent);
+      color: #fff;
+      transform: translateX(-50%) scale(1.08);
+    }
+    #shopify-section-{{ section.id }} .swiper-slide-active .testimonial-card__divider {
+      width: 52px;
+      opacity: 0.85;
+    }
+  }
+  #shopify-section-{{ section.id }} .sec__product-testimonials .swiper-arrow {
+    background: var(--color-white, #fff);
+    border: 1px solid var(--tc-border, #e5dace);
+    box-shadow: 0 6px 16px rgba(41, 35, 31, 0.08);
+    color: var(--color-heading, #29231f);
+  }
+  #shopify-section-{{ section.id }} .sec__product-testimonials .swiper-arrow:hover {
+    background: var(--color-primary, #cb2828);
+    border-color: var(--color-primary, #cb2828);
+    color: #fff;
+  }
+  #shopify-section-{{ section.id }} .sec__product-testimonials .swiper-pagination-bullet-active::before {
+    display: none;
+  }
+  #shopify-section-{{ section.id }} .sec__product-testimonials .swiper-pagination-bullet-active::after {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--color-primary, #cb2828);
+    opacity: 1;
+  }
+  @media screen and (max-width: 767.98px) {
+    #shopify-section-{{ section.id }} .sec__product-testimonials slide-section.swiper {
+      padding-block: 36px 28px;
+    }
+    #shopify-section-{{ section.id }} .testimonial-card {
+      padding: 40px 22px 24px;
+    }
+    #shopify-section-{{ section.id }} .testimonial-card__quote {
+      font-size: 1.4rem;
+      display: block;
+      -webkit-line-clamp: unset;
+      overflow: visible;
+      min-height: 0;
+    }
+    #shopify-section-{{ section.id }} .testimonial-card__toggle {
+      display: none !important;
+    }
   }
 {%- endstyle -%}
 {%- capture style_ratio -%}
@@ -88,7 +312,7 @@
   --aspect-ratio: {{ ratio }};
 {%- endcapture -%}
 <div
-  class="section{% if section_st.padding_top < 30 %} testimonials_design-{{ design }} pt-min{% endif %}{% if section_st.padding_bottom < 30 %} pb-min{% endif %} sec__products-carousel color-{{ color_scheme }} gradient{{ reset_spacing }} {{ tpye }}{% if reveal %} overflow-hidden{% endif %}"
+  class="section{% if section_st.padding_top < 30 %} pt-min{% endif %}{% if section_st.padding_bottom < 30 %} pb-min{% endif %} sec__product-testimonials color-{{ color_scheme }} gradient{{ reset_spacing }} {{ tpye }}{% if reveal %} overflow-hidden{% endif %}"
   style="{{ style | strip | strip_newlines }}"
 >
   <div class="{{ section_width }}">
@@ -145,7 +369,9 @@
       data-autoplay-speed="{{ autorotate_speed }}"
       data-spacing="{{ column_gap }}"
       data-mobile="{{ items_per_row_mobile }}"
+      data-tablet="2"
       data-desktop="{{ items_per_row }}"
+      data-centered-slides="true"
       data-pagination-progressbar="{% if carousel_pagination == 'show_progress_bar' %}true{% else %}false{% endif %}"
       data-free-scroll="{{ data_free_scroll }}"
     >
@@ -157,89 +383,114 @@
           {%- liquid
             assign block_st = block.settings
             assign local_video = block_st.local_video
+            assign author_initial = block_st.author_name | strip | slice: 0 | upcase
           -%}
           <div
             {{ block.shopify_attributes }}
             class="swiper-slide"
           >
-            <div
-              class="motion-item testimonial_wraper {{ rounded }} flex bg-white{% if section_st.framed %} rounded border{% endif %} overflow-hidden{% if img_position == 'right' %} flex-row-reverse{% elsif img_position == 'top' %} flex-column{% elsif img_position == 'bottom' %} flex-column-reverse{% endif %}{% if img_position == 'top' or img_position == 'bottom' %} flex-wrap{% endif %} {{ settings.hover_effect }}"
-              style="--col-gap: 0px;"
-            >
-              {% if section_st.show_image and design == 'default' -%}
-                <div
-                  class="testimonials-author-image hover-effect hidden block-md{% if img_position == 'left' or img_position == 'right' %} col-md-w-custom{% else %} w-full{% endif %} {{ rounded }}"
-                  style="{{ style_ratio | strip | strip_newlines }}"
-                >
-                  {% if local_video != blank %}
-                    {% render 'video-media', video: local_video, defer: true, video_class: 'lazy-video', autoplay: true, poster_width: 600, sizes: '(min-width: 768px) 33vw, 100vw' %}
-                  {% elsif block_st.author_image != blank %}
-                    {%- liquid
-                      assign alt = 'sections.testimonial.alt' | t
-                      if block_st.author_image.alt
-                        assign alt = block_st.author_image.alt | escape
-                      endif
-                    -%}
-                    {% render 'responsive-image',
-                      type: 'other',
-                      container: section_width,
-                      image: block_st.author_image,
-                      image_alt: alt,
-                      colunm: items_per_row,
-                      colunm_mobile: items_per_row_mobile,
-                      padding: column_gap
-                    %}
-                  {% else %}
-                    {% render 'placeholder-render' %}
-                  {% endif %}
-                </div>
-              {% endif %}
-              <div class="testimonial_info flex align-center align-seft-center{% if img_position == 'left'  and section_st.show_image and design == "default" %} col-md-remaining{% elsif img_position == 'right' and section_st.show_image and design == "default" %} col-md-remaining{% else %} w-full{% endif %}">
-                <div class=" {% if design != "default" %} text-center {% endif %} pt-25 pb-30{% if section_st.framed %} px-30{% elsif section_st.framed == blank and img_position == 'left'%} px-30{% elsif section_st.framed == blank and img_position == 'right'%} px-30{% endif %} w-full">
-                  <div class="testimonials-rating mb-2 relative">
-                    <div class="relative inline-flex">
-                      <svg width="78" height="14" fill="none">
-                        <use href="#icon-rate-grey"></use>
-                      </svg>
-                      <div class="absolute inset-0 z-1 rate-color inline-flex gap-custom" style="--gap: 2">
-                        {%- for i in (1..block_st.author_rating) -%}
-                          <svg width="14" height="14" fill="none" class="rate-color">
-                            <use href="#icon-rate"></use>
-                          </svg>
-                        {%- endfor -%}
-                      </div>
-                    </div>
-                  </div>
-                  <div class="testimonials-group {% if design != "default" %} justify-center {% endif %} flex flex-wrap gap-10">
-                    <span class="heading-style">
-                      {{ block_st.author_name }}
-                    </span>
-                    {% if show_verified_buyer -%}
-                      <span class="dark-grey flex gap-5 align-center fs-small">
-                        <svg width="10" height="8" viewBox="0 0 10 8" fill="none">
-                          <use href="#icon-tick"></use>
+            <article class="motion-item testimonial-card">
+              <span class="testimonial-card__badge" aria-hidden="true">&ldquo;</span>
+
+              <div class="testimonial-card__rating">
+                <div class="testimonials-rating relative">
+                  <div class="relative inline-flex">
+                    <svg width="78" height="14" fill="none">
+                      <use href="#icon-rate-grey"></use>
+                    </svg>
+                    <div class="absolute inset-0 z-1 rate-color inline-flex gap-custom" style="--gap: 2">
+                      {%- for i in (1..block_st.author_rating) -%}
+                        <svg width="14" height="14" fill="none" class="rate-color">
+                          <use href="#icon-rate"></use>
                         </svg>
-                        <i>{{- 'sections.testimonial.verified_buyer' | t -}}</i>
-                      </span>
-                    {%- endif %}
-                  </div>
-                  <div class="testimonials-quote my-15 mx-0 rich__text-m0">
-                    {{ block_st.author_text }}
-                  </div>
-                  <div class="testimonial-product {% if design == "default" %} border-top {% endif %} {% if section_st.show_image and design == "default" %} pt-30 mt-22{% else %} pt-20 mt-12{% endif %}">
-                    {% render 'product-item',
-                      card_product: block_st.select_product,
-                      template_enable_price: true,
-                      custom_widths: '240, 120, 60',
-                      type: 'list',
-                      sizes: '60px',
-                      direction: direction,
-                      lazy_product: false
-                    %}
+                      {%- endfor -%}
+                    </div>
                   </div>
                 </div>
               </div>
-            </div>
+
+              <div class="testimonial-card__body" data-testimonial-body>
+                <div class="testimonial-card__quote rich__text-m0" data-testimonial-quote>
+                  {{ block_st.author_text }}
+                </div>
+                <button
+                  type="button"
+                  class="testimonial-card__toggle"
+                  data-testimonial-toggle
+                  aria-expanded="false"
+                  hidden
+                >
+                  See more
+                </button>
+              </div>
+
+              <span class="testimonial-card__divider" aria-hidden="true"></span>
+
+              <div class="testimonial-card__footer">
+                <span class="testimonial-card__name">{{ block_st.author_name }}</span>
+                {% if show_verified_buyer -%}
+                  <span class="testimonial-card__verified">
+                    <svg width="10" height="8" viewBox="0 0 10 8" fill="none">
+                      <use href="#icon-tick"></use>
+                    </svg>
+                    {{- 'sections.testimonial.verified_buyer' | t -}}
+                  </span>
+                {%- endif %}
+              </div>
+
+              {% comment %}
+                Old testimonial layout (author image + product image/title/price) commented out — not needed for now.
+                <div
+                  class="motion-item testimonial_wraper {{ rounded }} flex bg-white{% if section_st.framed %} rounded border{% endif %} overflow-hidden{% if img_position == 'right' %} flex-row-reverse{% elsif img_position == 'top' %} flex-column{% elsif img_position == 'bottom' %} flex-column-reverse{% endif %}{% if img_position == 'top' or img_position == 'bottom' %} flex-wrap{% endif %} {{ settings.hover_effect }}"
+                  style="--col-gap: 0px;"
+                >
+                  {% if section_st.show_image and design == 'default' -%}
+                    <div
+                      class="testimonials-author-image hover-effect hidden block-md{% if img_position == 'left' or img_position == 'right' %} col-md-w-custom{% else %} w-full{% endif %} {{ rounded }}"
+                      style="{{ style_ratio | strip | strip_newlines }}"
+                    >
+                      {% if local_video != blank %}
+                        {% render 'video-media', video: local_video, defer: true, video_class: 'lazy-video', autoplay: true, poster_width: 600, sizes: '(min-width: 768px) 33vw, 100vw' %}
+                      {% elsif block_st.author_image != blank %}
+                        {%- liquid
+                          assign alt = 'sections.testimonial.alt' | t
+                          if block_st.author_image.alt
+                            assign alt = block_st.author_image.alt | escape
+                          endif
+                        -%}
+                        {% render 'responsive-image',
+                          type: 'other',
+                          container: section_width,
+                          image: block_st.author_image,
+                          image_alt: alt,
+                          colunm: items_per_row,
+                          colunm_mobile: items_per_row_mobile,
+                          padding: column_gap
+                        %}
+                      {% else %}
+                        {% render 'placeholder-render' %}
+                      {% endif %}
+                    </div>
+                  {% endif %}
+                  <div class="testimonial_info flex align-center align-seft-center{% if img_position == 'left'  and section_st.show_image and design == "default" %} col-md-remaining{% elsif img_position == 'right' and section_st.show_image and design == "default" %} col-md-remaining{% else %} w-full{% endif %}">
+                    <div class=" {% if design != "default" %} text-center {% endif %} pt-25 pb-30{% if section_st.framed %} px-30{% elsif section_st.framed == blank and img_position == 'left'%} px-30{% elsif section_st.framed == blank and img_position == 'right'%} px-30{% endif %} w-full">
+                      ...
+                      <div class="testimonial-product {% if design == "default" %} border-top {% endif %} {% if section_st.show_image and design == "default" %} pt-30 mt-22{% else %} pt-20 mt-12{% endif %}">
+                        {% render 'product-item',
+                          card_product: block_st.select_product,
+                          template_enable_price: true,
+                          custom_widths: '240, 120, 60',
+                          type: 'list',
+                          sizes: '60px',
+                          direction: direction,
+                          lazy_product: false
+                        %}
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              {% endcomment %}
+            </article>
           </div>
         {%- endfor -%}
       </div>
@@ -261,6 +512,78 @@
     {% endif %}
   </div>
 </div>
+<script>
+  (function () {
+    const sectionId = 'shopify-section-{{ section.id }}';
+    function getSection() {
+      return document.getElementById(sectionId);
+    }
+    function updateTestimonialToggles() {
+      const root = getSection();
+      if (!root) return;
+      root.querySelectorAll('[data-testimonial-body]').forEach((body) => {
+        const quote = body.querySelector('[data-testimonial-quote]');
+        const toggle = body.querySelector('[data-testimonial-toggle]');
+        if (!quote || !toggle) return;
+        if (body.classList.contains('is-expanded')) {
+          toggle.hidden = false;
+          return;
+        }
+        const isOverflowing = quote.scrollHeight > quote.clientHeight + 1;
+        toggle.hidden = !isOverflowing;
+      });
+    }
+    function initTestimonialSection() {
+      const root = getSection();
+      if (!root || root.dataset.testimonialInit === 'true') return;
+      root.dataset.testimonialInit = 'true';
+
+      root.addEventListener('click', (event) => {
+        const toggle = event.target.closest('[data-testimonial-toggle]');
+        if (!toggle || !root.contains(toggle)) return;
+        const body = toggle.closest('[data-testimonial-body]');
+        if (!body) return;
+        const expanded = body.classList.toggle('is-expanded');
+        toggle.setAttribute('aria-expanded', String(expanded));
+        toggle.textContent = expanded ? 'See less' : 'See more';
+        const slideSection = root.querySelector('slide-section');
+        if (slideSection && slideSection.swiper && typeof slideSection.swiper.update === 'function') {
+          slideSection.swiper.update();
+        }
+      });
+
+      updateTestimonialToggles();
+      if (document.fonts && document.fonts.ready) {
+        document.fonts.ready.then(updateTestimonialToggles);
+      }
+
+      const wrapper = root.querySelector('.swiper-wrapper');
+      if (wrapper && 'MutationObserver' in window) {
+        const observer = new MutationObserver(() => {
+          requestAnimationFrame(updateTestimonialToggles);
+        });
+        observer.observe(wrapper, { childList: true });
+      }
+    }
+
+    let resizeTimer;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(updateTestimonialToggles, 150);
+    });
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initTestimonialSection);
+    } else {
+      initTestimonialSection();
+    }
+    document.addEventListener('shopify:section:load', (event) => {
+      if (event.detail && event.detail.sectionId === '{{ section.id }}') {
+        initTestimonialSection();
+      }
+    });
+  })();
+</script>
 {% schema %}
 {
   "name": "t:sections.testimonials_product.name",

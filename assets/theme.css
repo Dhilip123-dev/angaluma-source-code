@@ -1371,8 +1371,7 @@ body .swiper-button-prev.swiper-button-disabled {
   transition: opacity 0.5s ease-in;
   width: max-content;
 }
-/* testimonial products style */
-
+/* testimonial products style (commented out while old design is replaced)
 .testimonials_design-morden .testimonial_wraper {
   border: 0;
 }
@@ -1400,6 +1399,7 @@ body .swiper-button-prev.swiper-button-disabled {
     font-size: 2.4rem;
   }
 }
+*/
 /* testimonial style */
 .testimonials_morden slide-section {
   width: 1030px;
