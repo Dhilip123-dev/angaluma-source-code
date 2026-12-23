@@ -125,31 +125,37 @@ body {
 
 :where(h1, .h1),
 .h1-size {
-  --size: clamp(3.6rem,
-      calc(3.6rem + (40 - 36) * var(--responsive-rate)),
-      4rem);
+  --size: clamp(2.6rem,
+      calc(2.6rem + (36 - 26) * var(--responsive-rate)),
+      3.6rem);
 }
 
 :where(h2, .h2) {
-  --size: clamp(3rem, calc(3rem + (36 - 30) * var(--responsive-rate)), 3.6rem);
+  --size: clamp(2.4rem, calc(2.4rem + (32 - 24) * var(--responsive-rate)), 3.2rem);
 }
 
 :where(h3, .h3) {
-  --size: clamp(2.8rem,
-      calc(2.8rem + (30 - 28) * var(--responsive-rate)),
-      3rem);
+  --size: clamp(2rem,
+      calc(2rem + (26 - 20) * var(--responsive-rate)),
+      2.6rem);
 }
 
 :where(h4, .h4) {
-  --size: 2.4rem;
+  --size: clamp(1.8rem,
+      calc(1.8rem + (22 - 18) * var(--responsive-rate)),
+      2.2rem);
 }
 
 :where(h5, .h5) {
-  --size: 1.8rem;
+  --size: clamp(1.6rem,
+      calc(1.6rem + (18 - 16) * var(--responsive-rate)),
+      1.8rem);
 }
 
 :where(h6, .h6) {
-  --size: 1.6rem;
+  --size: clamp(1.4rem,
+      calc(1.4rem + (16 - 14) * var(--responsive-rate)),
+      1.6rem);
 }
 
 :where(img) {
