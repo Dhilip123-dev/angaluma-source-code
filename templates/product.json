@@ -1,0 +1,428 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "breadcrumb",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "next_prev": true
+      }
+    },
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "badges_RwfTMp": {
+          "type": "_product-badges",
+          "settings": {},
+          "blocks": {}
+        },
+        "title_G6tU8U": {
+          "type": "_product-title",
+          "settings": {
+            "show_vendor": true
+          },
+          "blocks": {}
+        },
+        "review_and_sold_AAbJC9": {
+          "type": "_product-review-sold",
+          "settings": {
+            "show_review": true,
+            "show_sold_products": true,
+            "sold": "8,10,12,15,17,22",
+            "hours": "10,12,15,16,18,20,24"
+          },
+          "blocks": {}
+        },
+        "price_VJ4N8m": {
+          "type": "_product-price",
+          "settings": {},
+          "blocks": {}
+        },
+        "short_description_9BGxVm": {
+          "type": "_product-short-description",
+          "settings": {
+            "excerpt_length": 200
+          },
+          "blocks": {}
+        },
+        "delivery_return_iJHeMD": {
+          "type": "_product-delivery-return",
+          "settings": {
+            "delivery_design": "vertical",
+            "delivery_content_icon": "truck",
+            "delivery_content": "<p>Estimate delivery times:<strong> 3-5 days International.</strong></p>",
+            "discount_content_icon": "discount",
+            "discount_content": "<p>Use code \"<strong>WELCOME15</strong>\" for discount 15% on your first order.</p>",
+            "return_content_icon": "free_shipping",
+            "return_content": "<p>Free shipping & returns: <strong>On all orders over $150.</strong></p>"
+          },
+          "blocks": {}
+        },
+        "live_view_rzDP6G": {
+          "type": "_product-live-view",
+          "settings": {
+            "min_number": 10,
+            "max_number": 40,
+            "interval_time": 10,
+            "content": "[count] peoples are viewing this right now"
+          },
+          "blocks": {}
+        },
+        "countdown_timer_QB4Ydn": {
+          "type": "_product-countdown-timer",
+          "settings": {
+            "timer_style": "default",
+            "content": "🔥 Hurry Up! Sale ends in:"
+          },
+          "blocks": {}
+        },
+        "variant_picker_tcCihG": {
+          "type": "_product-variant-picker",
+          "settings": {
+            "variant_type": "swatches",
+            "show_size_guide": "page",
+            "size_guide_label": "Size guide",
+            "size_guide_page": "size-guide"
+          },
+          "blocks": {}
+        },
+        "product_addons_YRaprz": {
+          "type": "_product-addons",
+          "settings": {
+            "show_compare_color": true,
+            "show_ask_question": true,
+            "show_share": true
+          },
+          "blocks": {}
+        },
+        "stock_countdown_JNK9zi": {
+          "type": "_product-stock-countdown",
+          "settings": {
+            "message": "Hurry up! Only [count] items left in stock",
+            "stock_items": 30
+          },
+          "blocks": {}
+        },
+        "buy_buttons_LcQGtR": {
+          "type": "_product-buy-buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true,
+            "show_wishlist": true,
+            "show_compare": true
+          },
+          "blocks": {}
+        },
+        "model_size_XM7z6E": {
+          "type": "_product-modal-size",
+          "settings": {},
+          "blocks": {}
+        },
+        "pickup_availability_cyVydQ": {
+          "type": "_product-pickup-availability",
+          "settings": {},
+          "blocks": {}
+        },
+        "product_grouped_6epkNf": {
+          "type": "_product-grouped",
+          "settings": {
+            "heading": ""
+          },
+          "blocks": {}
+        },
+        "more_colors_3zmxGq": {
+          "type": "_product-more-colors",
+          "settings": {
+            "heading": "",
+            "image_width": 40
+          },
+          "blocks": {}
+        },
+        "product_meta_kiKPhW": {
+          "type": "_product-meta",
+          "settings": {
+            "show_barcode": false,
+            "show_sku": true,
+            "show_available": true,
+            "show_tags": false,
+            "show_type": true,
+            "show_collections": true
+          },
+          "blocks": {}
+        },
+        "trust_badge_qKXhpg": {
+          "type": "_product-trust-badge",
+          "settings": {
+            "message": "Guarantee Safe Checkout:",
+            "trust_badge_image": "shopify://shop_images/payment.png",
+            "image_width": 340
+          },
+          "blocks": {}
+        },
+        "collapsible_row_m3g6f8": {
+          "type": "_product-collapsible-row",
+          "settings": {
+            "heading": "Description",
+            "content": "",
+            "use_product_description": true,
+            "open": false
+          },
+          "blocks": {}
+        },
+        "collapsible_row_eLaQpR": {
+          "type": "_product-collapsible-row",
+          "settings": {
+            "heading": "Shipping and Returns",
+            "content": "<p>We offer fast and reliable shipping for all our clothing items. Orders are processed within <strong>1-2 business days</strong> and shipped via standard delivery, which typically takes 3-5 business days.</p><p>Express shipping options are also available at checkout for an additional fee, ensuring your fashion essentials arrive even sooner. Enjoy <strong>free shipping</strong> on orders<strong> over $150</strong>. For any questions regarding your order, please contact our customer service team for assistance.</p>",
+            "use_product_description": false,
+            "open": false
+          },
+          "blocks": {}
+        },
+        "collapsible_row_DA4FUC": {
+          "type": "_product-collapsible-row",
+          "settings": {
+            "heading": "Return Policies",
+            "content": "<p>Provided the conditions in our refund policy have been met, refunds will be processed using the original form of payment. You can return an item purchased online by posting it to us. Please contact customer service for return address. Please note that delivery costs will be excluded from the refund unless goods are returned in accordance with your statutory rights (e.g. they are faulty or not as ordered).</p><ul><li>The items with the original receipt are returned within 30 days of purchase. </li><li>Items must be in the original condition as purchased with all labels/tickets attached.</li></ul><p>Provided the conditions in our refund policy have been met, refunds will be processed using the original form of payment. You can return an item purchased online by posting it to us. Please contact customer service for return address. Please note that delivery costs will be excluded from the refund unless goods are returned in accordance with your statutory rights (e.g. they are faulty or not as ordered).</p>",
+            "use_product_description": false,
+            "open": false
+          },
+          "blocks": {}
+        },
+        "complementary_products_Wip9YG": {
+          "type": "_product-complementary-products",
+          "settings": {
+            "heading": "Pairs well with",
+            "product_list_limit": 10,
+            "products_per_page": 3,
+            "show_navigation": false,
+            "show_pagination": true,
+            "enable_quick_add": false
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "badges_RwfTMp",
+        "title_G6tU8U",
+        "review_and_sold_AAbJC9",
+        "price_VJ4N8m",
+        "short_description_9BGxVm",
+        "delivery_return_iJHeMD",
+        "live_view_rzDP6G",
+        "countdown_timer_QB4Ydn",
+        "variant_picker_tcCihG",
+        "product_addons_YRaprz",
+        "stock_countdown_JNK9zi",
+        "buy_buttons_LcQGtR",
+        "model_size_XM7z6E",
+        "pickup_availability_cyVydQ",
+        "product_grouped_6epkNf",
+        "more_colors_3zmxGq",
+        "product_meta_kiKPhW",
+        "trust_badge_qKXhpg",
+        "collapsible_row_m3g6f8",
+        "collapsible_row_eLaQpR",
+        "collapsible_row_DA4FUC",
+        "complementary_products_Wip9YG"
+      ],
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "enable_sticky_content_on_desktop": true,
+        "enable_skeleton_loading": false,
+        "desktop_media_width": 50,
+        "desktop_layout": "thumbnail_left",
+        "image_zoom": "open_lightbox",
+        "enable_video_looping": true,
+        "enable_video_autoplay": true,
+        "enable_frequently_bought_together": true,
+        "enable_on_desktop": true,
+        "enable_on_mobile": true,
+        "mobile_options": "hidden_thumbnail",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "product-set": {
+      "type": "product-set",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "Combination Styles",
+        "description": "",
+        "header_size": "medium",
+        "header_alignment": "left",
+        "items_per_row": 2,
+        "column_gap": 30,
+        "show_arrow": false,
+        "carousel_pagination": "show_dots",
+        "infinite": false,
+        "autoplay": true,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 1,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "divider_E3r6ih": {
+      "type": "divider",
+      "settings": {
+        "section_width": "full_width",
+        "border_height": 1,
+        "border_color": "#ebebeb",
+        "reset_spacing": true
+      }
+    },
+    "scrolling_text_b38KNQ": {
+      "type": "scrolling-text",
+      "blocks": {
+        "scrolling_text_dEP8jr": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Free returns within 30 days"
+          }
+        },
+        "scrolling_text_bPAypi": {
+          "type": "scrolling_text",
+          "settings": {
+            "content": "Unlimited delivery for only $175"
+          }
+        }
+      },
+      "block_order": [
+        "scrolling_text_dEP8jr",
+        "scrolling_text_bPAypi"
+      ],
+      "custom_css": [],
+      "settings": {
+        "section_width": "full_width",
+        "color_scheme": "scheme-c78bfb21-5aff-497b-be68-98f01962f564",
+        "direction": "left",
+        "icon_between_item": "star",
+        "icon_width": 20,
+        "speed": 10,
+        "space_between_text": 65,
+        "font_size": 20,
+        "font_weight": "subheading_weight",
+        "uppercase": false,
+        "use_heading_font": false,
+        "padding_top": 30,
+        "padding_bottom": 30,
+        "reset_spacing": true
+      }
+    },
+    "divider_8KXwgr": {
+      "type": "divider",
+      "settings": {
+        "section_width": "full_width",
+        "border_height": 1,
+        "border_color": "#ebebeb",
+        "reset_spacing": false
+      }
+    },
+    "1716793714ce89e457": {
+      "type": "apps",
+      "blocks": {
+        "judge_me_reviews_review_widget_KFVR47": {
+          "type": "shopify://apps/judge-me-reviews/blocks/review_widget/61ccd3b1-a9f2-4160-9fe9-4fec8413e5d8",
+          "settings": {
+            "review_data": "sample_data",
+            "max_width": 1200,
+            "show_shop_reviews": false,
+            "empty_state": "empty_widget"
+          }
+        }
+      },
+      "block_order": [
+        "judge_me_reviews_review_widget_KFVR47"
+      ],
+      "settings": {}
+    },
+    "divider_TKLM6L": {
+      "type": "divider",
+      "settings": {
+        "section_width": "container",
+        "border_height": 1,
+        "border_color": "#ebebeb",
+        "reset_spacing": false
+      }
+    },
+    "related_products": {
+      "type": "related-products",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "People Also Bought",
+        "description": "Here’s some of our most similar products people are buying. Click to discover trending style.",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "items_to_show": 4,
+        "items_per_row": 4,
+        "column_gap": 30,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    },
+    "divider_HtLXd3": {
+      "type": "divider",
+      "settings": {
+        "section_width": "container",
+        "border_height": 1,
+        "border_color": "#ebebeb",
+        "reset_spacing": false
+      }
+    },
+    "products_recently_viewed_GdCNUL": {
+      "type": "products-recently-viewed",
+      "settings": {
+        "section_width": "container",
+        "color_scheme": "",
+        "heading": "Recently Viewed",
+        "description": "Explore your recently viewed items, blending quality and style for a refined living experience.",
+        "header_size": "medium",
+        "header_alignment": "center",
+        "items_to_show": 8,
+        "items_per_row": 4,
+        "column_gap": 30,
+        "show_arrow": true,
+        "carousel_pagination": "show_dots_on_mobile",
+        "infinite": false,
+        "autoplay": false,
+        "autorotate_speed": 5,
+        "reveal": false,
+        "items_per_row_mobile": 2,
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "reset_spacing": false
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main",
+    "product-set",
+    "divider_E3r6ih",
+    "scrolling_text_b38KNQ",
+    "divider_8KXwgr",
+    "1716793714ce89e457",
+    "divider_TKLM6L",
+    "related_products",
+    "divider_HtLXd3",
+    "products_recently_viewed_GdCNUL"
+  ]
+}

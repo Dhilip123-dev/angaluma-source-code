@@ -1,0 +1,34 @@
+{%- comment -%}
+  Label of an active filter chip, with the value swatch when the filter is a swatch filter.
+  Accepts:
+  - filter: {Object} filter
+  - filter_value: {Object} active filter_value
+{%- endcomment -%}
+{%- liquid
+  assign color_options = 'Color'
+  if settings.color_swatch_trigger != blank
+    assign color_options = settings.color_swatch_trigger | split: ','
+  endif
+  assign legacy_color = false
+  if color_options contains filter.label
+    assign legacy_color = true
+  endif
+  assign show_swatch = legacy_color
+  assign filter_swatch_count = filter.values | map: 'swatch' | compact | size
+  if filter.presentation == 'swatch' or filter.presentation == 'image' or filter_swatch_count > 0
+    assign show_swatch = true
+  endif
+-%}
+{%- capture chip_swatch -%}
+  {%- if show_swatch -%}
+    {%- render 'facet-swatch', value: filter_value, legacy_color: legacy_color, class: 'facet-swatch--chip' -%}
+  {%- endif -%}
+{%- endcapture -%}
+{%- if chip_swatch != blank -%}
+  <span class="inline-flex align-center gap-10">
+    {{- chip_swatch -}}
+    <span class="uppercase-first-letter">{{ filter_value.label | escape }}</span>
+  </span>
+{%- else -%}
+  {{- filter_value.label | escape -}}
+{%- endif -%}

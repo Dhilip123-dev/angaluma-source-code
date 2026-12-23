@@ -1,0 +1,161 @@
+{%- liquid
+  assign show_search_price = settings.show_search_price
+  assign result_queries = predictive_search.resources.queries
+  assign result_products = predictive_search.resources.products
+  assign result_collections = predictive_search.resources.collections
+  assign result_pages = predictive_search.resources.pages
+  assign result_articles = predictive_search.resources.articles
+  assign results_total = result_queries.size | plus: result_products.size | plus: result_collections.size | plus: result_pages.size | plus: result_articles.size
+  assign raw_terms = predictive_search.terms
+-%}
+{%- if predictive_search.performed -%}
+  <div data-predictive-results>
+    {%- comment -%} `t` escapes the terms once; JS reads textContent, so quotes are never shown as entities. {%- endcomment -%}
+    <span hidden data-predictive-announcement>
+      {{- 'general.search.results_with_count' | t: count: results_total, terms: raw_terms -}}
+    </span>
+    <ul
+      id="predictive-search-results"
+      role="listbox"
+      aria-label="{{ 'templates.search.title' | t | escape }}"
+      {% if results_total == 0 %}
+        hidden
+      {% endif %}
+    >
+      {%- if result_queries.size > 0 -%}
+        <li role="presentation">
+          <div role="group" aria-labelledby="predictive-search-heading-queries">
+            <div role="presentation" id="predictive-search-heading-queries">
+              {{ 'templates.search.suggestions' | t }}
+            </div>
+            {%- for query in result_queries -%}
+              <a
+                id="predictive-option-query-{{ forloop.index }}"
+                role="option"
+                aria-selected="false"
+                tabindex="-1"
+                data-predictive-option
+                href="{{ query.url | escape }}"
+              >
+                <span>{{ query.styled_text }}</span>
+              </a>
+            {%- endfor -%}
+          </div>
+        </li>
+      {%- endif -%}
+      {%- if result_products.size > 0 -%}
+        <li role="presentation">
+          <div role="group" aria-labelledby="predictive-search-heading-products">
+            <div role="presentation" id="predictive-search-heading-products">
+              {{ 'templates.search.products' | t }}
+            </div>
+            {%- for product in result_products -%}
+              <a
+                id="predictive-option-product-{{ forloop.index }}"
+                role="option"
+                aria-selected="false"
+                tabindex="-1"
+                data-predictive-option
+                href="{{ product.url | escape }}"
+              >
+                <span role="presentation">
+                  {%- if product.featured_image -%}
+                    {%- assign thumb_height = 160 | divided_by: product.featured_image.aspect_ratio | round -%}
+                    {{
+                      product.featured_image
+                      | image_url: width: 160
+                      | image_tag:
+                        alt: '',
+                        loading: 'lazy',
+                        widths: '80, 120, 160',
+                        sizes: '80px',
+                        width: 160,
+                        height: thumb_height
+                    }}
+                  {%- endif -%}
+                  <span>{{ product.title | escape }}</span>
+                  {%- if show_search_price -%}
+                    <span>{{ product.price | money }}</span>
+                  {%- endif -%}
+                </span>
+              </a>
+            {%- endfor -%}
+          </div>
+        </li>
+      {%- endif -%}
+      {%- if result_collections.size > 0 -%}
+        <li role="presentation">
+          <div role="group" aria-labelledby="predictive-search-heading-collections">
+            <div role="presentation" id="predictive-search-heading-collections">
+              {{ 'products.product.collections' | t }}
+            </div>
+            {%- for collection in result_collections -%}
+              <a
+                id="predictive-option-collection-{{ forloop.index }}"
+                role="option"
+                aria-selected="false"
+                tabindex="-1"
+                data-predictive-option
+                href="{{ collection.url | escape }}"
+              >
+                <span>{{ collection.title | escape }}</span>
+              </a>
+            {%- endfor -%}
+          </div>
+        </li>
+      {%- endif -%}
+      {%- if result_pages.size > 0 -%}
+        <li role="presentation">
+          <div role="group" aria-labelledby="predictive-search-heading-pages">
+            <div role="presentation" id="predictive-search-heading-pages">
+              {{ 'templates.search.pages' | t }}
+            </div>
+            {%- for page in result_pages -%}
+              <a
+                id="predictive-option-page-{{ forloop.index }}"
+                role="option"
+                aria-selected="false"
+                tabindex="-1"
+                data-predictive-option
+                href="{{ page.url | escape }}"
+              >
+                <span>{{ page.title | escape }}</span>
+              </a>
+            {%- endfor -%}
+          </div>
+        </li>
+      {%- endif -%}
+      {%- if result_articles.size > 0 -%}
+        <li role="presentation">
+          <div role="group" aria-labelledby="predictive-search-heading-articles">
+            <div role="presentation" id="predictive-search-heading-articles">
+              {{ 'templates.search.article' | t }}
+            </div>
+            {%- for article in result_articles -%}
+              <a
+                id="predictive-option-article-{{ forloop.index }}"
+                role="option"
+                aria-selected="false"
+                tabindex="-1"
+                data-predictive-option
+                href="{{ article.url | escape }}"
+              >
+                <span>{{ article.title | escape }}</span>
+              </a>
+            {%- endfor -%}
+          </div>
+        </li>
+      {%- endif -%}
+    </ul>
+    {%- if results_total == 0 -%}
+      <p>{{ 'templates.search.no_results' | t: terms: raw_terms }}</p>
+    {%- endif -%}
+    {%- comment -%} JS rewrites href with the search form's own fields, so both give the same results. {%- endcomment -%}
+    <a
+      data-predictive-view-all
+      href="{{ routes.search_url }}?q={{ raw_terms | url_encode }}"
+    >
+      {{ 'general.search.view_all' | t }}
+    </a>
+  </div>
+{%- endif -%}

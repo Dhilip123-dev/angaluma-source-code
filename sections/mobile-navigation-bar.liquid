@@ -1,0 +1,255 @@
+{% liquid
+  assign section_st = section.settings
+  assign show_account = section_st.show_account
+  assign account_open_as = settings.open_as | default: 'show_popup_login'
+  assign show_account_popup = false
+  assign account_menu = settings.customer_account_menu | default: 'customer-account-main-menu'
+  if show_account
+    if account_open_as == 'show_popup_login'
+      if shop.customer_accounts_enabled
+        assign show_account_popup = true
+      endif
+    endif
+  endif
+%}
+{% capture account_icon %}
+  <svg width="20" height="20" fill="none">
+    <g fill="currentColor"><path d="M18.887 17.699a10.285 10.285 0 0 0-3.768-3.704 10.353 10.353 0 0 0-10.24 0 10.285 10.285 0 0 0-3.768 3.704.87.87 0 0 0 .075.962c.073.09.164.165.268.217a.881.881 0 0 0 .44.114.829.829 0 0 0 .754-.42 8.515 8.515 0 0 1 3.12-3.068 8.572 8.572 0 0 1 8.48 0 8.514 8.514 0 0 1 3.12 3.068.878.878 0 0 0 1.195.315.808.808 0 0 0 .404-.516.869.869 0 0 0-.08-.672ZM10 11.803c1.416 0 2.775-.56 3.784-1.56 1.01-1.001 1.59-2.362 1.617-3.79a5.476 5.476 0 0 0-1.582-3.854 5.375 5.375 0 0 0-3.818-1.596 5.375 5.375 0 0 0-3.819 1.596 5.476 5.476 0 0 0-1.581 3.854 5.474 5.474 0 0 0 1.616 3.79A5.374 5.374 0 0 0 10 11.802Zm-3.6-5.35c0-.964.38-1.888 1.055-2.57a3.583 3.583 0 0 1 2.546-1.063c.955 0 1.87.382 2.545 1.064a3.65 3.65 0 0 1 1.055 2.569 3.65 3.65 0 0 1-1.055 2.569 3.583 3.583 0 0 1-2.545 1.064c-.955 0-1.87-.383-2.546-1.064a3.65 3.65 0 0 1-1.054-2.57Z"/></g>
+  </svg>
+{% endcapture %}
+{% if show_account_popup %}
+  {{ 'header-account-popup.css' | asset_url | stylesheet_tag }}
+  <script src="{{ 'header-account-popup.js' | asset_url }}" defer="defer"></script>
+{% endif %}
+{%- capture style -%}
+--number: {{ section.blocks.size }};
+{%- endcapture -%}
+{% if section.blocks.size > 0 %}
+  <mobile-navigation-bar
+    class="mobile-navigation-bar transition flex invisible algin-center hidden-md fixed bottom-0 inset-x-0 z-10 bg-white shadow px-15 py-13 color-default show"
+    style="{{ style | strip | strip_newlines }}"
+  >
+    {% for block in section.blocks %}
+      {% case block.type %}
+        {% when 'homepage' %}
+          <a
+            href="{{ routes.root_url }}"
+            id="homepage-icon-bubble"
+            class="no-underline lh-normal inline-flex content-center flex-column text-center heading-color px-5{% if request.path == "/" %} active{% endif %}"
+            aria-label="{{ 'mobile_navbar.homepage' | t }}"
+          >
+            <svg width="20" height="20" fill="none">
+              <path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M10 15.001v-2.5M8.392 2.353 2.617 6.977c-.65.517-1.066 1.609-.924 2.425L2.8 16.035c.2 1.183 1.333 2.141 2.533 2.141h9.332c1.192 0 2.333-.966 2.533-2.141l1.108-6.633c.134-.816-.283-1.908-.924-2.425l-5.775-4.616c-.891-.716-2.333-.716-3.216-.008Z"/>
+            </svg>
+            <span class="block fs-small heading-style">
+              {{- 'mobile_navbar.homepage' | t -}}
+            </span>
+          </a>
+        {% when 'shop' %}
+          <a
+            href="{{ collections.all.url }}"
+            class="no-underline lh-normal inline-flex content-center flex-column text-center heading-color px-5{% if request.path == "/collections/all" %} active{% endif %}"
+            aria-label="{{ 'mobile_navbar.shop' | t }}"
+          >
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none">
+              <g stroke="CURRENTCOLOR" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"><path d="M2.508 9.352v3.742c0 3.741 1.5 5.241 5.242 5.241h4.492c3.741 0 5.241-1.5 5.241-5.241V9.352"/><path d="M10 10.002c1.525 0 2.65-1.242 2.5-2.767l-.55-5.566H8.058L7.5 7.235c-.15 1.525.975 2.767 2.5 2.767Z"/><path d="M15.258 10.002c1.684 0 2.917-1.367 2.75-3.042l-.233-2.291c-.3-2.167-1.133-3-3.317-3h-2.541L12.5 7.51c.142 1.375 1.383 2.492 2.758 2.492ZM4.7 10.002c1.375 0 2.617-1.117 2.75-2.492l.183-1.841.4-4H5.492c-2.184 0-3.017.833-3.317 3L1.95 6.96c-.167 1.675 1.067 3.042 2.75 3.042ZM10 14.169c-1.392 0-2.083.691-2.083 2.083v2.083h4.166v-2.083c0-1.392-.691-2.083-2.083-2.083Z"/></g>
+            </svg>
+            <span class="block fs-small heading-style">{{ 'mobile_navbar.shop' | t }}</span>
+          </a>
+        {% when 'account' %}
+          {% if show_account %}
+            {% if show_account_popup %}
+              <div class="header-account-popup mobile-navigation-account mobile_icon inline-flex flex-column justify-center heading-color gap-3{% if request.path == "/account/login" or request.path == "/account" %} active{% endif %}">
+                <shopify-account menu="{{ account_menu }}" data-account-popup-layout="mobile-sheet">
+                  <span
+                    slot="signed-out-avatar"
+                    class="header-account-popup__avatar no-underline lh-normal inline-flex content-center flex-column text-center heading-color px-5"
+                    aria-hidden="true"
+                  >
+                    {{ account_icon }}
+                    <span class="block fs-small heading-style">{{ 'customer.account_fallback' | t }}</span>
+                  </span>
+                  <span
+                    slot="signed-in-avatar"
+                    class="header-account-popup__avatar no-underline lh-normal inline-flex content-center flex-column text-center heading-color px-5"
+                    aria-hidden="true"
+                  >
+                    {{ account_icon }}
+                    <span class="block fs-small heading-style">{{ 'customer.account_fallback' | t }}</span>
+                  </span>
+                </shopify-account>
+              </div>
+            {% else %}
+              <a
+                href="{%- if customer -%}{{ routes.account_url }}{%- else -%}{{ routes.account_login_url }}{%- endif -%}"
+                class="no-underline lh-normal inline-flex content-center flex-column text-center heading-color px-5 gap-3{% if request.path == "/account/login" or request.path == "/account" %} active{% endif %}"
+                aria-label="{{ 'customer.account_fallback' | t }}"
+              >
+                {{ account_icon }}
+                <span class="block fs-small heading-style">
+                  {{ 'customer.account_fallback' | t }}
+                </span>
+              </a>
+            {% endif %}
+          {% endif %}
+        {% when 'cart' %}
+          <a
+            id="cart-icon-bubble-mobile"
+            href="{{ routes.cart_url }}"
+            class="no-underline lh-normal inline-flex content-center flex-column text-center heading-color{% if request.path == "/cart" %} active{% endif %}"
+            aria-label="{{ 'mobile_navbar.cart' | t }}"
+          >
+            <span class="relative inline-flex">
+              <svg width="20" height="20" fill="none">
+                <path fill="currentColor" d="m16.102 4.278-1.2-1.649H6.098L4.898 4.278h11.204Zm2.23.307v.019h.018c.038.077.069.153.094.23a.56.56 0 0 1 .056.25v11.462c0 .333-.069.652-.206.959-.125.294-.294.55-.506.767-.212.23-.468.409-.768.536a2.233 2.233 0 0 1-.918.192H4.898c-.324 0-.637-.07-.937-.21a2.402 2.402 0 0 1-.749-.518 2.312 2.312 0 0 1-.525-.767 2.518 2.518 0 0 1-.187-.959V5.083a1.112 1.112 0 0 1 .075-.345l.038-.077a.3.3 0 0 0 .056-.076l2.398-3.26a.706.706 0 0 1 .28-.23A.71.71 0 0 1 5.705 1h9.592a.71.71 0 0 1 .356.096.706.706 0 0 1 .281.23l2.398 3.259ZM4.111 5.907v10.64c0 .102.018.204.056.306a.747.747 0 0 0 .43.44c.1.04.2.058.3.058h11.204a.74.74 0 0 0 .3-.057.748.748 0 0 0 .43-.44.887.887 0 0 0 .057-.308V5.907H4.11Zm8.786 2.454a.79.79 0 0 1 .225-.575.784.784 0 0 1 .58-.25c.213 0 .394.084.544.25a.758.758 0 0 1 .244.575c0 .562-.106 1.093-.319 1.591-.2.498-.48.933-.843 1.304-.362.37-.787.664-1.274.881a3.977 3.977 0 0 1-1.555.307c-.55 0-1.068-.102-1.555-.307A4.096 4.096 0 0 1 6.81 9.952c-.2-.498-.3-1.029-.3-1.591a.79.79 0 0 1 .225-.575.764.764 0 0 1 .562-.25c.225 0 .413.084.562.25a.758.758 0 0 1 .244.575c0 .345.062.665.187.958.125.294.3.55.525.767a2.259 2.259 0 0 0 1.686.729 2.258 2.258 0 0 0 1.686-.728c.225-.218.4-.474.525-.768.125-.293.187-.613.187-.958Z"/>
+              </svg>
+              {%- if cart != empty -%}
+                <span class="absolute lh-1 cart-count h-count inline-flex align-center justify-content-center rounded-50 overflow-hidden fs-10">
+                  {%- if cart.item_count < 100 -%}
+                    {{ cart.item_count }}
+                  {%- else -%}
+                    ~
+                  {% endif %}
+                  <span class="visually-hidden">{{ 'sections.header.cart_count' | t: count: cart.item_count }}</span>
+                </span>
+              {%- else -%}
+                <span class="absolute lh-1 cart-count h-count inline-flex align-center justify-content-center rounded-50 overflow-hidden fs-10">
+                  <span aria-hidden="true">0</span>
+                </span>
+              {% endif %}
+            </span>
+            <span class="block fs-small heading-style">{{ 'mobile_navbar.cart' | t }}</span>
+          </a>
+        {% when 'wishlist' %}
+          <a
+            id="wishlist-icon-bubble-mobile"
+            href="/pages/wishlist"
+            class="wishlist-icon-bubble no-underline lh-normal inline-flex content-center flex-column text-center heading-color"
+            aria-label="{{ 'mobile_navbar.wishlist' | t }}"
+          >
+            <span class="relative inline-flex">
+              <svg width="22" height="20" fill="none">
+                <path fill="currentColor" d="M19.389 2.646C18.35 1.589 16.977 1 15.549 1s-2.801.589-3.84 1.646L11 3.375l-.71-.73C9.256 1.583 7.878.993 6.448 1 5.019.993 3.644 1.583 2.61 2.646a5.496 5.496 0 0 0-1.19 1.82A5.847 5.847 0 0 0 1 6.647c0 .75.143 1.493.42 2.182a5.497 5.497 0 0 0 1.191 1.82l7.828 8.11c.077.072.163.132.256.178a.77.77 0 0 0 .61 0c.093-.046.18-.106.256-.178l7.828-8.11a5.497 5.497 0 0 0 1.19-1.82c.278-.689.421-1.431.421-2.182 0-.75-.143-1.493-.42-2.18a5.497 5.497 0 0 0-1.191-1.821Zm0 3.984a4.149 4.149 0 0 1-.285 1.531c-.19.485-.469.923-.82 1.287L11 17.008l-7.275-7.56a3.883 3.883 0 0 1-.836-1.283 4.129 4.129 0 0 1 0-3.071c.194-.485.479-.922.836-1.283.732-.755 1.709-1.173 2.722-1.165 1.018-.009 2 .409 2.738 1.165l1.254 1.307c.077.072.163.132.256.178a.77.77 0 0 0 .61 0c.093-.046.18-.106.256-.178l1.262-1.307c.732-.755 1.709-1.173 2.722-1.165 1.018-.009 2 .409 2.738 1.165.355.363.637.8.83 1.285.193.484.293 1.006.292 1.534h-.016Z"/>
+              </svg>
+              <span class="absolute lh-1 wishlist-count h-count inline-flex align-center justify-content-center rounded-50 overflow-hidden fs-10">
+                0
+              </span>
+            </span>
+            <span class="block fs-small heading-style">
+              {{- 'mobile_navbar.wishlist' | t -}}
+            </span>
+          </a>
+        {% when 'currency' %}
+          <div class="lang__currency-on-nav mobile-navigation__currency lh-normal inline-flex content-center flex-column text-center heading-color">
+            {%- render 'country-switcher', type: 'mobile-navigation' -%}
+          </div>
+        {% when 'language' %}
+          <div class="lang__currency-on-nav mobile-navigation__currency lh-normal inline-flex content-center flex-column text-center heading-color">
+            {% render 'language-switcher', type: 'mobile-navigation' %}
+          </div>
+      {% endcase %}
+    {% endfor %}
+  </mobile-navigation-bar>
+{% endif %}
+{% schema %}
+{
+  "name": "t:sections.mobile-navigation-bar.name",
+  "tag": "section",
+  "limit": 1,
+  "enabled_on": {
+    "groups": ["custom.overlay"]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "t:sections.mobile-navigation-bar.info"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_account",
+      "label": "t:sections.mobile-navigation-bar.settings.show_account",
+      "default": true
+    }
+  ],
+  "blocks": [
+    {
+      "type": "homepage",
+      "name": "t:sections.mobile-navigation-bar.blocks.homepage",
+      "limit": 1,
+      "settings": []
+    },
+    {
+      "type": "shop",
+      "name": "t:sections.mobile-navigation-bar.blocks.shop",
+      "limit": 1,
+      "settings": []
+    },
+    {
+      "type": "account",
+      "name": "t:sections.mobile-navigation-bar.blocks.account",
+      "limit": 1,
+      "settings": []
+    },
+    {
+      "type": "cart",
+      "name": "t:sections.mobile-navigation-bar.blocks.cart",
+      "limit": 1,
+      "settings": []
+    },
+    {
+      "type": "wishlist",
+      "name": "t:sections.mobile-navigation-bar.blocks.wishlist",
+      "limit": 1,
+      "settings": []
+    },
+    {
+      "type": "currency",
+      "name": "t:sections.mobile-navigation-bar.blocks.currency",
+      "limit": 1,
+      "settings": []
+    },
+    {
+      "type": "language",
+      "name": "t:sections.mobile-navigation-bar.blocks.language",
+      "limit": 1,
+      "settings": []
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:sections.mobile-navigation-bar.name",
+      "category": "t:categories.layout",
+      "blocks": [
+        {
+          "type": "homepage"
+        },
+        {
+          "type": "shop"
+        },
+        {
+          "type": "account"
+        },
+        {
+          "type": "wishlist"
+        },
+        {
+          "type": "cart"
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}
+{% comment %}
+
+This file has been rewritten to preserve the original behavior.
+
+---
+Changes:
+- from: "{%- render 'country-switcher' | type: 'mobile-navigation' -%}"
+  to: "{%- render 'country-switcher', type: 'mobile-navigation' -%}"
+  position: 10929..10989
+- from: "{% render 'language-switcher' | type: 'mobile-navigation' %}"
+  to: "{% render 'language-switcher', type: 'mobile-navigation' %}"
+  position: 11198..11257
+{% endcomment %}

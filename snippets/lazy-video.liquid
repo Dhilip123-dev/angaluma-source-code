@@ -1,0 +1,21 @@
+{% comment %}
+  Preserve Shopify video sources without exposing them to the preload scanner.
+  Sources are attached by themeLazyVideo within 200px of the viewport.
+  Accepts: video, poster (URL), autoplay, controls, class.
+{% endcomment %}
+<video
+  class="lazy-video {{ class }}"
+  preload="none"
+  playsinline
+  muted
+  loop
+  {% if poster != blank %}poster="{{ poster }}"{% endif %}
+  {% if autoplay %}autoplay{% endif %}
+  {% if controls %}controls{% endif %}
+>
+  {% for source in video.sources %}
+    {% if source.format == 'mp4' %}
+      <source data-src="{{ source.url }}" type="{{ source.mime_type }}">
+    {% endif %}
+  {% endfor %}
+</video>

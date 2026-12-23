@@ -1,0 +1,4901 @@
+{
+  "settings_schema": {
+    "purchase_code": {
+      "name": "پرچیز کوڈ",
+      "info": "محفوظ کریں بٹن پر کلک کرنا نہ بھولیں!",
+      "how_to_get": {
+        "content": "[میرا پرچیز کوڈ کہاں ہے؟](https://help.market.envato.com/hc/en-us/articles/202822600-Where-Is-My-Purchase-Code-)"
+      },
+      "buy_now": {
+        "content": "[Glozin لائسنس خریدیں!](xx)"
+      },
+      "purchase_code_action": {
+        "label": "پرچیز ایکشن",
+        "active": {
+          "label": "پرچیز کوڈ فعال کریں"
+        },
+        "remove": {
+          "label": "پرچیز کوڈ ہٹائیں"
+        }
+      }
+    },
+    "logo_favicon": {
+      "name": "لوگو اور فیویکن",
+      "settings": {
+        "favicon": {
+          "label": "فیویکن"
+        },
+        "favicon_image": {
+          "label": "فیویکن تصویر",
+          "info": "32 x 32px .png تجویز کردہ"
+        },
+        "logo": {
+          "label": "لوگو",
+          "info": "Leave blank to use the logo from Settings > Brand.",
+          "logo_on_transparent": {
+            "label": "شفاف ہیڈر پر لوگو"
+          }
+        },
+        "logo_width": {
+          "label": "لوگو کی چوڑائی",
+          "desktop": {
+            "label": "ڈیسک ٹاپ"
+          },
+          "mobile": {
+            "label": "موبائل"
+          }
+        }
+      }
+    },
+    "layout": {
+      "name": "لے آؤٹ",
+      "settings": {
+        "page_width": {
+          "label": "صفحے کی چوڑائی"
+        },
+        "fluid_container_width": {
+          "label": "فلوئیڈ کنٹینر کی چوڑائی",
+          "info": "فلوئیڈ کنٹینر سائٹ کی ڈیفالٹ چوڑائی سے بڑی چوڑائی فراہم کرتا ہے۔"
+        },
+        "site_style": {
+          "label": "سائٹ کا انداز",
+          "enable_rounded": {
+            "label": "گول کونوں کا انداز فعال کریں"
+          },
+          "rounded_corner": {
+            "label": "گول کونے"
+          }
+        },
+        "rtl": {
+          "label": "تمام زبانوں کے لیے دائیں سے بائیں لے آؤٹ",
+          "info": "یہ صرف اس وقت لاگو ہوتا ہے جب نیچے زبان کوڈ کی فہرست خالی ہو۔ عربی، عبرانی، اردو اور فہرست میں موجود کوڈ ہمیشہ دائیں سے بائیں لے آؤٹ استعمال کرتے ہیں۔",
+          "language_rtl": {
+            "label": "دائیں سے بائیں والی مزید زبانوں کے کوڈ",
+            "info": "عربی، عبرانی، اردو اور دائیں سے بائیں لکھی جانے والی دوسری زبانیں پہلے سے دائیں سے بائیں لے آؤٹ استعمال کرتی ہیں۔ مزید ISO زبان کوڈ کوما سے الگ کر کے شامل کریں، مثال کے طور پر: fa,ku,ps"
+          }
+        }
+      }
+    },
+    "section": {
+      "name": "سیکشن",
+      "settings": {
+        "spacing_desktop": {
+          "label": "ڈیسک ٹاپ پر سیکشنز کے درمیان فاصلہ"
+        },
+        "space_mobile": {
+          "label": "موبائل پر سیکشنز کے درمیان فاصلہ"
+        }
+      }
+    },
+    "typography": {
+      "name": "ٹائپوگرافی",
+      "settings": {
+        "font_type": {
+          "label": "فونٹ کی قسم"
+        },
+        "font_source": {
+          "label": "فونٹ باڈی",
+          "shopify": {
+            "label": "Shopify"
+          },
+          "google": {
+            "label": "Google"
+          },
+          "default_font": {
+            "label": "ڈیفالٹ فونٹ"
+          }
+        },
+        "font_shopify": {
+          "label": "Shopify فونٹ"
+        },
+        "font_google": {
+          "heading": "Google فونٹ",
+          "label": "Google فونٹ کا نام",
+          "info": "[Google فونٹس حاصل کریں](https://fonts.google.com/)",
+          "embed_font": "فونٹ کا ایمبیڈ کوڈ"
+        },
+        "font_size": {
+          "label": "فونٹ سائز"
+        },
+        "font_size_scale": {
+          "label": "فونٹ سائز اسکیل"
+        },
+        "font_weight": {
+          "label": "فونٹ ویٹ"
+        },
+        "subheading_font_weight": {
+          "label": "ذیلی سرخی کا ویٹ"
+        },
+        "text_transform": {
+          "label": "متن کی تبدیلی",
+          "unset": {
+            "label": "غیر مقرر"
+          },
+          "capitalize": {
+            "label": "پہلا حرف بڑا"
+          },
+          "uppercase": {
+            "label": "تمام بڑے حروف"
+          }
+        },
+        "letter_spacing": {
+          "label": "حروف کا فاصلہ",
+          "negative": {
+            "label": "منفی"
+          },
+          "unset": {
+            "label": "غیر مقرر"
+          },
+          "small": {
+            "label": "چھوٹا"
+          },
+          "medium": {
+            "label": "درمیانہ"
+          },
+          "large": {
+            "label": "بڑا"
+          }
+        },
+        "font": {
+          "label": "فونٹ"
+        },
+        "body_font": {
+          "label": "باڈی فونٹ"
+        },
+        "heading_font": {
+          "label": "سرخی کا فونٹ"
+        },
+        "body": {
+          "label": "باڈی"
+        },
+        "heading": {
+          "label": "سرخی"
+        },
+        "menu": {
+          "label": "مینیو",
+          "menu_font": {
+            "label": "پہلی سطح کا فونٹ"
+          }
+        },
+        "button": {
+          "label": "بٹن"
+        }
+      }
+    },
+    "colors": {
+      "name": "رنگ",
+      "settings": {
+        "header": {
+          "button_primary": "بنیادی بٹن",
+          "button_outline": "آؤٹ لائن بٹن",
+          "button_link": "بٹن لنک",
+          "mobile_browser": "موبائل براؤزر کے لیے رنگ",
+          "background": "پس منظر",
+          "general": "عمومی"
+        },
+        "background_gradient": {
+          "label": "پس منظر گریڈینٹ",
+          "info": "کوئی رنگ منتخب نہیں کیا گیا پس منظر گریڈینٹ جہاں ممکن ہو پس منظر کی جگہ لے گا۔"
+        },
+        "primary_color": {
+          "label": "بنیادی"
+        },
+        "text_color": {
+          "label": "متن کا رنگ"
+        },
+        "heading_color": {
+          "label": "سرخی"
+        },
+        "border_color": {
+          "label": "بارڈر"
+        },
+        "solid": {
+          "label": "ٹھوس"
+        },
+        "hover_color": {
+          "label": "ہوور رنگ"
+        },
+        "hover_background": {
+          "label": "ہوور پس منظر"
+        },
+        "hover_background_gradient": {
+          "label": "ہوور پس منظر گریڈینٹ"
+        },
+        "Content_color": {
+          "label": "مواد کا پس منظر"
+        }
+      }
+    },
+    "browser_tab_notifications": {
+      "name": "براؤزر ٹیب اطلاعات",
+      "settings": {
+        "notification_info": "اپنا اصل صفحے کا عنوان استعمال کرنے کے لیے خالی چھوڑیں",
+        "enable_browser_tab_notifications": {
+          "label": "فعال کریں"
+        },
+        "first_notification": {
+          "label": "پہلی اطلاع"
+        },
+        "secondary_notification": {
+          "label": "دوسری اطلاع"
+        }
+      }
+    },
+    "badges": {
+      "name": "بیجز",
+      "settings": {
+        "rounded_corner": {
+          "label": "گول کونہ"
+        },
+        "color": {
+          "label": "رنگ"
+        },
+        "background_color": {
+          "label": "پس منظر کا رنگ"
+        },
+        "sale": {
+          "label": "سیل",
+          "show_sale": "سیل بیج دکھائیں",
+          "sale_badge_addons": {
+            "label": "سیل بیج ایڈ آنز",
+            "option_1": "سیل متن",
+            "option_2": "فیصد (%) کے حساب سے",
+            "option_3": "قیمت ($) کے حساب سے"
+          },
+          "sale_badge_type": {
+            "label": "سیل بیج کی قسم",
+            "badges": {
+              "label": "بیجز"
+            },
+            "none": {
+              "label": "کوئی نہیں"
+            },
+            "scrolling": {
+              "label": "اسکرولنگ",
+              "info": "سیل بیج کو خودکار اسکرول سے سیل والی اشیاء نمایاں کریں۔ [مزید جانیں](#)"
+            },
+            "countdown": {
+              "label": "الٹی گنتی"
+            }
+          },
+          "badge_show_as": {
+            "label": "بیج بطور دکھائیں",
+            "text": {
+              "label": "سیل کا متن"
+            },
+            "percent": {
+              "label": "فیصد"
+            },
+            "savings_amount": {
+              "label": "بچت کی رقم"
+            }
+          },
+          "scrolling_text": {
+            "label": "اسکرولنگ متن",
+            "info": "* [percent_sale] متغیر کا نام ہے جو خودکار طور پر تبدیل ہو جائے گا، آپ ضرورت کے مطابق اس کی جگہ تبدیل کر سکتے ہیں"
+          },
+          "countdown_style": {
+            "label": "انداز",
+            "normal": {
+              "label": "عام"
+            },
+            "hight_light": {
+              "label": "نمایاں"
+            }
+          }
+        },
+        "new": {
+          "label": "نیا",
+          "show_new": {
+            "label": "نیا دکھائیں"
+          },
+          "new_badge_display_period": {
+            "label": "نئے بیج کی نمائش کی مدت",
+            "info": "منتخب کریں کہ مصنوعات کو تیار ہونے کے دن سے کب تک 'نیا' لیبل کیا جائے"
+          }
+        },
+        "pre_order": {
+          "label": "پیشگی آرڈر",
+          "show_pre_order": {
+            "label": "پیشگی آرڈر دکھائیں"
+          }
+        },
+        "sold_out": {
+          "label": "اسٹاک ختم",
+          "show_sold_out": {
+            "label": "اسٹاک ختم دکھائیں"
+          }
+        },
+        "custom_badge": {
+          "label": "حسب ضرورت بیج",
+          "info": "دیکھنے کے لیے دستاویز پر عمل کریں [حسب ضرورت بیج ترتیب دینے کا طریقہ](https://blueskytechco.gitbook.io/glimo-shopify/get-started/import-data/create-required-metafield#id-8.-custom-product-badge)"
+        }
+      }
+    },
+    "product_card": {
+      "name": "مصنوعات کے کارڈز",
+      "settings": {
+        "style": {
+          "label": "انداز",
+          "standard": {
+            "label": "معیاری"
+          },
+          "card": {
+            "label": "کارڈ"
+          }
+        },
+        "truncate_product_title": {
+          "label": "مصنوعات کا عنوان مختصر کریں",
+          "option_1": "کوئی نہیں",
+          "option_2": "ایک سطر",
+          "option_3": "دو سطریں",
+          "option_4": "تین سطریں",
+          "info": "منتخب کریں کہ مصنوعات کے عنوانات کے لیے متن کی کتنی سطریں دکھائی جائیں اور کٹے ہوئے الفاظ کی جگہ نقطوں (...) سے لی جائے گی۔"
+        },
+        "product_actions": {
+          "label": "مصنوعات کی کارروائیاں",
+          "show_quick_view": {
+            "label": "فوری جائزہ دکھائیں"
+          },
+          "show_add_cart": {
+            "label": "کارٹ میں شامل کریں دکھائیں"
+          },
+          "show_wishlist": {
+            "label": "خواہش کی فہرست میں شامل کریں دکھائیں"
+          },
+          "show_compare": {
+            "label": "موازنہ میں شامل کریں دکھائیں"
+          },
+          "show_variant": {
+            "label": "رنگ کے نمونے دکھائیں"
+          },
+          "show_quantity": {
+            "label": "مقدار کا خانہ دکھائیں"
+          }
+        },
+        "product_info": {
+          "label": "مصنوعات کی معلومات",
+          "alignment": {
+            "label": "ترتیب",
+            "left": {
+              "label": "بائیں"
+            },
+            "center": {
+              "label": "مرکز"
+            },
+            "right": {
+              "label": "دائیں"
+            }
+          },
+          "product_name_text_transform": {
+            "label": "متن کی تبدیلی",
+            "unset": {
+              "label": "غیر مقرر"
+            },
+            "capitalize": {
+              "label": "پہلا حرف بڑا"
+            },
+            "uppercase": {
+              "label": "تمام بڑے حروف"
+            }
+          },
+          "product_size": {
+            "label": "عنوان کا سائز"
+          },
+          "price_size": {
+            "label": "قیمت کا سائز"
+          },
+          "show_vendor": {
+            "label": "فروش کنندہ دکھائیں"
+          },
+          "show_short_description": {
+            "label": "مختصر تفصیل دکھائیں"
+          },
+          "show_rate": {
+            "label": "درجہ بندی دکھائیں",
+            "info": "درجہ بندی دکھانے کے لیے، مصنوعات کی درجہ بندی والی ایپ شامل کریں۔ [مزید جانیں](https://help.shopify.com/manual/online-store/themes/theme-structure/theme-features#featured-collection-show-product-rating)"
+          },
+          "rate_color": {
+            "label": "درجہ بندی کا رنگ"
+          }
+        },
+        "product_image": {
+          "label": "مصنوعات کی تصویر",
+          "show_secondary_image": {
+            "label": "ثانوی تصویر دکھائیں"
+          },
+          "product_image_ratio": {
+            "label": "تصویر کا تناسب",
+            "adapt": {
+              "label": "تصویر کے مطابق"
+            },
+            "square": {
+              "label": "مربع (1:1)"
+            },
+            "portrait": {
+              "label": "عمودی (3:4)"
+            },
+            "landscape": {
+              "label": "افقی (4:3)"
+            },
+            "custom": {
+              "label": "حسب ضرورت"
+            },
+            "custom_ratio": {
+              "label": "حسب ضرورت تناسب",
+              "info": "مثال: 2:3"
+            }
+          }
+        },
+        "catalog_mode": {
+          "label": "کیٹلاگ موڈ",
+          "enable_catalog_mode": {
+            "label": "کیٹلاگ موڈ فعال کریں"
+          },
+          "hidden_price": {
+            "label": "قیمت چھپائیں"
+          }
+        },
+        "show_action_on_mobile": {
+          "label": "موبائل پر مصنوعات کی کارروائیاں دکھائیں"
+        },
+        "size_trigger": {
+          "label": "سائز ٹرگر",
+          "info": "سائز آپشن کا نام بتائیں۔ کوما سے الگ کریں۔ مثلاً Size, Taglia"
+        }
+      }
+    },
+    "color_swatches": {
+      "name": "رنگ کے نمونے",
+      "settings": {
+        "enable_color_swatches": {
+          "label": "فوری جائزے اور مصنوعات کے صفحے کے لیے رنگ کے نمونے فعال کریں"
+        },
+        "limit_color": {
+          "label": "رنگ کی حد",
+          "default": "کوئی حد نہیں",
+          "3": "3 رنگ",
+          "4": "4 رنگ",
+          "5": "5 رنگ",
+          "6": "6 رنگ"
+        },
+        "swatch_item_type": {
+          "label": "نمونے کی شے کی قسم",
+          "color_swatches": "رنگ کے نمونے",
+          "variant_images": "مختلف تصاویر"
+        },
+        "color_swatch_trigger": {
+          "label": "رنگ کے نمونوں کا ٹرگر",
+          "info": "رنگ آپشن کا نام بتائیں۔ کوما سے الگ کریں۔ مثلاً Color, Colour, Cor"
+        },
+        "color_swatch_custom": {
+          "label": "حسب ضرورت رنگ",
+          "info": "درست فارمیٹ: Muesli: #ddd5bc، کوما سے الگ کریں"
+        }
+      }
+    },
+    "search_behavior": {
+      "name": "تلاش کا رویہ",
+      "settings": {
+        "type": {
+          "label": "قسم",
+          "default": {
+            "label": "ڈیفالٹ"
+          },
+          "popup": {
+            "label": "پاپ اپ"
+          },
+          "drawer": {
+            "label": "دراز"
+          }
+        },
+        "search_result": {
+          "label": "تلاش کے نتائج",
+          "all": {
+            "label": "تمام"
+          },
+          "products": {
+            "label": "مصنوعات"
+          }
+        },
+        "search_suggestion": {
+          "label": "تلاش کی تجاویز",
+          "enable_search_suggestion": {
+            "label": "تلاش کی تجاویز فعال کریں",
+            "popular_key_word": {
+              "label": "مقبول تلاشی الفاظ",
+              "info": "اپنے اسٹور میں صارفین کو مقبول تلاشی الفاظ تجویز کریں۔ مثال کے طور پر: t-shirt, dress, jean"
+            }
+          },
+          "collection_suggestion": {
+            "label": "کلیکشن کی تجاویز",
+            "info": "صارفین کو تجویز کرنے کے لیے ایک کلیکشن منتخب کریں"
+          },
+          "show_search_price": "قیمت دکھائیں"
+        }
+      }
+    },
+    "wishlist": {
+      "name": "خواہش کی فہرست",
+      "settings": {
+        "show_message_when_remove": {
+          "label": "کارٹ آئٹم ہٹاتے وقت خواہش کی فہرست میں شامل کرنے کا پیغام دکھائیں"
+        },
+        "action_when_click_added_wishlist": {
+          "label": "شامل شدہ خواہش کی فہرست پر کلک کرنے پر عمل",
+          "remove": {
+            "label": "خواہش کی فہرست سے ہٹائیں"
+          },
+          "go_to_page": {
+            "label": "خواہش کی فہرست کے صفحے پر جائیں"
+          }
+        }
+      }
+    },
+    "cart": {
+      "name": "کارٹ",
+      "settings": {
+        "action_after_add_cart": {
+          "label": "کارٹ میں شامل کرنے کے بعد عمل",
+          "open_drawer": {
+            "label": "دراز کھولیں"
+          },
+          "show_popup": {
+            "label": "پاپ اپ دکھائیں"
+          },
+          "go_to_cart_page": {
+            "label": "کارٹ صفحے پر جائیں"
+          }
+        },
+        "show_on_minicart_cart_page": {
+          "label": "منی کارٹ اور کارٹ صفحے پر دکھائیں"
+        },
+        "free_shipping": {
+          "label": "مفت شپنگ کا پیغام",
+          "info": "یقینی بنائیں کہ آپ نے شپنگ نرخ درست طریقے سے ترتیب دیے ہیں",
+          "message": {
+            "label": "پیغام",
+            "info": "مفت شپنگ کے لیے کم از کم رقم ظاہر کرنے کے لیے {{amount}} استعمال کریں۔"
+          },
+          "free_shipping_minimum": {
+            "label": "مفت شپنگ کی کم از کم رقم",
+            "info": "گول اعداد استعمال کریں۔ کرنسی، علامات اور حروف شامل نہ کریں۔"
+          }
+        },
+        "cart_count_down": {
+          "label": "کارٹ الٹی گنتی",
+          "duration": {
+            "label": "دورانیہ"
+          }
+        },
+        "cart_addons": {
+          "label": "کارٹ ایڈ آنز",
+          "enable_cart_note": {
+            "label": "کارٹ نوٹ فعال کریں"
+          },
+          "enable_gift_wrap": {
+            "label": "گفٹ ریپ فعال کریں"
+          },
+          "choose_gift_wrap_product": {
+            "label": "گفٹ ریپ پروڈکٹ منتخب کریں"
+          },
+          "enable_shipping_protection": {
+            "label": "شپنگ تحفظ فعال کریں"
+          },
+          "choose_shipping_protection_product": {
+            "label": "شپنگ تحفظ پروڈکٹ منتخب کریں"
+          },
+          "enable_discount_code": {
+            "label": "ڈسکاؤنٹ کوڈ فعال کریں"
+          }
+        },
+        "product_recommendations": {
+          "label": "مصنوعات کی تجاویز",
+          "minicart_type": {
+            "label": "منی کارٹ کی قسم",
+            "disable": "غیر فعال کریں",
+            "show_inside": "اندر دکھائیں",
+            "show_beside": "ساتھ دکھائیں"
+          },
+          "show_on_cart_page": {
+            "label": "کارٹ صفحے پر دکھائیں"
+          },
+          "heading": {
+            "label": "سرخی"
+          },
+          "product_recommendations_type": {
+            "label": "مصنوعات کی تجاویز کی قسم",
+            "auto": "خودکار",
+            "select": "منتخب کریں"
+          },
+          "select_product_recommendations": {
+            "label": "مصنوعات منتخب کریں"
+          }
+        },
+        "shipping_rate_calculator": {
+          "label": "شپنگ نرخ کیلکولیٹر",
+          "info": "بہتر سمجھ کے لیے [دستاویزات](https://help.shopify.com/en/manual/shipping/shopify-shipping/rates) ملاحظہ کریں۔",
+          "show_estimate_shipping_rates": {
+            "label": "تخمینی شپنگ نرخ دکھائیں"
+          },
+          "show_delivery_day": {
+            "label": "تخمینی شپنگ کے لیے ڈیلیوری کے دن دکھائیں"
+          }
+        }
+      }
+    },
+    "social_media": {
+      "name": "سوشل میڈیا",
+      "settings": {
+        "facebook": {
+          "label": "Facebook",
+          "info": "https://facebook.com/shopify"
+        },
+        "instagram": {
+          "label": "Instagram",
+          "info": "https://nstagram.com/shopify"
+        },
+        "twitter": {
+          "label": "Twitter",
+          "info": "https://twitter.com/shopify"
+        },
+        "tiktok": {
+          "label": "Tiktok",
+          "info": "https://tiktok.com/shopify"
+        },
+        "youtube": {
+          "label": "YouTube",
+          "info": "https://youtube.com/shopify"
+        },
+        "pinterest": {
+          "label": "Pinterest",
+          "info": "https://pinterest.com/shopify"
+        },
+        "vimeo": {
+          "label": "Vimeo",
+          "info": "https://vimeo.com/shopify"
+        },
+        "linkedin": {
+          "label": "LinkedIn",
+          "info": "https://linkedin.com/shopify"
+        },
+        "whatsapp": {
+          "label": "Whatsapp",
+          "info": "https://whatsapp.com/shopify"
+        },
+        "tumblr": {
+          "label": "Tumblr",
+          "info": "https://tumblr.com/shopify"
+        },
+        "snapchat": {
+          "label": "Snapchat",
+          "info": "https://snapchat.com/shopify"
+        }
+      }
+    },
+    "preload_page": {
+      "name": "پری لوڈ صفحہ",
+      "settings": {
+        "enable": "پری لوڈ صفحہ فعال کریں",
+        "icon_preload": {
+          "label": "پری لوڈ صفحہ آئیکن",
+          "dot": "نقطہ",
+          "spin": "گھماؤ"
+        }
+      }
+    },
+    "animation": {
+      "name": "اینیمیشن",
+      "info": "صفحہ لوڈ ہونے اور نیچے اسکرول کرنے پر اینیمیشن",
+      "zoom_image": "تصویر زوم کریں",
+      "settings": {
+        "scroll_animation": {
+          "label": "اسکرول اینیمیشن",
+          "none": "کوئی نہیں",
+          "fade_in": "آہستہ ظاہر ہونا",
+          "slide_in": "سلائیڈ ہو کر آنا",
+          "zoom": "زوم ان",
+          "mix": "مخلوط"
+        },
+        "hover_effect": {
+          "label": "ہوور اثر",
+          "info": "ایسے کارڈز پر اثر انداز ہوتا ہے جیسے: بینر، کلیکشن، بلاگ...",
+          "none": "کوئی نہیں",
+          "fade_in": "آہستہ ظاہر ہونا",
+          "zoom": "زوم"
+        }
+      }
+    },
+    "store_information": {
+      "name": "اسٹور کی معلومات",
+      "settings": {
+        "store_phone": {
+          "label": "فون"
+        },
+        "store_email": {
+          "label": "ای میل"
+        },
+        "store_address": {
+          "label": "پتہ"
+        },
+        "store_page": {
+          "label": "اسٹور صفحہ منتخب کریں"
+        }
+      }
+    },
+    "currency_format": {
+      "name": "کرنسی فارمیٹ",
+      "settings": {
+        "currency_code": {
+          "label": "کرنسی کوڈ"
+        },
+        "show_currency_code": {
+          "label": "کرنسی کوڈ دکھائیں",
+          "info": "کارٹ اور چیک آؤٹ کی قیمتوں میں ہمیشہ کرنسی کوڈ دکھائے جاتے ہیں۔ مثال: $1.00 USD۔"
+        }
+      }
+    },
+    "cookies": {
+      "name": "کوکیز",
+      "info": "کوکیز زائرین کو خودکار طور پر دکھائی جائیں گی جب یہ لازمی ہو۔ یقینی بنائیں کہ آپ نے 'Limit tracking for customers in Europe' آپشن فعال کیا ہے۔ [مزید جانیں](https://help.shopify.com/en/manual/your-account/privacy/cookies#tracking-european-customers-and-gdpr-compliance)",
+      "settings": {
+        "enable_cookies": {
+          "label": "کوکیز فعال کریں"
+        },
+        "show_in_editor": {
+          "label": "کسٹمائز ایڈیٹر میں دکھائیں"
+        },
+        "content_settings": {
+          "label": "مواد کی ترتیبات"
+        },
+        "heading_cookies": {
+          "label": "کوکیز"
+        },
+        "content_cookies": {
+          "label": "مواد"
+        },
+        "label_allow": {
+          "label": "اجازت بٹن کا لیبل"
+        },
+        "label_refuse": {
+          "label": "مسترد بٹن کا لیبل"
+        }
+      }
+    },
+    "terms_conditions": {
+      "name": "شرائط و ضوابط",
+      "settings": {
+        "show_check_box_in_cart": {
+          "label": "منی کارٹ اور کارٹ صفحے میں چیک باکس دکھائیں"
+        },
+        "show_checkbox_in_product_page": {
+          "label": "پروڈکٹ صفحے میں چیک باکس دکھائیں"
+        },
+        "show_check_box_in_quick_view": {
+          "label": "فوری جائزے میں چیک باکس دکھائیں"
+        },
+        "text_terms_conditions": {
+          "label": "متن"
+        },
+        "page_terms_conditions": {
+          "label": "شرائط و ضوابط کا صفحہ"
+        }
+      }
+    },
+    "customer_account": {
+      "how_to_use": {
+        "label": "[یہ ترتیب کیسے استعمال کریں](#)"
+      },
+      "name": "کسٹمر اکاؤنٹ",
+      "settings": {
+        "customer_account_menu": {
+          "label": "مینیو"
+        },
+        "open_as": {
+          "label": "بطور کھولیں",
+          "options": {
+            "popup": "پاپ اپ",
+            "link": "لنک"
+          }
+        }
+      }
+    }
+  },
+  "content": {
+    "manage_customer_accounts": "[مرئیت کا نظم کریں](/admin/settings/customer_accounts) کسٹمر اکاؤنٹ کی ترتیبات میں۔ پرانے اکاؤنٹس تعاون یافتہ نہیں ہیں۔"
+  },
+  "sections": {
+    "age-verifier-popup": {
+      "name": "عمر کی تصدیق کا پاپ اپ",
+      "settings": {
+        "general": "عمومی",
+        "decline_heading": "مسترد کرنے کی سرخی",
+        "show_on_design": {
+          "label": "ڈیزائن موڈ میں دکھائیں"
+        },
+        "color_scheme": {
+          "label": "رنگ اسکیم"
+        },
+        "content_background": {
+          "label": "مواد کے پس منظر کا رنگ"
+        },
+        "show_logo": {
+          "label": "لوگو دکھائیں"
+        },
+        "Decline-content": {
+          "content": "مسترد کرنے کا مواد"
+        },
+        "paragraph": {
+          "content": "یہ معلومات اس صورت میں نظر آئیں گی جب صارف عمر کی تصدیق کے معیار پر پورا نہ اترے۔"
+        },
+        "decline_text": {
+          "label": "متن"
+        },
+        "button_return": {
+          "label": "واپسی کے بٹن کا متن"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "مواد کی ترتیب"
+        },
+        "description": {
+          "name": "تفصیل"
+        },
+        "button": {
+          "name": "بٹن",
+          "settings": {
+            "button_decline": {
+              "label": "مسترد کرنے کے بٹن کا لیبل"
+            },
+            "button_approve": {
+              "label": "منظور کرنے کے بٹن کا لیبل"
+            }
+          }
+        }
+      }
+    },
+    "all": {
+      "animation": {
+        "content": "اینیمیشنز",
+        "image_behavior": {
+          "options__1": {
+            "label": "کوئی نہیں"
+          },
+          "options__2": {
+            "label": "ماحولیاتی حرکت"
+          },
+          "options__3": {
+            "label": "مقررہ پس منظر کی پوزیشن"
+          },
+          "options__4": {
+            "label": "اسکرول پر زوم ان"
+          },
+          "label": "تصویر کا برتاؤ"
+        }
+      },
+      "divider": {
+        "section_divider_heading": "سیکشن تقسیم کنندہ",
+        "show_divider": "تقسیم کنندہ دکھائیں"
+      },
+      "page_heading": {
+        "label": "صفحے کی سرخی",
+        "use_collection_image": "کلیکشن کی تصویر استعمال کریں",
+        "info": "پس منظر کی تصویر کی ترتیب کو اوور رائیڈ کریں",
+        "height": {
+          "label": "اونچائی",
+          "option__1": "تصویر کے مطابق ڈھالیں",
+          "option__2": "مواد کی بنیاد پر"
+        },
+        "description": {
+          "label": "تفصیل",
+          "info": "طے شدہ صفحے کی تفصیل استعمال کرنے کے لیے تفصیل خالی چھوڑیں"
+        },
+        "heading": {
+          "label": "سرخی",
+          "info": "طے شدہ صفحے کی سرخی استعمال کرنے کے لیے سرخی خالی چھوڑیں"
+        },
+        "breadcrumb": {
+          "label": "بریڈ کرمب"
+        }
+      },
+      "section_width": {
+        "label": "سیکشن کی چوڑائی",
+        "container": {
+          "label": "طے شدہ"
+        },
+        "fluid_container": {
+          "label": "سیال کنٹینر"
+        },
+        "stretch_width": {
+          "label": "پھیلی ہوئی چوڑائی"
+        },
+        "full_width": {
+          "label": "مکمل چوڑائی"
+        }
+      },
+      "color_scheme": {
+        "label": "رنگ اسکیم",
+        "info": "کارڈ کی رنگ اسکیم تبدیل کرنے کے لیے اپنی تھیم کی ترتیبات اپ ڈیٹ کریں۔"
+      },
+      "content_setting": {
+        "label": "مواد کی ترتیبات",
+        "info": "تمام ترتیبات موبائل کے لیے خودکار طور پر بہتر بنائی گئی ہیں",
+        "font_size": {
+          "label": "فونٹ کا سائز"
+        },
+        "uppercase": {
+          "label": "بڑے حروف"
+        },
+        "font_weight": {
+          "label": "فونٹ کا وزن",
+          "body_weight": {
+            "label": "متن کا وزن"
+          },
+          "heading_weight": {
+            "label": "سرخی کا وزن"
+          },
+          "subheading_weight": {
+            "label": "ذیلی سرخی کا وزن"
+          }
+        },
+        "spacing": {
+          "label": "بڑے حروف"
+        },
+        "width": {
+          "label": "چوڑائی"
+        }
+      },
+      "email_placeholder": {
+        "label": "ای میل پلیس ہولڈر"
+      },
+      "desktop_content_position": {
+        "label": "ڈیسک ٹاپ مواد کی پوزیشن",
+        "info": "پوزیشن موبائل کے لیے خودکار طور پر بہتر بنائی گئی ہے۔",
+        "options__1": {
+          "label": "اوپر بائیں"
+        },
+        "options__2": {
+          "label": "اوپر درمیان"
+        },
+        "options__3": {
+          "label": "اوپر دائیں"
+        },
+        "options__4": {
+          "label": "درمیان بائیں"
+        },
+        "options__5": {
+          "label": "درمیان میں"
+        },
+        "options__6": {
+          "label": "درمیان دائیں"
+        },
+        "options__7": {
+          "label": "نیچے بائیں"
+        },
+        "options__8": {
+          "label": "نیچے درمیان"
+        },
+        "options__9": {
+          "label": "نیچے دائیں"
+        }
+      },
+      "section_header": {
+        "label": "سیکشن ہیڈر",
+        "heading": {
+          "label": "سرخی"
+        },
+        "login_popup": {
+          "label": "لاگ اِن پاپ اپ فعال کریں"
+        },
+        "description": {
+          "label": "تفصیل"
+        },
+        "alignment": {
+          "label": "ترتیب",
+          "left": {
+            "label": "بائیں"
+          },
+          "center": {
+            "label": "درمیان"
+          },
+          "right": {
+            "label": "دائیں"
+          }
+        },
+        "show_header_on_mobile": {
+          "label": "موبائل پر ہیڈر دکھائیں"
+        },
+        "show_view_all_button": {
+          "label": "سب دیکھیں بٹن دکھائیں",
+          "label_link": "سب دیکھیں بٹن کا لنک دکھائیں"
+        },
+        "header_size": {
+          "label": "ہیڈر کا سائز",
+          "small": {
+            "label": "چھوٹا"
+          },
+          "medium": {
+            "label": "درمیانہ"
+          },
+          "large": {
+            "label": "بڑا"
+          }
+        }
+      },
+      "contents": {
+        "label": "مواد",
+        "info": "تمام ترتیبات موبائل کے لیے خودکار طور پر بہتر ہیں",
+        "heading": {
+          "label": "سرخی"
+        },
+        "highlight_text": {
+          "label": "نمایاں متن"
+        },
+        "custom_svg": {
+          "label": "کسٹم ایس وی جی"
+        },
+        "subheading": {
+          "label": "ذیلی سرخی"
+        },
+        "description": {
+          "label": "تفصیل"
+        },
+        "drawn_underline": {
+          "label": "سرخی کی انڈر لائن اینیمیشن فعال کریں",
+          "info": "متن کو ترچھا کر کے انڈر لائن شامل کریں۔ اسے لاگو کرنے کے لیے ایڈیٹر میں ترچھا (I) بٹن استعمال کریں۔",
+          "type": "انڈر لائن کا انداز",
+          "value": {
+            "simple_underline": "سادہ انڈر لائن",
+            "curve_underline": "خمدار لکیر",
+            "squiggle_underline": "لہردار انڈر لائن",
+            "text_color_only": "صرف متن کا رنگ"
+          },
+          "color": "انڈر لائن کا رنگ"
+        },
+        "button": {
+          "label": "بٹن",
+          "first_button_label": {
+            "label": "پہلے بٹن کا لیبل",
+            "info": "بٹن چھپانے کے لیے لیبل خالی چھوڑیں۔"
+          },
+          "first_button_link": {
+            "label": "پہلے بٹن کا لنک"
+          },
+          "button_width": {
+            "label": "بٹن کی چوڑائی"
+          },
+          "show_full": {
+            "label": "مکمل دکھائیں"
+          },
+          "secondary_button_label": {
+            "label": "دوسرے بٹن کا لیبل",
+            "info": "بٹن چھپانے کے لیے لیبل خالی چھوڑیں۔"
+          },
+          "secondary_button_link": {
+            "label": "دوسرے بٹن کا لنک"
+          },
+          "use_outline_button_style": "خاکہ دار بٹن انداز استعمال کریں",
+          "button_type": {
+            "label": "قسم",
+            "primary": {
+              "label": "بنیادی"
+            },
+            "outline": {
+              "label": "خاکہ"
+            },
+            "link": {
+              "label": "لنک"
+            }
+          }
+        }
+      },
+      "content_settings": {
+        "label": "مواد کی ترتیبات",
+        "typography": {
+          "label": "ٹائپوگرافی"
+        },
+        "number": {
+          "label": "=== نمبر ==="
+        },
+        "heading": {
+          "label": "=== سرخی ==="
+        },
+        "custom_svg": {
+          "label": "=== کسٹم ایس وی جی ==="
+        },
+        "subheading": {
+          "label": "=== ذیلی سرخی ==="
+        },
+        "description": {
+          "label": "=== تفصیل ==="
+        },
+        "content_width": {
+          "label": "مواد کی چوڑائی"
+        },
+        "max_width": {
+          "label": "زیادہ سے زیادہ چوڑائی",
+          "info": "مواد کی زیادہ سے زیادہ چوڑائی موبائل کے لیے خودکار طور پر بہتر بنائی گئی ہے۔"
+        },
+        "content_padding_inline": {
+          "label": "مواد کی دائیں/بائیں پیڈنگ"
+        },
+        "content_padding_block": {
+          "label": "مواد کی اوپر/نیچے پیڈنگ"
+        },
+        "max_height": {
+          "label": "مواد کی زیادہ سے زیادہ اونچائی"
+        },
+        "font_size": {
+          "label": "فونٹ کا سائز",
+          "default": {
+            "label": "طے شدہ"
+          },
+          "small": {
+            "label": "چھوٹا"
+          },
+          "large": {
+            "label": "بڑا"
+          }
+        },
+        "font_weight": {
+          "label": "فونٹ کا وزن",
+          "body_weight": {
+            "label": "متن کا وزن"
+          },
+          "subheading_weight": {
+            "label": "ذیلی سرخی کا وزن"
+          },
+          "heading_weight": {
+            "label": "سرخی کا وزن"
+          }
+        },
+        "spacing": {
+          "label": "وقفہ",
+          "spacing_top": {
+            "label": "اوپر کا وقفہ"
+          },
+          "spacing_bottom": {
+            "label": "نیچے کا وقفہ"
+          },
+          "desktop_spacing": {
+            "label": "ڈیسک ٹاپ کا وقفہ"
+          },
+          "mobile_spacing": {
+            "label": "موبائل کا وقفہ"
+          }
+        },
+        "content_alignment": {
+          "label": "مواد کی ترتیب",
+          "left": {
+            "label": "بائیں"
+          },
+          "center": {
+            "label": "درمیان"
+          },
+          "right": {
+            "label": "دائیں"
+          }
+        },
+        "content_position": {
+          "label": "مواد کی پوزیشن",
+          "top_left": {
+            "label": "اوپر بائیں"
+          },
+          "top_center": {
+            "label": "اوپر درمیان"
+          },
+          "top_right": {
+            "label": "اوپر دائیں"
+          },
+          "middle_left": {
+            "label": "درمیان بائیں"
+          },
+          "middle_center": {
+            "label": "درمیان میں"
+          },
+          "middle_right": {
+            "label": "درمیان دائیں"
+          },
+          "bottom_left": {
+            "label": "نیچے بائیں"
+          },
+          "bottom_center": {
+            "label": "نیچے درمیان"
+          },
+          "bottom_right": {
+            "label": "نیچے دائیں"
+          }
+        }
+      },
+      "content_box": {
+        "label": "مواد کا ڈبہ",
+        "show_content_background": {
+          "label": "مواد کا پس منظر دکھائیں"
+        },
+        "content_background": {
+          "label": "مواد کا پس منظر"
+        },
+        "content_box_opacity": {
+          "label": "شفافیت"
+        }
+      },
+      "text_transform": {
+        "label": "متن کی تبدیلی",
+        "unset": {
+          "label": "غیر مقرر"
+        },
+        "default": {
+          "label": "طے شدہ"
+        },
+        "capitalize": {
+          "label": "ہر لفظ کا پہلا حرف بڑا"
+        },
+        "uppercase": {
+          "label": "بڑے حروف"
+        }
+      },
+      "carousel_settings": {
+        "label": "کیروسل کی ترتیبات",
+        "show-next-back": {
+          "label": "آگے پیچھے دکھائیں"
+        },
+        "slide_effect": {
+          "label": "سلائیڈ اثر",
+          "fadein": "آہستہ ظاہر",
+          "slide": "سلائیڈ",
+          "parallax": "پیرالکس"
+        },
+        "fade_image_effect": {
+          "label": "تصویر کا اثر",
+          "info": "«زوم ان» یا «زوم آؤٹ» تصویر کے اثرات منتخب کرتے وقت، ہموار اور مسلسل اینیمیشن کے لیے «سلائیڈز خودکار تبدیل کریں» فعال کرنے کی سفارش کی جاتی ہے۔",
+          "zoom_in": "زوم ان",
+          "zoom_out": "زوم آؤٹ"
+        },
+        "pagination": {
+          "label": "نقطہ",
+          "disable": {
+            "label": "غیر فعال"
+          },
+          "show_dots": {
+            "label": "نقطے دکھائیں"
+          },
+          "show_dots_on_mobile": {
+            "label": "موبائل پر نقطے دکھائیں"
+          },
+          "show_progress_bar": {
+            "label": "پیش رفت بار دکھائیں"
+          }
+        },
+        "pagination_position": {
+          "label": "ڈیسک ٹاپ نقطوں کی پوزیشن",
+          "left": {
+            "label": "بائیں"
+          },
+          "center": {
+            "label": "درمیان"
+          },
+          "right": {
+            "label": "دائیں"
+          }
+        },
+        "infinite": {
+          "label": "لامتناہی سلائیڈ"
+        },
+        "auto_change": {
+          "label": "سلائیڈز خودکار تبدیل کریں"
+        },
+        "change_slides_every": {
+          "label": "سلائیڈز ہر وقفے بعد تبدیل کریں"
+        },
+        "reveal": {
+          "label": "اگلی سلائیڈ ظاہر کریں",
+          "info": "آنے والی سلائیڈ کا کچھ حصہ دکھائیں۔"
+        }
+      },
+      "mobile_options": {
+        "label": "موبائل اختیارات",
+        "content_below_image": {
+          "label": "تصویر کے نیچے مواد دکھائیں"
+        },
+        "content_position": {
+          "label": "موبائل مواد کی پوزیشن",
+          "top": {
+            "label": "اوپر"
+          },
+          "middle": {
+            "label": "درمیان"
+          },
+          "bottom": {
+            "label": "نیچے"
+          }
+        },
+        "carousel_on_mobile": {
+          "label": "موبائل پر کیروسل فعال کریں"
+        },
+        "enable_grid_scroll_on_mobile": {
+          "label": "موبائل پر گرڈ اسکرول فعال کریں",
+          "info": "صرف اس وقت کام کرتا ہے جب آپ نے موبائل پر کیروسل فعال کرنے کی ترتیب منتخب کی ہو"
+        },
+        "display_mode": {
+          "label": "ڈسپلے موڈ",
+          "default": {
+            "label": "طے شدہ"
+          },
+          "grid_scroll": {
+            "label": "گرڈ اسکرول"
+          },
+          "carousel": {
+            "label": "کیروسل"
+          }
+        }
+      },
+      "image": {
+        "label": "تصویر",
+        "link": "لنک",
+        "mobile_image": {
+          "label": "موبائل تصویر"
+        },
+        "background_image": {
+          "label": "پس منظر کی تصویر"
+        },
+        "image_curved": {
+          "label": "خمیدہ تصویر"
+        },
+        "image_badge": {
+          "label": "تصویر کا بیج"
+        },
+        "overlay_opacity": {
+          "label": "اوورلے کی شفافیت"
+        },
+        "image_overlay_opacity": {
+          "label": "تصویر کے اوورلے کی شفافیت"
+        },
+        "image_ratio": {
+          "label": "تصویر کا تناسب",
+          "height": {
+            "label": "اونچائی",
+            "full_screen": {
+              "label": "مکمل اسکرین"
+            },
+            "custom_height": {
+              "label": "کسٹم اونچائی",
+              "info": "صرف اس وقت کام کرتا ہے جب آپ اونچائی کی ترتیب میں کسٹم منتخب کریں"
+            },
+            "desktop_height": {
+              "label": "ڈیسک ٹاپ کی اونچائی"
+            },
+            "mobile_height": {
+              "label": "موبائل کی اونچائی"
+            }
+          },
+          "adapt": {
+            "label": "تصویر کے مطابق ڈھالیں"
+          },
+          "square": {
+            "label": "مربع (1:1)"
+          },
+          "portrait": {
+            "label": "طولی (3:4)"
+          },
+          "landscape": {
+            "label": "عرضی (4:3)"
+          },
+          "custom": {
+            "label": "کسٹم"
+          },
+          "custom_ratio": {
+            "label": "کسٹم تناسب"
+          }
+        }
+      },
+      "video": {
+        "label": "ویڈیو",
+        "video_url": {
+          "label": "ویڈیو کا یو آر ایل",
+          "info": "YouTube یا Vimeo لنکس قبول کرتا ہے"
+        },
+        "video_local": {
+          "label": "مقامی ویڈیو",
+          "info": "اگر آپ ویڈیو یو آر ایل اور مقامی ویڈیو دونوں اپ لوڈ کریں تو مقامی ویڈیو استعمال ہوگی۔"
+        },
+        "autoplay": {
+          "label": "خودکار پلے",
+          "info": "خودکار پلے کی اجازت کے لیے ویڈیو خودکار طور پر خاموش ہوتی ہے"
+        },
+        "video_poster": {
+          "label": "ویڈیو پوسٹر",
+          "info": "صرف مقامی ویڈیو کے ساتھ کام کرتا ہے"
+        },
+        "adapt_to_video": {
+          "label": "ویڈیو کے مطابق ڈھالیں"
+        }
+      },
+      "svg": {
+        "label": "ایس وی جی آئیکن",
+        "custom_svg": {
+          "label": "کسٹم ایس وی جی",
+          "info": "اگر آپ نے تصویر اور ایس وی جی آئیکن دونوں منتخب کیے تو ایس وی جی آئیکن استعمال ہوگا۔"
+        }
+      },
+      "icon": {
+        "label": "آئیکن",
+        "none": {
+          "label": "کوئی نہیں"
+        },
+        "free_shipping": {
+          "label": "مفت ترسیل"
+        },
+        "check_badge": {
+          "label": "تصدیقی بیج"
+        },
+        "message_communications": {
+          "label": "پیغام رسانی"
+        },
+        "boat": {
+          "label": "کشتی"
+        },
+        "truck": {
+          "label": "ٹرک"
+        },
+        "question": {
+          "label": "سوال"
+        },
+        "secure": {
+          "label": "محفوظ"
+        },
+        "protection": {
+          "label": "تحفظ"
+        },
+        "location": {
+          "label": "مقام"
+        },
+        "leaf": {
+          "label": "پتّا"
+        },
+        "blossom": {
+          "label": "پھول"
+        },
+        "payment": {
+          "label": "ادائیگی"
+        },
+        "discount": {
+          "label": "رعایت"
+        },
+        "chat": {
+          "label": "چیٹ"
+        },
+        "email": {
+          "label": "ای میل"
+        },
+        "phone": {
+          "label": "فون"
+        },
+        "bag": {
+          "label": "تھیلا"
+        },
+        "support": {
+          "label": "مدد"
+        },
+        "tree": {
+          "label": "درخت"
+        }
+      },
+      "design": {
+        "label": "ڈیزائن",
+        "default": {
+          "label": "طے شدہ"
+        },
+        "morden": {
+          "label": "جدید"
+        }
+      },
+      "section_padding": {
+        "label": "سیکشن پیڈنگ",
+        "horizontal": "افقی پیڈنگ",
+        "vertical": "عمودی پیڈنگ",
+        "top": {
+          "label": "اوپر"
+        },
+        "bottom": {
+          "label": "نیچے"
+        },
+        "reset_spacing": {
+          "label": "سیکشنز کے درمیان طے شدہ فاصلہ ہٹائیں"
+        },
+        "reset_spacing_on_homepage": {
+          "label": "ہوم پیج پر اوپر کا طے شدہ فاصلہ ہٹائیں"
+        }
+      },
+      "items": {
+        "items_to_show": {
+          "label": "دکھانے والی اشیاء"
+        },
+        "items_per_row_on_desktop": {
+          "label": "ڈیسک ٹاپ پر فی قطار اشیاء"
+        },
+        "items_per_row": {
+          "label": "فی قطار اشیاء"
+        },
+        "column_gap": {
+          "label": "کالم کا فاصلہ"
+        },
+        "rows": {
+          "label": "قطاریں"
+        },
+        "no_gap": "کوئی فاصلہ نہیں"
+      },
+      "settings": {
+        "show_separator_line": {
+          "label": "جدا کرنے والی لکیر دکھائیں"
+        }
+      },
+      "banner": {
+        "header": "بینر کی ترتیبات",
+        "show_banner": "بینر دکھائیں",
+        "sticky_banner": "چپکا ہوا مواد",
+        "banner_width": "چوڑائی",
+        "info": "بینر ٹیبلیٹ اور موبائل آلات پر خودکار طور پر چھپ جائے گا۔",
+        "position": {
+          "label": "پوزیشن",
+          "left": {
+            "label": "بائیں"
+          },
+          "right": {
+            "label": "دائیں"
+          }
+        },
+        "banner_link": "بینر کا لنک",
+        "banner_type": {
+          "label": "بینر کی قسم",
+          "image": {
+            "label": "تصویر"
+          },
+          "video": {
+            "label": "ویڈیو"
+          }
+        },
+        "banner_color_scheme": {
+          "label": "بینر کی رنگ اسکیم"
+        },
+        "image": "تصویر",
+        "video_url": {
+          "label": "ویڈیو یو آر ایل",
+          "info": "YouTube یا Vimeo لنکس قبول کرتا ہے"
+        },
+        "local_video": {
+          "label": "مقامی ویڈیو",
+          "info": "اگر آپ ویڈیو یو آر ایل اور مقامی ویڈیو دونوں اپ لوڈ کریں تو مقامی ویڈیو استعمال ہوگی۔"
+        }
+      },
+      "display_mode": {
+        "label": "ڈسپلے موڈ",
+        "grid": "گرڈ",
+        "carousel": "کیروسل",
+        "masonry": "میسنری"
+      },
+      "blocks": {
+        "store_info": {
+          "info": "یہ بلاک آپ کے اسٹور کی معلومات دکھائے گا۔ [اسٹور کی معلومات میں ترمیم کریں](/editor?context=theme&category=store%20information)"
+        },
+        "socials": {
+          "info": "[سوشل میڈیا ترتیب](/editor?context=theme&category=social%20media) میں ترتیب دیں"
+        },
+        "store": {
+          "info": "ہمارے اسٹور کا صفحہ اسٹور کی معلومات میں ترتیب دیا گیا ہے۔ [اسٹور کی معلومات میں ترمیم کریں](/editor?context=theme&category=store%20information)"
+        }
+      }
+    },
+    "announcement-bar": {
+      "name": "اعلان بار",
+      "settings": {
+        "show_close": {
+          "label": "بند کرنے کا بٹن دکھائیں"
+        },
+        "homepage_only": {
+          "label": "صرف ہوم پیج"
+        },
+        "show_mobile": {
+          "label": "موبائل پر دکھائیں"
+        },
+        "show_separator_line": {
+          "label": "جدا کرنے والی لکیر دکھائیں"
+        },
+        "marquee": {
+          "info": "مارکی صرف اس وقت نظر آتی ہے جب اعلانات کی تعداد 1 سے زیادہ ہو۔",
+          "label": "مارکی ترتیب",
+          "speed": {
+            "label": "رفتار"
+          },
+          "space_between": {
+            "label": "آئٹمز کے درمیان فاصلہ"
+          },
+          "icon_between": {
+            "label": "آئٹمز کے درمیان آئیکن",
+            "none": "کوئی نہیں",
+            "dot": "نقطہ",
+            "star": "ستارہ"
+          }
+        },
+        "slide": {
+          "info": "سلائیڈر صرف اس وقت کام کرتا ہے جب اعلانات کی تعداد 1 سے زیادہ ہو۔",
+          "label": "سلائیڈر ترتیب",
+          "change_every": {
+            "label": "ہر وقفے بعد تبدیل کریں"
+          }
+        },
+        "announcement_actions": {
+          "label": "قسم",
+          "slide": {
+            "label": "سلائیڈ"
+          },
+          "marquee": {
+            "label": "مارکی"
+          }
+        }
+      },
+      "blocks": {
+        "announcement": {
+          "name": "اعلان",
+          "settings": {
+            "text": {
+              "label": "متن"
+            },
+            "countdown_deadline": {
+              "label": "الٹی گنتی",
+              "info": "مثلاً mm-dd-yyyy hh:mm:ss"
+            }
+          }
+        }
+      }
+    },
+    "banner-packery": {
+      "name": "بینر پیکری"
+    },
+    "before-you-leave": {
+      "name": "جانے سے پہلے",
+      "settings": {
+        "header": {
+          "recommended_products": "تجویز کردہ مصنوعات",
+          "content_popup": "مواد"
+        },
+        "show_time": {
+          "label": "وقت کے بعد دکھائیں (سیکنڈ)"
+        },
+        "banner": {
+          "label": "بینر تصویر",
+          "info": "380 x 350px تجویز کردہ"
+        },
+        "collection": {
+          "label": "کلیکشن"
+        },
+        "heading": {
+          "label": "سرخی"
+        },
+        "sub_heading": {
+          "label": "ذیلی سرخی"
+        },
+        "desc": {
+          "label": "تفصیل",
+          "info": "* [discount_code] وہ متغیر نام ہے جو خودکار طور پر بدل جائے گا، آپ اسے تبدیل نہ کریں۔ لیکن آپ متن میں اس کی جگہ بدل سکتے ہیں"
+        },
+        "color_scheme": {
+          "info": "اپنی تھیم کے تمام رنگوں میں ترمیم کے لیے اپنی رنگ تھیم کی ترتیبات پر جائیں۔"
+        },
+        "code": {
+          "label": "رعایتی کوڈ"
+        },
+        "button_label": {
+          "label": "بٹن کا لیبل"
+        }
+      }
+    },
+    "blog-post": {
+      "name": "بلاگ",
+      "settings": {
+        "blog": {
+          "label": "بلاگ کی قسم"
+        },
+        "header": {
+          "label": "بلاگ پوسٹ"
+        },
+        "blog_setting": {
+          "show_category": "قسم دکھائیں",
+          "show_author": "مصنف دکھائیں",
+          "show_date": "اشاعت کی تاریخ دکھائیں",
+          "show_comment_count": "تبصروں کی تعداد دکھائیں",
+          "show_excerpts": "اقتباسات دکھائیں",
+          "show_tag": "ٹیگز دکھائیں",
+          "show_share": "شیئر آئیکن دکھائیں"
+        }
+      },
+      "presets": {
+        "name": "بلاگ پوسٹ"
+      }
+    },
+    "brand-logo": {
+      "name": "برانڈ لوگو",
+      "settings": {
+        "brand_setting": {
+          "label": "برانڈ لوگو",
+          "framed": "فریم شدہ",
+          "logo_opacity": "لوگو کی شفافیت",
+          "open_link_newtab": "لنک نئے ٹیب میں کھولیں",
+          "img_width": {
+            "label": "تصویر کی چوڑائی",
+            "info": "200 x 200px .png تجویز کردہ",
+            "info_block": "320 x 320 .png تجویز کردہ"
+          }
+        },
+        "block": {
+          "brand": "برانڈ آئٹم",
+          "image": "تصویر",
+          "link": "لنک"
+        }
+      },
+      "presets": {
+        "name": "برانڈ لوگو"
+      }
+    },
+    "breadcrumbs": {
+      "name": "بریڈ کرمبز",
+      "settings": {
+        "next_prev": "اگلی پچھلی مصنوعات دکھائیں"
+      }
+    },
+    "carousel_with_banner": {
+      "name": "بینر کے ساتھ کیروسل",
+      "blocks": {
+        "settings": {
+          "name": "مواد کا بینر",
+          "desktop_image_position": {
+            "label": "ڈیسک ٹاپ تصویر کی پوزیشن",
+            "left": "بائیں",
+            "right": "دائیں"
+          }
+        }
+      }
+    },
+    "collection-list": {
+      "name": "کلیکشن کی فہرست",
+      "settings": {
+        "collection": {
+          "header": "کلیکشن کی ترتیبات",
+          "collection_information_position": {
+            "label": "پوزیشن",
+            "overlay_image": "تصویر پر اوورلے",
+            "below_image": "تصویر کے نیچے",
+            "content_below_image": "تصویر کے نیچے کلیکشن معلومات کی ترتیبات"
+          },
+          "show_description": {
+            "label": "تفصیل دکھائیں",
+            "info": "صرف اس وقت کام کرتا ہے جب آپ نے ڈیزائن ترتیب میں جدید منتخب کیا ہو۔"
+          },
+          "column_reverse_content": {
+            "label": "تفصیل الٹی"
+          },
+          "rounded_image": "گول تصویر",
+          "image_custom_width": {
+            "label": "تصویر کی کسٹم چوڑائی",
+            "info": "صرف اس وقت کام کرتا ہے جب آپ نے کلیکشن معلومات پوزیشن ترتیب میں تصویر کے نیچے منتخب کیا ہو۔"
+          },
+          "image_width": "تصویر کی چوڑائی",
+          "show_product_count": "مصنوعات کی تعداد دکھائیں",
+          "show_icon": "کلیکشن آئیکن دکھائیں",
+          "info_show_icon": "صرف اس وقت دکھائیں جب ڈیزائن جدید اور پوزیشن تصویر پر اوورلے منتخب ہو"
+        },
+        "collection_information": {
+          "header": "کلیکشن کی معلومات",
+          "collection_name": "=== کلیکشن کا نام ===",
+          "collection_description": "=== کلیکشن کی تفصیل ==="
+        },
+        "product_count": {
+          "header": "=== مصنوعات کی تعداد ==="
+        }
+      },
+      "blocks": {
+        "name": "کلیکشن",
+        "collection": "کلیکشن",
+        "collection_image": {
+          "label": "تصویر",
+          "info": "کلیکشن کی تصویر استعمال کرنے کے لیے خالی چھوڑیں"
+        },
+        "collection_title": {
+          "label": "کلیکشن کا عنوان",
+          "info": "کلیکشن کا عنوان استعمال کرنے کے لیے خالی چھوڑیں"
+        }
+      }
+    },
+    "collection-main": {
+      "blocks": {
+        "categories": {
+          "name": "زمرے",
+          "settings": {
+            "info": "صرف پہلے درجے کے مینیو آئٹمز دکھاتا ہے۔",
+            "menu": "مینیو منتخب کریں",
+            "title": "سرخی"
+          }
+        },
+        "filter": {
+          "name": "فلٹرز",
+          "settings": {
+            "info": "Search & Discovery ایپ کے ساتھ فلٹرز کو حسب ضرورت بنائیں۔ [مزید جانیں](https://help.shopify.com/en/manual/online-store/search-and-discovery/filters)"
+          }
+        },
+        "html": {
+          "name": "حسب ضرورت HTML",
+          "settings": {
+            "content": "مواد",
+            "title": "سرخی"
+          }
+        },
+        "image_banner": {
+          "name": "بینر تصویر",
+          "settings": {
+            "image": {
+              "label": "تصویر"
+            },
+            "open_link": {
+              "label": "لنک نئی ونڈو میں کھولیں"
+            },
+            "url": {
+              "label": "لنک"
+            }
+          }
+        },
+        "popular_product": {
+          "name": "نمایاں مصنوعات",
+          "settings": {
+            "collection": "کلیکشن منتخب کریں",
+            "items_to_show": "دکھانے کے لیے آئٹمز",
+            "title": "سرخی"
+          }
+        }
+      },
+      "name": "کلیکشن صفحہ",
+      "settings": {
+        "default_filter": {
+          "close_all": "تمام فلٹرز بند",
+          "first_open": "پہلا فلٹر کھلا",
+          "info": "صرف ڈیسک ٹاپ",
+          "label": "ڈیفالٹ فلٹر لے آؤٹ",
+          "open_all": "تمام فلٹرز کھلے"
+        },
+        "enable_filtering": "فلٹرنگ فعال کریں",
+        "filter": "فلٹرنگ اور ترتیب",
+        "filter_layout": {
+          "drawer": "ڈراور",
+          "horizontal": "افقی",
+          "info": "ڈراور ڈیفالٹ موبائل لے آؤٹ ہے۔",
+          "label": "ڈیسک ٹاپ فلٹر لے آؤٹ",
+          "vertical": "عمودی"
+        },
+        "header": {
+          "info": "صرف گرڈ لے آؤٹ کے ساتھ کام کرتا ہے",
+          "mobile_options": "موبائل اختیارات",
+          "product_grid": "پروڈکٹ گرڈ",
+          "promotion": "پروموشن تصویر",
+          "toolbar": "ٹول بار سیٹنگز"
+        },
+        "promotion": {
+          "image": "تصویر اپ لوڈ کریں",
+          "link": "لنک",
+          "postion": "پوزیشن"
+        },
+        "show_filter_counts": "فلٹر کی تعداد دکھائیں",
+        "toolbar": {
+          "grid_list": "گرڈ، فہرست فعال کریں",
+          "number_products_per_page": "فی صفحہ مصنوعات کی تعداد فعال کریں",
+          "sorting": "ترتیب فعال کریں"
+        },
+        "vertical_posion": {
+          "label": "ڈیسک ٹاپ عمودی فلٹر پوزیشن",
+          "left": "بائیں",
+          "right": "دائیں"
+        }
+      }
+    },
+    "collection-packery": {
+      "blocks": {
+        "collection": "کلیکشن",
+        "collection_image": {
+          "info": "کلیکشن کی تصویر استعمال کرنے کے لیے خالی چھوڑیں",
+          "label": "تصویر"
+        },
+        "collection_title": {
+          "info": "کلیکشن کا عنوان استعمال کرنے کے لیے خالی چھوڑیں",
+          "label": "کلیکشن کا عنوان"
+        },
+        "name": "کلیکشن"
+      },
+      "name": "کلیکشن پیکری",
+      "settings": {
+        "collection": {
+          "header": "کلیکشن سیٹنگز",
+          "show_product_count": "مصنوعات کی تعداد دکھائیں"
+        },
+        "collection_information": {
+          "collection_name": "کلیکشن کا نام",
+          "header": "کلیکشن کی معلومات"
+        }
+      }
+    },
+    "collection-tab": {
+      "blocks": {
+        "collection": "کلیکشن",
+        "collection_image": {
+          "info": "کلیکشن کی تصویر استعمال کرنے کے لیے خالی چھوڑیں",
+          "label": "تصویر"
+        },
+        "collection_title": {
+          "info": "کلیکشن کا عنوان استعمال کرنے کے لیے خالی چھوڑیں",
+          "label": "کلیکشن کا عنوان"
+        },
+        "name": "کلیکشن"
+      },
+      "name": "کلیکشن ٹیب",
+      "settings": {
+        "collection": {
+          "header": "کلیکشن ٹیب",
+          "horizontal_tab_style": {
+            "fill": "بھری ہوئی",
+            "label": "افقی ٹیب انداز",
+            "underline": "خط کشیدہ"
+          },
+          "tab_header_postion": {
+            "default": "ڈیفالٹ",
+            "horizontal_header": "افقی ہیڈر",
+            "label": "ٹیب ہیڈر پوزیشن"
+          },
+          "tab_header_style": {
+            "horizontal": "افقی",
+            "label": "ٹیب ہیڈر انداز",
+            "select": "منتخب کریں"
+          }
+        },
+        "grid_settings": {
+          "button_label": "بٹن کا لیبل",
+          "button_type": {
+            "label": "بٹن کی قسم",
+            "link": "لنک",
+            "outline": "خاکہ",
+            "primary": "بنیادی"
+          },
+          "header": "گرڈ سیٹنگز",
+          "rows": "قطاریں",
+          "show_load_more_button": "مزید لوڈ کریں بٹن دکھائیں"
+        }
+      }
+    },
+    "collection_banner": {
+      "name": "کلیکشن بینر"
+    },
+    "collection_overview": {
+      "block_settings": {
+        "content_item": {
+          "label": "مواد کا آئٹم"
+        },
+        "label": "بلاک سیٹنگ",
+        "position": {
+          "label": "تصویر کی پوزیشن",
+          "left": "بائیں",
+          "right": "دائیں"
+        },
+        "setting_image": {
+          "label": "تناسب کی ترتیب"
+        },
+        "vertical_align": {
+          "label": "عمودی سیدھ",
+          "bottom": {
+            "label": "نیچے"
+          },
+          "middle": {
+            "label": "درمیان"
+          },
+          "top": {
+            "label": "اوپر"
+          }
+        },
+        "width_heading": {
+          "label": "سرخی کی چوڑائی"
+        },
+        "width_img": {
+          "label": "تصویر کی چوڑائی"
+        }
+      },
+      "name": "کلیکشن کا جائزہ",
+      "settings": {
+        "image_width_heading": {
+          "label": "سرخی پر تصویر کی چوڑائی"
+        },
+        "show_image_with_heading": {
+          "label": "سرخی کے ساتھ تصویر دکھائیں"
+        }
+      }
+    },
+    "collections-list-page": {
+      "blocks": {
+        "collection": {
+          "name": "کلیکشن",
+          "settings": {
+            "collection": "کلیکشن",
+            "image": "کلیکشن کی تصویر",
+            "title_collection": "کلیکشن کی سرخی"
+          }
+        }
+      },
+      "name": "کلیکشنز کی فہرست کا صفحہ",
+      "presets": {
+        "name": "کلیکشنز کی فہرست کا صفحہ"
+      },
+      "settings": {
+        "collections": {
+          "all": {
+            "label": "تمام"
+          },
+          "header": "کلیکشنز",
+          "info": "آپ کی تمام کلیکشنز بطور ڈیفالٹ درج ہیں۔ فہرست کو حسب ضرورت بنانے کے لیے 'منتخب شدہ' چنیں اور کلیکشنز شامل کریں۔",
+          "label": "دکھانے کے لیے کلیکشنز",
+          "selected": {
+            "label": "منتخب شدہ"
+          }
+        },
+        "collections_design": {
+          "label": "کلیکشنز کا ڈیزائن",
+          "layout1": {
+            "label": "تصویر پر مواد"
+          },
+          "layout2": {
+            "label": "تصویر کے ساتھ مواد"
+          }
+        },
+        "header": {
+          "collection": "کلیکشن",
+          "pagination": "صفحہ بندی"
+        },
+        "image_ratio": {
+          "info": "اپنی کلیکشنز میں ترمیم کر کے تصاویر شامل کریں۔ مزید جانیں"
+        },
+        "information_position": {
+          "beside_image": {
+            "label": "تصویر کے ساتھ"
+          },
+          "label": "معلومات کی پوزیشن",
+          "overlay_image": {
+            "label": "تصویر پر"
+          }
+        },
+        "pagination": {
+          "button_show_more": "مزید لوڈ کریں بٹن کا لیبل",
+          "label": "صفحہ بندی کی قسم",
+          "load_more_button": {
+            "label": "مزید لوڈ کریں بٹن"
+          },
+          "page_number": {
+            "label": "صفحہ نمبر"
+          },
+          "infinite_scroll": {
+            "label": "لامتناہی اسکرول"
+          }
+        },
+        "show_count_product": "مصنوعات کی تعداد دکھائیں",
+        "sort_collections": {
+          "alphabetical": {
+            "label": "حروف تہجی کے لحاظ سے، A-Z"
+          },
+          "alphabetical_reversed": {
+            "label": "حروف تہجی کے لحاظ سے، Z-A"
+          },
+          "date": {
+            "label": "تاریخ، پرانی سے نئی"
+          },
+          "date_reversed": {
+            "label": "تاریخ، نئی سے پرانی"
+          },
+          "label": "کلیکشنز کو ترتیب دیں:",
+          "products_high": {
+            "label": "مصنوعات کی تعداد، زیادہ سے کم"
+          },
+          "products_low": {
+            "label": "مصنوعات کی تعداد، کم سے زیادہ"
+          }
+        }
+      }
+    },
+    "contact": {
+      "block": {
+        "contact": {
+          "settings": {
+            "button_label": {
+              "label": "بٹن کا لیبل"
+            },
+            "email": {
+              "label": "ای میل"
+            },
+            "name": {
+              "label": "نام"
+            },
+            "show_privacy": {
+              "label": "پرائیویسی دکھائیں"
+            },
+            "your_comment": {
+              "label": "پیغام"
+            }
+          }
+        },
+        "text_block": {
+          "label": "متن بلاک",
+          "settings": {
+            "content": {
+              "label": "مواد"
+            }
+          }
+        }
+      },
+      "name": "رابطہ",
+      "settings": {
+        "agree": {
+          "label": "میں متفق ہوں"
+        },
+        "iframe": {
+          "label": "آئی فریم"
+        }
+      }
+    },
+    "countdown": {
+      "blocks": {
+        "timer": {
+          "name": "ٹائمر",
+          "settings": {
+            "end_time": {
+              "info": "مثلاً mm-dd-yyyy hh:mm:ss",
+              "label": "اختتامی وقت"
+            },
+            "expired_message": {
+              "info": "وقت ختم ہونے پر یہ پیغام دکھایا جائے گا۔",
+              "label": "ختم ہونے کا پیغام"
+            },
+            "style": {
+              "highlight": "نمایاں",
+              "label": "انداز",
+              "normal": "عام"
+            }
+          }
+        }
+      },
+      "content": "مواد کی ترتیب",
+      "name": "الٹی گنتی ٹائمر",
+      "presets": {
+        "name": "الٹی گنتی ٹائمر"
+      },
+      "settings": {
+        "label": "الٹی گنتی ٹائمر کی ترتیب",
+        "layout": {
+          "desktop_height": "ڈیسک ٹاپ اونچائی",
+          "mobile_height": "موبائل اونچائی",
+          "timer_style": {
+            "label": "ٹائمر انداز",
+            "options__1": {
+              "label": "ڈیفالٹ"
+            },
+            "options__2": {
+              "label": "نمایاں"
+            }
+          }
+        }
+      }
+    },
+    "counter": {
+      "name": "کاؤنٹر",
+      "presets": {
+        "name": "کاؤنٹر"
+      },
+      "settings": {
+        "label": "عمومی"
+      }
+    },
+    "custom-colors": {
+      "blocks": {
+        "color": {
+          "custom_color_code": {
+            "label": "رنگ کا کوڈ"
+          },
+          "custom_color_image": {
+            "label": "رنگ کی تصویر"
+          },
+          "custom_color_name": {
+            "label": "رنگ کا نام"
+          },
+          "name": "رنگ"
+        }
+      },
+      "name": "حسب ضرورت رنگ",
+      "settings": {
+        "paragraph": {
+          "content__1": "یہ سیکشن آپ کو ذاتی نوعیت کے رنگ بنانے یا رنگوں کے لیے مثالی تصاویر شامل کرنے کی اجازت دیتا ہے۔",
+          "content__2": "آپ کو تھیم سیٹنگز > Color swatches > Swatch item type میں Color swatches سیٹنگ پر جانا ہوگا۔ براہ کرم نوٹ کریں کہ ہم رنگ کوڈز سے پہلے رنگ کی تصاویر دکھانے کو ترجیح دیتے ہیں۔"
+        }
+      }
+    },
+    "custom_liquid": {
+      "name": "کسٹم لیکوئڈ",
+      "label": "لیکویڈ کوڈ",
+      "info": "ایپ اسنیپٹس یا دیگر کوڈ شامل کریں تاکہ جدید کسٹمائزیشن بنائی جا سکے۔ [مزید جانیں](https://shopify.dev/docs/api/liquid)"
+    },
+    "divider": {
+      "name": "تقسیم کنندہ",
+      "settings": {
+        "height": {
+          "label": "اونچائی"
+        },
+        "color": {
+          "label": "رنگ"
+        }
+      }
+    },
+    "fake-order": {
+      "name": "جعلی آرڈر",
+      "settings": {
+        "show_fake_order": {
+          "label": "جعلی آرڈر دکھائیں"
+        },
+        "fake_product": {
+          "label": "مصنوعات منتخب کریں"
+        },
+        "fake_user": {
+          "label": "خریدار صارفین کی فہرست"
+        },
+        "text_verify": {
+          "label": "تصدیقی لیبل"
+        },
+        "delay_time": {
+          "label": "تاخیر کا وقت",
+          "info": "ملی سیکنڈ میں (1000 = 1 سیکنڈ)"
+        },
+        "display_time": {
+          "label": "ڈسپلے کا وقت"
+        },
+        "disable_mobile": {
+          "label": "موبائل میں غیر فعال کریں"
+        }
+      }
+    },
+    "faq": {
+      "name": "اکثر پوچھے گئے سوالات",
+      "settings": {
+        "block": {
+          "add_faq": "مواد",
+          "title_question": "سوال",
+          "content_quenstion": "جواب"
+        }
+      },
+      "presets": {
+        "name": "اکثر پوچھے گئے سوالات"
+      }
+    },
+    "faqs-page": {
+      "name": "اکثر پوچھے گئے سوالات",
+      "settings": {
+        "header": {
+          "general": "سوالات کے پیغامات",
+          "button": "بٹن"
+        }
+      },
+      "blocks": {
+        "title": {
+          "name": "عنوان"
+        },
+        "question": {
+          "name": "سوال",
+          "questions": "سوالات",
+          "group_faq_item": "سوال آئٹم",
+          "group_faq_content": "سوال کا مواد",
+          "settings": {
+            "question": "سوال",
+            "answer": "جواب"
+          }
+        }
+      }
+    },
+    "featured-product": {
+      "name": "نمایاں مصنوعات",
+      "settings": {
+        "type": {
+          "label": "قسم",
+          "default": {
+            "label": "ڈیفالٹ"
+          },
+          "frame": {
+            "label": "فریم"
+          }
+        },
+        "product": "مصنوعات",
+        "center": "مرکزی معلومات",
+        "media": {
+          "header": "میڈیا",
+          "desktop_media_width": "ڈیسک ٹاپ میڈیا کی چوڑائی",
+          "media_width": "میڈیا کی چوڑائی",
+          "desktop_main_image_position": {
+            "label": "ڈیسک ٹاپ مرکزی تصویر کی پوزیشن",
+            "left": "بائیں",
+            "right": "دائیں"
+          },
+          "desktop_thumbnails_position": {
+            "label": "ڈیسک ٹاپ تھمب نیلز کی پوزیشن",
+            "left": "بائیں",
+            "bottom": "نیچے",
+            "hide": "چھپائیں"
+          },
+          "enable_video_autoplay": {
+            "label": "ویڈیو خودکار پلے فعال کریں",
+            "info": "خودکار پلے کی اجازت کے لیے ویڈیوز خودکار طور پر خاموش ہوتی ہیں۔"
+          },
+          "enable_video_looping": "ویڈیو لوپ فعال کریں"
+        }
+      },
+      "blocks": {
+        "icon_with_text": {
+          "settings": {
+            "layout_type": {
+              "option__1": "عمودی",
+              "option__2": "افقی"
+            }
+          }
+        },
+        "icon_size": {
+          "label": "آئیکن کا سائز"
+        },
+        "icon_with_text_1": {
+          "header": "متن کے ساتھ آئیکن 1"
+        },
+        "icon_with_text_2": {
+          "header": "متن کے ساتھ آئیکن 2"
+        },
+        "icon_with_text_3": {
+          "header": "متن کے ساتھ آئیکن 3"
+        },
+        "content": "مواد",
+        "info": "اگر آپ نے تصویر اور SVG آئیکن دونوں منتخب کیے تو SVG آئیکن استعمال ہوگا۔"
+      }
+    },
+    "flex_section": {
+      "name": "لچکدار سیکشن",
+      "settings": {
+        "appearance": "ظاہری شکل",
+        "vertical_on_mobile": "موبائل پر عمودی",
+        "background_media": "پس منظر میڈیا",
+        "video_local": "مقامی ویڈیو",
+        "corner_radius": "کونوں کی گولائی",
+        "border_thickness": "بارڈر کی موٹائی",
+        "border_opacity": "بارڈر کی شفافیت",
+        "background_overlay": "پس منظر اوورلے",
+        "overlay_color": "اوورلے رنگ",
+        "gradient": "گریڈینٹ",
+        "overlay_style": "اوورلے انداز",
+        "gradient_direction": "گریڈینٹ سمت",
+        "up": "اوپر",
+        "down": "نیچے"
+      }
+    },
+    "footer": {
+      "name": "فوٹر",
+      "settings": {
+        "background_image": {
+          "label": "پس منظر تصویر"
+        },
+        "enable_back_top": {
+          "label": "اوپر جانے کا بٹن فعال کریں"
+        },
+        "separator_line": {
+          "label": "جداکار لکیر",
+          "unset": {
+            "label": "غیر مقرر"
+          },
+          "show_on_homepage": {
+            "label": "ہوم پیج پر دکھائیں"
+          },
+          "show_inner_page": {
+            "label": "اندرونی صفحے پر دکھائیں"
+          },
+          "show_all_page": {
+            "label": "تمام صفحات پر دکھائیں"
+          }
+        },
+        "social_icon": {
+          "content": "سوشل میڈیا آئیکنز",
+          "info": "اپنے سوشل میڈیا اکاؤنٹس دکھانے کے لیے انہیں اپنی تھیم سیٹنگز میں لنک کریں۔"
+        },
+        "show_social": {
+          "label": "سوشل میڈیا آئیکنز دکھائیں"
+        },
+        "country_language": {
+          "content": "ملک/زبان منتخب کنندہ",
+          "info": "ملک/علاقہ شامل کرنے کے لیے اپنی [مارکیٹ سیٹنگز](/admin/settings/markets) پر جائیں۔ زبان شامل کرنے کے لیے اپنی [زبان کی سیٹنگز](/admin/settings/languages) پر جائیں۔"
+        },
+        "enable_country_selector": {
+          "label": "ملک/علاقہ منتخب کنندہ فعال کریں"
+        },
+        "enable_language_selector": {
+          "label": "زبان منتخب کنندہ فعال کریں"
+        },
+        "payment": {
+          "content": "ادائیگی کے طریقے"
+        },
+        "payment_enable": {
+          "label": "ادائیگی آئیکنز دکھائیں"
+        },
+        "copyright": "کاپی رائٹ",
+        "copyright_text": "کاپی رائٹ متن",
+        "same_line_with_country_language": "ملک/زبان کے ساتھ ایک ہی لائن میں",
+        "content_setting": "مواد کی ترتیب",
+        "footer_heading_size": "فوٹر سرخی کا سائز",
+        "header_follow": {
+          "content": "شاپ پر فالو کریں",
+          "info": "صارفین کو آپ کے اسٹور کو Shop ایپ پر فالو کرنے کی اجازت کے لیے Shop Pay فعال ہونا ضروری ہے۔ [مزید جانیں](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop)"
+        },
+        "enable_follow_on_shop": {
+          "label": "شاپ پر فالو فعال کریں"
+        },
+        "policy_source": {
+          "label": "پالیسی کے لنکس",
+          "shop": "اسٹور کی پالیسیاں",
+          "none": "چھپائیں",
+          "info": "صرف تب لاگو ہوتا ہے جب کوئی مینو منتخب نہ ہو۔ اسٹور کی پالیسیاں Shopify کی ترتیبات > پالیسیوں میں شائع شدہ پالیسیوں سے لی جاتی ہیں۔ خالی پالیسیاں چھپا دی جاتی ہیں۔"
+        }
+      },
+      "blocks": {
+        "content_width": {
+          "content_width": "چوڑائی"
+        },
+        "link_list": {
+          "name": "مینیو",
+          "settings": {
+            "heading": {
+              "label": "سرخی"
+            },
+            "menu": {
+              "label": "مینیو",
+              "info": "یہ مینیو ڈراپ ڈاؤن آئٹم کو سپورٹ نہیں کرتا"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "نیوز لیٹر",
+          "info": "سبسکرائبرز خودکار طور پر آپ کی قبول شدہ مارکیٹنگ کسٹمر فہرست میں شامل ہو جاتے ہیں۔ [مزید جانیں](https://help.shopify.com/manual/customers/manage-customers)",
+          "settings": {
+            "heading": {
+              "label": "سرخی"
+            },
+            "description": {
+              "label": "تفصیل"
+            },
+            "button_label": {
+              "label": "بٹن لیبل"
+            },
+            "email_placeholder": {
+              "label": "ای میل پلیس ہولڈر"
+            },
+            "note": {
+              "label": "نوٹ"
+            },
+            "note_source": {
+              "label": "نوٹ کا مواد",
+              "custom": "حسب ضرورت نوٹ",
+              "info": "اسٹور کی پالیسیاں ایک جملہ دکھاتی ہیں جس میں سروس کی شرائط اور پرائیویسی پالیسی کے لنکس ہوتے ہیں۔ غیر موجود پالیسی بغیر لنک کے دکھائی جاتی ہے۔"
+            }
+          }
+        },
+        "store_info": {
+          "name": "اسٹور معلومات",
+          "settings": {
+            "image": "تصویر",
+            "description": "تفصیل",
+            "image_width": "تصویر کی چوڑائی",
+            "store_address": "پتہ دکھائیں",
+            "store_phone": "فون دکھائیں",
+            "store_email": "ای میل دکھائیں"
+          }
+        },
+        "custom_liquid": {
+          "label": "کسٹم لیکویڈ"
+        }
+      }
+    },
+    "google_map": {
+      "name": "گوگل نقشہ",
+      "map_height": {
+        "label": "نقشے کی اونچائی"
+      },
+      "map_iframe": {
+        "label": "گوگل نقشہ آئی فریم",
+        "info": "نقشہ ایمبیڈ کرنے کا طریقہ جاننے کے لیے اس لنک پر عمل کریں [نقشہ ایمبیڈ کرنا](https://developers.google.com/maps/documentation/embed/embedding-map)"
+      }
+    },
+    "header": {
+      "name": "ہیڈر",
+      "header_menu_bottom": "ہیڈر مینیو نیچے",
+      "header_mega_store": "ہیڈر میگا اسٹور",
+      "header_vertical": "ہیڈر عمودی",
+      "settings": {
+        "logo_header": {
+          "content": "لوگو"
+        },
+        "logo": {
+          "label": "لوگو تصویر"
+        },
+        "logo_width": {
+          "unit": "px",
+          "label": "ڈیسک ٹاپ لوگو چوڑائی"
+        },
+        "logo_width_mobile": {
+          "unit": "px",
+          "label": "موبائل لوگو چوڑائی"
+        },
+        "logo_position": {
+          "label": "ڈیسک ٹاپ لوگو پوزیشن",
+          "info": "لوگو پوزیشن موبائل کے لیے خودکار طور پر بہتر بنائی گئی ہے۔",
+          "options__1": {
+            "label": "لوگو بائیں، مینیو مرکز میں"
+          },
+          "options__2": {
+            "label": "لوگو مرکز میں، مینیو بائیں"
+          },
+          "options__3": {
+            "label": "لوگو مرکز میں، مینیو نیچے"
+          }
+        },
+        "transparent_header": {
+          "label": "ہوم پیج پر شفاف",
+          "info": "یقینی بنائیں کہ آپ کے ہوم پیج پر پہلے سیکشن کے طور پر سلائیڈ شو، ٹیکسٹ اوورلے والی ویڈیو، ٹیکسٹ اوورلے والی تصویر موجود ہے۔",
+          "enable_mobile": {
+            "label": "موبائل میں فعال کریں"
+          },
+          "box_menu": {
+            "label": "نیویگیشن کیپسول فعال کریں",
+            "info": "مینیو کو گول پس منظر کنٹینر کے اندر دکھائیں۔"
+          },
+          "text_icon_color": {
+            "label": "متن اور آئیکن رنگ"
+          }
+        },
+        "header_bottom": {
+          "label": "ہیڈر نیچے"
+        },
+        "mega_menu": {
+          "label": "میگا مینیو",
+          "dropdowns_animation": {
+            "label": "ڈراپ ڈاؤن اینیمیشن",
+            "options__1": {
+              "label": "آہستہ ظاہر"
+            },
+            "options__2": {
+              "label": "اوپر سے آہستہ ظاہر"
+            },
+            "options__3": {
+              "label": "نیچے سے اوپر"
+            }
+          },
+          "uppercase_first": {
+            "label": "پہلی سطح بڑے حروف میں"
+          }
+        },
+        "vertical_menu": {
+          "label": "زمرہ جات مینیو",
+          "title": "مینیو عنوان",
+          "background_title": "عنوان پس منظر",
+          "show_thumb_icon": {
+            "label": "تھمب آئیکن دکھائیں"
+          },
+          "enable_vertical_menu": {
+            "label": "عمودی مینیو فعال کریں"
+          },
+          "settings": {
+            "first_menu_icon_1": {
+              "label": "پہلا مینیو آئیکن 1"
+            },
+            "first_menu_icon_2": {
+              "label": "پہلا مینیو آئیکن 2"
+            },
+            "first_menu_icon_3": {
+              "label": "پہلا مینیو آئیکن 3"
+            },
+            "first_menu_icon_4": {
+              "label": "پہلا مینیو آئیکن 4"
+            },
+            "first_menu_icon_5": {
+              "label": "پہلا مینیو آئیکن 5"
+            },
+            "first_menu_icon_6": {
+              "label": "پہلا مینیو آئیکن 6"
+            },
+            "first_menu_icon_7": {
+              "label": "پہلا مینیو آئیکن 7"
+            },
+            "first_menu_icon_8": {
+              "label": "پہلا مینیو آئیکن 8"
+            },
+            "first_menu_icon_9": {
+              "label": "پہلا مینیو آئیکن 9"
+            },
+            "first_menu_icon_10": {
+              "label": "پہلا مینیو آئیکن 10"
+            }
+          }
+        },
+        "menu_label": {
+          "label": "مینیو لیبل",
+          "label1": {
+            "content": "=== ہاٹ ===",
+            "text": "ہاٹ لیبل",
+            "color": "رنگ",
+            "background": "پس منظر رنگ"
+          },
+          "label2": {
+            "content": "=== نیا ===",
+            "text": "نیا لیبل",
+            "color": "رنگ",
+            "background": "پس منظر رنگ"
+          },
+          "label3": {
+            "content": "=== سیل ===",
+            "text": "سیل لیبل",
+            "color": "رنگ",
+            "background": "پس منظر رنگ"
+          },
+          "label4": {
+            "content": "=== مقبول ===",
+            "text": "مقبول لیبل",
+            "color": "رنگ",
+            "background": "پس منظر رنگ"
+          }
+        },
+        "menu_mobile": {
+          "label": "موبائل مینیو",
+          "title": "موبائل مینیو عنوان",
+          "color_title": "عنوان",
+          "background_title": "پس منظر",
+          "redirect_to_link": {
+            "label": "مینیو پیرنٹ آئٹم پر کلک سے لنک پر جائیں"
+          },
+          "collection_list": {
+            "label": "کلیکشن فہرست"
+          },
+          "menu_tab": {
+            "label": "مینیو ٹیب",
+            "options__1": {
+              "label": "غیر مقرر"
+            },
+            "options__2": {
+              "label": "عمودی مینیو آئٹم"
+            },
+            "options__3": {
+              "label": "کسٹم کلیکشن فہرست"
+            }
+          }
+        },
+        "addons": {
+          "label": "اضافی خصوصیات",
+          "show_search_icon": {
+            "label": "تلاش آئیکن دکھائیں"
+          },
+          "show_account": {
+            "label": "اکاؤنٹ دکھائیں"
+          },
+          "show_account_icon": {
+            "label": "اکاؤنٹ آئیکن دکھائیں"
+          },
+          "show_shopping_cart": {
+            "label": "شاپنگ کارٹ دکھائیں"
+          },
+          "show_wishlist_icon": {
+            "label": "خواہش فہرست آئیکن دکھائیں"
+          },
+          "show_currency": {
+            "label": "کرنسی دکھائیں"
+          },
+          "show_language": {
+            "label": "زبان دکھائیں"
+          },
+          "show_recently_viewed": {
+            "label": "حال ہی میں دیکھے گئے دکھائیں"
+          }
+        },
+        "menu": {
+          "header": "نیویگیشن",
+          "label": "مینیو",
+          "uppercase": "پہلی سطح بڑے حروف میں"
+        },
+        "sticky_header_type": {
+          "label": "چپچپا ہیڈر",
+          "options__1": {
+            "label": "غیر مقرر"
+          },
+          "options__2": {
+            "label": "اوپر اسکرول پر"
+          },
+          "options__3": {
+            "label": "ہمیشہ"
+          }
+        },
+        "sticky_header_mobile": {
+          "label": "موبائل پر چپچپا فعال کریں"
+        },
+        "show_border_bottom": {
+          "label": "بارڈر دکھائیں"
+        },
+        "show_border_top": {
+          "label": "اوپر بارڈر دکھائیں"
+        },
+        "mobile_settings": {
+          "header": "موبائل سیٹنگز",
+          "media_type": {
+            "label": "میڈیا قسم",
+            "option_1": "کلیکشن",
+            "option_2": "بینر تصویر",
+            "option_3": "کوئی نہیں"
+          },
+          "banner_title": "عنوان",
+          "collection": "کلیکشن",
+          "banner_img": "بینر تصویر",
+          "link": "بینر لنک"
+        },
+        "blocks": {
+          "description": "صرف ڈیسک ٹاپ پر دکھائیں، موبائل مینیو میں ہٹا دیا جائے گا",
+          "menu_item": {
+            "label": "مینیو آئٹم",
+            "info": "میگا مینیو ڈراپ ڈاؤن دکھانے کے لیے لیول 1 مینیو کا نام درج کریں۔ بڑے اور چھوٹے حروف میں فرق کریں۔ [مزید جانیں۔]()",
+            "open_link_newtab": {
+              "label": "لنک نئے ٹیب میں کھولیں"
+            },
+            "item_label": {
+              "label": "لیبل منتخب کریں",
+              "unset": "غیر مقرر",
+              "hot": "ہاٹ",
+              "new": "نیا",
+              "sale": "سیل",
+              "popular": "مقبول"
+            },
+            "submenu": {
+              "label": "ذیلی مینیو"
+            },
+            "full_width": {
+              "label": "مکمل چوڑائی",
+              "info": "میگا مینیو کسٹم چوڑائی ترتیب کو اووررائیڈ کریں"
+            },
+            "center_submenu": "ذیلی مینیو مرکز میں"
+          },
+          "menu_column": {
+            "label": "ڈیسک ٹاپ مینیو کالمز"
+          },
+          "mega_custom_width": {
+            "label": "میگا مینیو کسٹم چوڑائی"
+          },
+          "promotion": {
+            "name": "بینر تصویر والا میگا مینیو",
+            "position": {
+              "label": "بینر پوزیشن",
+              "left": "بائیں",
+              "right": "دائیں"
+            },
+            "style": {
+              "label": "بینر انداز",
+              "style_1": "افقی",
+              "style_2": "عمودی"
+            },
+            "upload_image_width": "چوڑائی",
+            "upload_image": "تصویر",
+            "label": "بینر تصویر",
+            "promotion_1": {
+              "label": "بینر تصویر 1",
+              "link": "لنک"
+            },
+            "promotion_2": {
+              "label": "بینر تصویر 2",
+              "link": "لنک"
+            }
+          },
+          "product": {
+            "all": {
+              "header": "مصنوعات"
+            },
+            "name": "مصنوعات والا میگا مینیو",
+            "width": "چوڑائی",
+            "product_1": "مصنوعات 1",
+            "product_2": "مصنوعات 2",
+            "product_3": "مصنوعات 3"
+          },
+          "collection": {
+            "all": {
+              "header": "کلیکشن"
+            },
+            "width": "چوڑائی",
+            "collection_1": "کلیکشن 1",
+            "collection_2": "کلیکشن 2",
+            "collection_3": "کلیکشن 3",
+            "name": "کلیکشن والا میگا مینیو"
+          }
+        }
+      }
+    },
+    "help-center": {
+      "name": "امدادی مرکز",
+      "settings": {
+        "button": {
+          "label": "بٹن کا لیبل",
+          "link": "بٹن کا لنک"
+        },
+        "image_size": {
+          "label": "تصویر کا سائز"
+        },
+        "description_2": {
+          "label": "تفصیل 2"
+        }
+      }
+    },
+    "html_custom": {
+      "name": "حسب ضرورت HTML",
+      "html": {
+        "label": "HTML",
+        "info": "آپ کو ویب ڈیزائن کی زبانوں جیسے HTML اور CSS سے واقف ہونا چاہیے۔"
+      }
+    },
+    "icon_box": {
+      "name": "آئیکن باکس",
+      "settings": {
+        "type": {
+          "label": "قسم",
+          "default": {
+            "label": "ڈیفالٹ"
+          },
+          "frame": {
+            "label": "فریم"
+          },
+          "border_between": {
+            "label": "آئٹمز کے درمیان بارڈر"
+          },
+          "background_color": {
+            "label": "پس منظر کا رنگ",
+            "enable": "پس منظر کا رنگ فعال کریں"
+          }
+        },
+        "icon_setting": {
+          "label": "آئیکن کی ترتیب"
+        },
+        "icon_position": {
+          "label": "آئیکن کی پوزیشن",
+          "top": {
+            "label": "اوپر"
+          },
+          "right": {
+            "label": "دائیں"
+          },
+          "bottom": {
+            "label": "نیچے"
+          },
+          "left": {
+            "label": "بائیں"
+          }
+        },
+        "icon_size": {
+          "label": "آئیکن کا سائز"
+        }
+      }
+    },
+    "image-comparison-slider": {
+      "name": "تصویر موازنہ سلائیڈر",
+      "settings": {
+        "image": {
+          "label": "پہلے اور بعد کی تصویر",
+          "before": "پہلے کی تصویر",
+          "after": "بعد کی تصویر",
+          "position": {
+            "label": "پوزیشن",
+            "options__1": {
+              "label": "بائیں"
+            },
+            "options__2": {
+              "label": "دائیں"
+            }
+          }
+        },
+        "show_after_before_text": {
+          "label": "پہلے/بعد کا متن دکھائیں"
+        }
+      },
+      "blocks": {
+        "product": {
+          "name": "پروڈکٹ"
+        },
+        "image_banner": {
+          "name": "بینر آئٹم",
+          "settings": {
+            "image_label": "بینر تصویر",
+            "image_info": "950 x 700px تجویز کردہ",
+            "image_mobile_label": "موبائل کے لیے بینر تصویر",
+            "image_mobile_info": "380 x 280px تجویز کردہ"
+          }
+        }
+      },
+      "presets": {
+        "name": "تصویر موازنہ سلائیڈر"
+      }
+    },
+    "image_with_text_overlay": {
+      "name": "متن کے ساتھ تصویر",
+      "settings": {
+        "show_product_carousel": {
+          "products": "پروڈکٹ کیروسل"
+        }
+      },
+      "blocks": {
+        "timer": {
+          "name": "ٹائمر",
+          "settings": {
+            "end_time": {
+              "label": "اختتامی وقت",
+              "info": "مثلاً mm-dd-yyyy hh:mm:ss"
+            },
+            "expired_message": {
+              "label": "میعاد ختم ہونے کا پیغام",
+              "info": "یہ پیغام اس وقت دکھایا جائے گا جب وقت ختم ہو جائے گا۔"
+            },
+            "style": {
+              "label": "انداز",
+              "normal": "عام",
+              "highlight": "نمایاں"
+            }
+          }
+        }
+      }
+    },
+    "instagram": {
+      "name": "Instagram",
+      "settings": {
+        "instagram_settings": {
+          "header": "Instagram کی ترتیبات",
+          "instagram_image_source": {
+            "label": "Instagram تصویر کا ماخذ",
+            "manual_upload": "دستی اپ لوڈ",
+            "generate_via_instagram_access_token": "Instagram رسائی ٹوکن کے ذریعے تیار کریں",
+            "info": "اگر آپ دستی اپ لوڈ منتخب کرتے ہیں تو براہ کرم ایک بلاک شامل کریں اور تصویر اپ لوڈ کریں"
+          },
+          "instagram_access_token": "Instagram رسائی ٹوکن"
+        }
+      },
+      "blocks": {
+        "name": "Instagram میڈیا اپ لوڈ",
+        "image": "تصویر",
+        "local_video": "مقامی ویڈیو",
+        "link": "لنک"
+      }
+    },
+    "instagram-shop": {
+      "name": "Instagram شاپ",
+      "settings": {
+        "instagram_settings": {
+          "header": "Instagram کی ترتیبات",
+          "instagram_image_source": {
+            "label": "Instagram تصویر کا ماخذ",
+            "manual_upload": "دستی اپ لوڈ",
+            "generate_via_instagram_access_token": "Instagram رسائی ٹوکن کے ذریعے تیار کریں",
+            "info": "اگر آپ دستی اپ لوڈ منتخب کرتے ہیں تو براہ کرم ایک بلاک شامل کریں اور تصویر اپ لوڈ کریں"
+          },
+          "instagram_access_token": "Instagram رسائی ٹوکن"
+        }
+      },
+      "blocks": {
+        "name": "Instagram شاپ",
+        "image": "تصویر",
+        "local_video": "مقامی ویڈیو",
+        "link": "Instagram لنک",
+        "more_info": "مزید معلومات",
+        "instagram_post_name": "Instagram پوسٹ کا نام",
+        "product__1": {
+          "name": "پروڈکٹ 1",
+          "product": "پروڈکٹ",
+          "offset_top": "اوپر سے فاصلہ",
+          "offset_left": "بائیں سے فاصلہ"
+        },
+        "product__2": {
+          "name": "پروڈکٹ 2",
+          "product": "پروڈکٹ",
+          "offset_top": "اوپر سے فاصلہ",
+          "offset_left": "بائیں سے فاصلہ"
+        },
+        "product__3": {
+          "name": "پروڈکٹ 3",
+          "product": "پروڈکٹ",
+          "offset_top": "اوپر سے فاصلہ",
+          "offset_left": "بائیں سے فاصلہ"
+        },
+        "product__4": {
+          "name": "پروڈکٹ 4",
+          "product": "پروڈکٹ",
+          "offset_top": "اوپر سے فاصلہ",
+          "offset_left": "بائیں سے فاصلہ"
+        },
+        "product__5": {
+          "name": "پروڈکٹ 5",
+          "product": "پروڈکٹ",
+          "offset_top": "اوپر سے فاصلہ",
+          "offset_left": "بائیں سے فاصلہ"
+        }
+      }
+    },
+    "lookbook-image": {
+      "name": "لُک بُک تصویر",
+      "settings": {
+        "lookbook_image": {
+          "header": "لُک بُک تصویر",
+          "position": {
+            "label": "پوزیشن",
+            "left": "بائیں",
+            "right": "دائیں"
+          },
+          "hotspot_style": {
+            "label": "ہاٹ اسپاٹ انداز",
+            "plus": "پلس",
+            "dot": "نقطہ"
+          },
+          "action_when_click_on_hotspot": {
+            "label": "ہاٹ اسپاٹ پر کلک کی کارروائی",
+            "open": "پاپ اپ کھولیں",
+            "go_to_page": "پروڈکٹ کی تفصیل والے صفحے پر جائیں"
+          }
+        }
+      },
+      "blocks": {
+        "name": "لُک بُک آئٹم",
+        "lookbook_image": "لُک بُک تصویر",
+        "product__1": {
+          "name": "پروڈکٹ 1",
+          "product": "پروڈکٹ",
+          "offset_top": "اوپر سے فاصلہ",
+          "offset_left": "بائیں سے فاصلہ"
+        },
+        "product__2": {
+          "name": "پروڈکٹ 2",
+          "product": "پروڈکٹ",
+          "offset_top": "اوپر سے فاصلہ",
+          "offset_left": "بائیں سے فاصلہ"
+        },
+        "product__3": {
+          "name": "پروڈکٹ 3",
+          "product": "پروڈکٹ",
+          "offset_top": "اوپر سے فاصلہ",
+          "offset_left": "بائیں سے فاصلہ"
+        },
+        "product__4": {
+          "name": "پروڈکٹ 4",
+          "product": "پروڈکٹ",
+          "offset_top": "اوپر سے فاصلہ",
+          "offset_left": "بائیں سے فاصلہ"
+        },
+        "product__5": {
+          "name": "پروڈکٹ 5",
+          "product": "پروڈکٹ",
+          "offset_top": "اوپر سے فاصلہ",
+          "offset_left": "بائیں سے فاصلہ"
+        }
+      }
+    },
+    "lookbook-product": {
+      "name": "لُک بُک پروڈکٹ",
+      "settings": {
+        "lookbook_image": {
+          "header": "لُک بُک تصویر",
+          "content": "لُک بُک مواد",
+          "image": "تصویر",
+          "position": {
+            "label": "پوزیشن",
+            "left": "بائیں",
+            "right": "دائیں"
+          },
+          "hotspot_style": {
+            "label": "ہاٹ اسپاٹ انداز",
+            "plus": "پلس",
+            "dot": "نقطہ"
+          }
+        }
+      },
+      "blocks": {
+        "name": "پروڈکٹ شامل کریں",
+        "product": "پروڈکٹ",
+        "position": {
+          "header": "پوزیشن",
+          "offset_top": "اوپر سے فاصلہ",
+          "offset_left": "بائیں سے فاصلہ"
+        }
+      }
+    },
+    "main-article": {
+      "name": "بلاگ پوسٹ",
+      "blocks": {
+        "featured_image": {
+          "label": "نمایاں تصویر",
+          "settings": {
+            "image_height": {
+              "label": "تصویر کی اونچائی",
+              "options__1": {
+                "label": "تصویر کے مطابق"
+              },
+              "options__2": {
+                "label": "چھوٹا"
+              },
+              "options__3": {
+                "label": "درمیانہ"
+              },
+              "options__4": {
+                "label": "بڑا"
+              }
+            }
+          }
+        },
+        "related": {
+          "heading": "سرخی",
+          "title": "متعلقہ مضامین"
+        },
+        "title": {
+          "label": "عنوان"
+        },
+        "blog_meta": {
+          "label": "بلاگ میٹا"
+        },
+        "category": {
+          "label": "زمرہ"
+        },
+        "content": {
+          "label": "مواد"
+        },
+        "share": {
+          "label": "شیئر کریں"
+        },
+        "tag": {
+          "label": "ٹیگ"
+        },
+        "prev_next_articles": {
+          "label": "پچھلے اور اگلے مضامین"
+        },
+        "content_article": {
+          "label": "مواد"
+        }
+      }
+    },
+    "main-blog": {
+      "blocks": {
+        "Categories": {
+          "name": "زمرے",
+          "settings": {
+            "menu": {
+              "info": "صرف پہلی سطح کے مینیو آئٹمز دکھاتا ہے۔",
+              "label": "مینیو منتخب کریں"
+            },
+            "title": {
+              "label": "سرخی"
+            }
+          }
+        },
+        "image_banner": {
+          "name": "بینر تصویر",
+          "settings": {
+            "image": {
+              "label": "تصویر اپ لوڈ کریں"
+            },
+            "open_link": {
+              "label": "نئے ٹیب میں کھولیں"
+            },
+            "url": {
+              "label": "لنک"
+            }
+          }
+        },
+        "recent_post": {
+          "name": "حالیہ پوسٹ",
+          "settings": {
+            "maximum": {
+              "label": "دکھانے والے آئٹمز"
+            },
+            "title": {
+              "label": "سرخی"
+            }
+          }
+        },
+        "tags": {
+          "name": "بلاگ ٹیگز",
+          "settings": {
+            "title": {
+              "label": "سرخی"
+            }
+          }
+        }
+      },
+      "name": "بلاگ پوسٹس",
+      "settings": {
+        "blog": {
+          "items_per_row_on_desktop": {
+            "info": "صرف اس وقت کام کرتا ہے جب لے آؤٹ ترتیب میں گرڈ منتخب ہو"
+          },
+          "layout": {
+            "grid": "گرڈ",
+            "label": "لے آؤٹ",
+            "list": "فہرست"
+          }
+        },
+        "blog_setting": {
+          "readmore": {
+            "label": "مزید پڑھیں بٹن کا انداز",
+            "link": "لنک",
+            "primary": "بنیادی",
+            "secondary": "ثانوی"
+          },
+          "show_author": "پوسٹ کے مصنف کو دکھائیں",
+          "show_comment_count": "تبصروں کی تعداد دکھائیں",
+          "show_date": "اشاعت کی تاریخ دکھائیں",
+          "show_excerpts": "پوسٹ کا خلاصہ دکھائیں",
+          "show_readmore": "مزید پڑھیں بٹن دکھائیں"
+        },
+        "header": {
+          "blog": "بلاگ",
+          "posts": "پوسٹس کی ترتیبات",
+          "sidebar": "سائیڈ بار"
+        },
+        "sidebar": {
+          "enable": "سائیڈ بار فعال کریں",
+          "sidebar_position": {
+            "label": "ڈیسک ٹاپ سائیڈ بار کی پوزیشن",
+            "left": "بائیں",
+            "right": "دائیں"
+          }
+        }
+      }
+    },
+    "main-cart-items": {
+      "name": "مرکزی کارٹ",
+      "settings": {
+        "delivery": {
+          "label": "ڈیلیوری"
+        },
+        "eb_cart_note": "کارٹ نوٹس فعال کریں",
+        "guarantee": {
+          "label": "ضمانت"
+        },
+        "icon_box": {
+          "heading": "آئیکن باکس",
+          "icon_box_1": "آئیکن باکس 1",
+          "icon_box_2": "آئیکن باکس 2",
+          "icon_box_3": "آئیکن باکس 3"
+        },
+        "payment": {
+          "icon_list_width": "Icon list width",
+          "label": "ادائیگی"
+        },
+        "show_estimate_shipping": "تخمینی شپنگ دکھائیں"
+      }
+    },
+    "main-page": {
+      "name": "مرکزی صفحہ"
+    },
+    "main-password-content": {
+      "name": "پاس ورڈ کا مرکزی صفحہ",
+      "settings": {
+        "banner_img": {
+          "label": "تصویر"
+        },
+        "banner_position": {
+          "label": "پوزیشن",
+          "options__1": {
+            "label": "بائیں"
+          },
+          "options__2": {
+            "label": "دائیں"
+          }
+        },
+        "banner_width": {
+          "label": "بینر کی چوڑائی"
+        },
+        "content_width": {
+          "label": "مواد کی زیادہ سے زیادہ چوڑائی"
+        },
+        "enable_banner": {
+          "label": "بینر دکھائیں"
+        },
+        "header__1": {
+          "content": "لوگو",
+          "info": "تھیم ترتیبات میں اپنا لوگو تبدیل کریں"
+        },
+        "header__2": {
+          "content": "مواد کی ترتیب"
+        },
+        "text_horizontal_position": {
+          "label": "مواد (افقی پوزیشن)",
+          "options__1": {
+            "label": "بائیں"
+          },
+          "options__2": {
+            "label": "مرکز"
+          },
+          "options__3": {
+            "label": "دائیں"
+          }
+        },
+        "text_position": {
+          "label": "مواد (عمودی پوزیشن)",
+          "options__1": {
+            "label": "اوپر"
+          },
+          "options__2": {
+            "label": "مرکز"
+          },
+          "options__3": {
+            "label": "نیچے"
+          }
+        }
+      }
+    },
+    "main-password-footer": {
+      "name": "پاس ورڈ فوٹر"
+    },
+    "main-password-header": {
+      "name": "پاس ورڈ ہیڈر",
+      "settings": {
+        "logo": {
+          "label": "لوگو تصویر"
+        },
+        "logo_header": {
+          "content": "لوگو"
+        },
+        "logo_help": {
+          "content": "مدد"
+        },
+        "logo_width": {
+          "label": "ڈیسک ٹاپ لوگو کی چوڑائی",
+          "unit": "px"
+        },
+        "logo_width_mobile": {
+          "label": "موبائل لوگو کی چوڑائی",
+          "unit": "px"
+        }
+      }
+    },
+    "main-product": {
+      "blocks": {
+        "badges": {
+          "name": "مصنوعات کے بیجز"
+        },
+        "buy_buttons": {
+          "name": "خریداری کے بٹن",
+          "settings": {
+            "show_compare": "موازنہ دکھائیں",
+            "show_dynamic_checkout": {
+              "info": "آپ کے اسٹور پر دستیاب ادائیگی کے طریقوں کا استعمال کرتے ہوئے، صارفین اپنا پسندیدہ آپشن دیکھتے ہیں، جیسے PayPal یا Apple Pay۔ [مزید جانیں](https://help.shopify.com/manual/using-themes/change-the-layout/dynamic-checkout)",
+              "label": "ڈائنامک چیک آؤٹ بٹن دکھائیں"
+            },
+            "show_gift_card_recipient": {
+              "info": "خریداروں کو ذاتی پیغام کے ساتھ طے شدہ تاریخ پر گفٹ کارڈ بھیجنے کی اجازت دیتا ہے۔ [مزید جانیں](https://help.shopify.com/manual/online-store/themes/customizing-themes/add-gift-card-recipient-fields)",
+              "label": "گفٹ کارڈز کے لیے وصول کنندہ کی معلومات کا فارم دکھائیں"
+            },
+            "show_wishlist": "خواہش کی فہرست دکھائیں"
+          }
+        },
+        "collapsible_row": {
+          "name": "کھلنے اور بند ہونے والی قطار",
+          "settings": {
+            "content": "مواد",
+            "heading": "سرخی",
+            "open": {
+              "label": "مواد کھولیں"
+            },
+            "use_product_description": "مصنوعات کی تفصیل استعمال کریں"
+          }
+        },
+        "complementary_products": {
+          "name": "تکمیلی مصنوعات",
+          "settings": {
+            "heading": {
+              "label": "سرخی"
+            },
+            "paragraph": {
+              "content": "تکمیلی مصنوعات منتخب کرنے کے لیے Search & Discovery ایپ شامل کریں۔ [مزید جانیں](https://help.shopify.com/manual/online-store/search-and-discovery/product-recommendations)"
+            },
+            "product_card": {
+              "enable_quick_add": "فوری اضافہ بٹن فعال کریں",
+              "header": "مصنوعات کارڈ"
+            },
+            "product_list_limit": {
+              "label": "دکھانے کے لیے زیادہ سے زیادہ مصنوعات"
+            },
+            "products_per_page": {
+              "label": "فی صفحہ مصنوعات کی تعداد"
+            },
+            "show_navigation": "نیویگیشن دکھائیں",
+            "show_pagination": "صفحہ بندی دکھائیں"
+          }
+        },
+        "countdown_timer": {
+          "name": "الٹی گنتی ٹائمر",
+          "settings": {
+            "content": "مواد",
+            "info": "الٹی گنتی ٹائمر ترتیب دینے کا طریقہ جاننے کے لیے اس لنک پر عمل کریں [الٹی گنتی ٹائمر ترتیب دینے کا طریقہ]()",
+            "timer_style": {
+              "default": "ڈیفالٹ",
+              "highlight": "نمایاں",
+              "label": "انداز"
+            }
+          }
+        },
+        "custom_liquid": {
+          "name": "حسب ضرورت لیکوئڈ",
+          "settings": {
+            "custom_liquid": {
+              "info": "اعلیٰ حسب ضرورت تبدیلیوں کے لیے ایپ اسنیپٹس یا دیگر Liquid کوڈ شامل کریں۔",
+              "label": "حسب ضرورت لیکوئڈ"
+            }
+          }
+        },
+        "delivery_return": {
+          "name": "ڈیلیوری اور واپسی",
+          "settings": {
+            "delivery_content": {
+              "content": "مواد",
+              "header": "ڈیلیوری مواد",
+              "icon": {
+                "label": "آئیکن",
+                "options__1": "جہاز"
+              }
+            },
+            "design_type": {
+              "label": "ڈیزائن",
+              "option__1": "عمودی",
+              "option__2": "افقی"
+            },
+            "discount_content": {
+              "content": "مواد",
+              "header": "رعایتی مواد",
+              "icon": {
+                "label": "آئیکن",
+                "options__1": "رعایت"
+              }
+            },
+            "return_content": {
+              "content": "مواد",
+              "header": "واپسی مواد",
+              "icon": {
+                "label": "آئیکن",
+                "options__1": "آرڈر واپسی"
+              }
+            }
+          }
+        },
+        "live_view": {
+          "name": "براہ راست مشاہدہ",
+          "settings": {
+            "content": "مواد",
+            "interval_time": "وقفے کا وقت",
+            "max_number": "زیادہ سے زیادہ تعداد",
+            "min_number": "کم از کم تعداد"
+          }
+        },
+        "model_size": {
+          "name": "ماڈل سائز"
+        },
+        "more_colors": {
+          "name": "مزید رنگ",
+          "settings": {
+            "heading": "سرخی",
+            "image_width": "تصویر کی چوڑائی",
+            "info": "مزید رنگ ترتیب دینے کا طریقہ جاننے کے لیے اس لنک پر عمل کریں [مزید رنگ ترتیب دینے کا طریقہ](https://help.shopify.com/manual/online-store/themes/customizing-themes/add-gift-card-recipient-fields)"
+          }
+        },
+        "notify_when_restock": {
+          "name": "دوبارہ اسٹاک پر مطلع کریں"
+        },
+        "pickup_avaiability": {
+          "name": "پک اپ دستیابی"
+        },
+        "price": {
+          "name": "قیمت"
+        },
+        "product_addons": {
+          "name": "مصنوعات کے اضافی فیچرز",
+          "settings": {
+            "show_ask_question": "سوال پوچھیں دکھائیں",
+            "show_compare_color": "موازنہ رنگ دکھائیں",
+            "show_share": "شیئر دکھائیں"
+          }
+        },
+        "product_custom_field": {
+          "name": "مصنوعات کا حسب ضرورت فیلڈ",
+          "settings": {
+            "description": "تفصیل",
+            "field_label": "فیلڈ لیبل",
+            "field_type": {
+              "enable_field_image": "فیلڈ تصویر فعال کریں",
+              "enable_field_text": "فیلڈ متن فعال کریں",
+              "field_image": "فیلڈ تصویر",
+              "label": "فیلڈ کی قسم",
+              "text": "فیلڈ متن",
+              "upload_image": "تصویر اپ لوڈ کریں"
+            },
+            "heading": "سرخی"
+          }
+        },
+        "product_grouped": {
+          "name": "گروپ شدہ مصنوعات",
+          "settings": {
+            "heading": "سرخی",
+            "info": "گروپ شدہ مصنوعات ترتیب دینے کا طریقہ جاننے کے لیے اس لنک پر عمل کریں [گروپ شدہ مصنوعات ترتیب دینے کا طریقہ](https://help.shopify.com/manual/online-store/themes/customizing-themes/add-gift-card-recipient-fields)"
+          }
+        },
+        "product_meta": {
+          "name": "مصنوعات میٹا",
+          "settings": {
+            "barcode_info": "بارکوڈ استعمال کرنے کا طریقہ جاننے کے لیے اس لنک پر عمل کریں [بارکوڈ استعمال کرنے کا طریقہ](https://help.shopify.com/en/manual/shipping/understanding-shipping/barcodes)",
+            "show_available": "دستیابی دکھائیں",
+            "show_barcode": "بارکوڈ دکھائیں",
+            "show_collections": "مجموعے دکھائیں",
+            "show_sku": "SKU دکھائیں",
+            "show_tags": "ٹیگز دکھائیں",
+            "show_type": "قسم دکھائیں",
+            "show_vendor": "فروخت کنندہ دکھائیں"
+          }
+        },
+        "review_and_sold": {
+          "name": "جائزہ اور فروخت",
+          "settings": {
+            "fake_sold_products": {
+              "header": "فرضی فروخت شدہ مصنوعات",
+              "hours": {
+                "info": "مثال: 10,12,15,16,18,20,24",
+                "label": "گھنٹے"
+              },
+              "show_sold_products": "فروخت شدہ مصنوعات دکھائیں",
+              "sold": {
+                "info": "مثال: 8,10,12,15,17,22",
+                "label": "فروخت شدہ"
+              }
+            },
+            "show_review": "جائزہ دکھائیں"
+          }
+        },
+        "short_description": {
+          "name": "مختصر تفصیل",
+          "settings": {
+            "excerpt_length": "اقتباس کی لمبائی (عدد)"
+          }
+        },
+        "stock_countdown": {
+          "name": "اسٹاک الٹی گنتی",
+          "settings": {
+            "message": {
+              "info": "اسٹاک میں باقی مصنوعات کی مقدار دکھانے کے لیے شارٹ کوڈ [count] استعمال کریں۔ آپ اس شارٹ کوڈ کو کہیں بھی ہٹا یا رکھ سکتے ہیں",
+              "label": "پیغام"
+            },
+            "stock_items": {
+              "info": "جب (X) سے کم آئٹمز اسٹاک میں ہوں تو دکھائیں",
+              "label": "اسٹاک آئٹمز"
+            }
+          }
+        },
+        "text": {
+          "name": "متن",
+          "settings": {
+            "content": "مواد",
+            "heading": "سرخی"
+          }
+        },
+        "title": {
+          "name": "مصنوعات کا عنوان"
+        },
+        "trust_badge": {
+          "name": "اعتماد کا بیج",
+          "settings": {
+            "image_width": "تصویر کی چوڑائی",
+            "message": "پیغام",
+            "show_icon": "آئیکن دکھائیں",
+            "trust_badge_image": "اعتماد بیج تصویر",
+            "trust_badge_image_info": "Optional. Replaces the payment icons enabled on your store."
+          }
+        },
+        "variant_picker": {
+          "name": "مختلف قسم کا انتخاب",
+          "settings": {
+            "learn_how": "[اس سیکشن کو استعمال کرنے کا طریقہ جانیں](https://support.nextsky.co/glozin/get-started/custom-data/create-required-metafields/#7-custom-size-chart)",
+            "picker_type": {
+              "label": "قسم",
+              "options__1": {
+                "label": "ڈراپ ڈاؤن"
+              },
+              "options__2": {
+                "label": "پلز"
+              }
+            },
+            "show_size_guide": {
+              "label": "قسم",
+              "options__1": {
+                "label": "کوئی نہیں"
+              },
+              "options__2": {
+                "label": "صفحہ"
+              },
+              "options__3": {
+                "label": "تصویر"
+              }
+            },
+            "size_guide": {
+              "heading": "سائز چارٹ",
+              "info": "صفحہ ہینڈل درج کریں، مثلاً size-guide۔",
+              "settings": {
+                "custom_size_guide": {
+                  "info__image": "مصنوعات یا مجموعہ کے لیے سائز چارٹ تصاویر استعمال کرنے کے لیے، نیم اسپیس اور کلید کے ساتھ میٹا فیلڈ بنائیں: \"custom.size_guide_img\" (File یا List of files)۔",
+                  "info__page": "مصنوعات یا مجموعہ کے لیے حسب ضرورت سائز چارٹ صفحہ استعمال کرنے کے لیے، نیم اسپیس اور کلید کے ساتھ میٹا فیلڈ بنائیں: \"custom.size_chart\" (Page type)۔",
+                  "label": "حسب ضرورت سائز چارٹ"
+                },
+                "size_guide_label": "سائز چارٹ لیبل",
+                "size_guide_page": "سائز چارٹ صفحہ"
+              }
+            }
+          }
+        }
+      },
+      "name": "مصنوعات کی معلومات",
+      "settings": {
+        "all": {
+          "enable_skeleton_loading": "اسکیلیٹن لوڈنگ فعال کریں",
+          "enable_sticky_content_on_desktop": "ڈیسک ٹاپ پر اسٹکی مواد فعال کریں"
+        },
+        "color_swatches": {
+          "header": "رنگ نمونے",
+          "user_variants_image_group": {
+            "info": "مختلف اقسام کی تصویری گروپ ترتیب دینے کے لیے دستاویز پر عمل کریں [مزید پڑھیں](https://blueskytechco.gitbook.io/glimo-shopify/product-page-settings/variant-image-group)",
+            "label": "مختلف اقسام کی تصویری گروپ استعمال کریں"
+          }
+        },
+        "frequently_bought_together": {
+          "enable": "اکثر ایک ساتھ خریدا گیا فعال کریں",
+          "header": "اکثر ایک ساتھ خریدا گیا"
+        },
+        "media": {
+          "desktop_layout": {
+            "grid_1_column": "گرڈ 1 کالم",
+            "grid_2_column": "گرڈ 2 کالم",
+            "hidden_thumbnail": "پوشیدہ تھمب نیل",
+            "label": "ڈیسک ٹاپ لے آؤٹ",
+            "stack": "اسٹیک",
+            "thumbnail_bottom": "تھمب نیل نیچے",
+            "thumbnail_left": "تھمب نیل بائیں"
+          },
+          "desktop_media_width": "ڈیسک ٹاپ میڈیا چوڑائی",
+          "enable_video_autoplay": {
+            "info": "خودکار پلے کی اجازت کے لیے ویڈیوز خود بخود خاموش کر دی جاتی ہیں",
+            "label": "ویڈیو خودکار پلے فعال کریں"
+          },
+          "enable_video_looping": "ویڈیو لوپنگ فعال کریں",
+          "header": "میڈیا",
+          "image_zoom": {
+            "external_zoom": "بیرونی زوم",
+            "inner_zoom_circle": "اندرونی زوم دائرہ",
+            "inner_zoom_square": "اندرونی زوم مربع",
+            "label": "تصویر زوم",
+            "no_zoom": "کوئی زوم نہیں",
+            "open_lightbox": "لائٹ باکس کھولیں"
+          },
+          "paragraph": "میڈیا اقسام کے بارے میں مزید جانیں"
+        },
+        "mobile_options": {
+          "hidden_thumbnail": "پوشیدہ تھمب نیلز",
+          "info": "صرف اس وقت کام کرتا ہے جب آپ ڈیسک ٹاپ لے آؤٹ ترتیبات میں تھمب نیل بائیں یا تھمب نیل نیچے منتخب کریں",
+          "label": "موبائل اختیارات",
+          "show_thumbnails": "تھمب نیلز دکھائیں"
+        },
+        "sticky_add_to_cart": {
+          "enable_on_desktop": "ڈیسک ٹاپ پر فعال کریں",
+          "enable_on_mobile": "موبائل پر فعال کریں",
+          "header": "اسٹکی کارٹ میں شامل کریں"
+        }
+      }
+    },
+    "mobile-navigation-bar": {
+      "blocks": {
+        "account": "اکاؤنٹ",
+        "cart": "کارٹ",
+        "currency": "کرنسی",
+        "homepage": "ہوم پیج",
+        "language": "زبان",
+        "shop": "دکان",
+        "wishlist": "خواہش کی فہرست"
+      },
+      "info": "یہ سیکشن صرف موبائل پر ظاہر ہوتا ہے۔ براہ کرم موبائل ویو پر جائیں۔",
+      "name": "موبائل نیویگیشن بار",
+      "settings": {
+        "show_account": "اکاؤنٹ دکھائیں",
+        "show_cart": "کارٹ دکھائیں",
+        "show_homepage": "ہوم پیج دکھائیں",
+        "show_section": "موبائل نیویگیشن بار فعال کریں",
+        "show_shop": "دکان دکھائیں",
+        "show_wishlist": "خواہش کی فہرست دکھائیں"
+      }
+    },
+    "multi_content": {
+      "block_settings": {
+        "equal_height_adjustment": {
+          "label": "مساوی اونچائی کی ایڈجسٹمنٹ"
+        },
+        "header": {
+          "Content_1": "مواد 1",
+          "Content_2": "مواد 2"
+        },
+        "image_with_text_below": {
+          "label": "نیچے متن کے ساتھ تصویر"
+        },
+        "label": "بلاک ترتیب",
+        "show_below_content_video": {
+          "label": "ویڈیو کے نیچے مواد دکھائیں"
+        },
+        "text": {
+          "label": "متن"
+        },
+        "vertical_align": {
+          "bottom": {
+            "label": "نیچے"
+          },
+          "label": "عمودی ترتیب",
+          "middle": {
+            "label": "درمیان"
+          },
+          "top": {
+            "label": "اوپر"
+          }
+        }
+      },
+      "content_background_color": {
+        "label": "مواد کے پس منظر کا رنگ"
+      },
+      "name": "متعدد مواد"
+    },
+    "newsletter_popup": {
+      "name": "نیوز لیٹر پاپ اپ",
+      "shopify_forms_info": "Using a Shopify Forms popup (with Sign in with Shop)? Hide this section so customers don't see two popups. Customers who are signed in and already subscribed don't see this popup.",
+      "header": {
+        "heading": "عمومی ترتیبات",
+        "banner_image": "عمومی ترتیبات",
+        "content": "مواد"
+      },
+      "settings": {
+        "heading": "سرخی",
+        "width": "کسٹم چوڑائی",
+        "disabled_mobile": "موبائل پر غیر فعال",
+        "short_description": "تفصیل",
+        "email_placeholder": "ای میل پلیس ہولڈر",
+        "button_label": "بٹن لیبل",
+        "notice_info": "نوٹس کی معلومات",
+        "banner_image": "بینر تصویر",
+        "info": "بینر موبائل پر خودکار طور پر چھپ جائے گا۔",
+        "banner_width": "بینر کی چوڑائی",
+        "more_info": "مزید معلومات"
+      }
+    },
+    "newsletters": {
+      "name": "نیوز لیٹر",
+      "content": "نیوز لیٹر سیٹنگ",
+      "settings": {
+        "app_block_info": "To let customers subscribe with Sign in with Shop, add a Shopify Forms app block to this section. The theme form is hidden while an app block is present.",
+        "button_text": "بٹن لیبل",
+        "background_image": "پس منظر کی تصویر",
+        "form_layout": {
+          "label": "ڈیزائن",
+          "vertical": {
+            "label": "عمودی"
+          },
+          "horizontal": {
+            "label": "افقی"
+          }
+        }
+      },
+      "presets": {
+        "name": "نیوز لیٹر"
+      }
+    },
+    "outfit-idea": {
+      "name": "آؤٹ فٹ آئیڈیا",
+      "settings": {
+        "select_product": "پروڈکٹ منتخب کریں",
+        "block": {
+          "add_idea": "ایک آئیڈیا شامل کریں",
+          "image": "تصویر منتخب کریں"
+        }
+      }
+    },
+    "overlay_group": {
+      "name": "اوورلے گروپ"
+    },
+    "page-compare": {
+      "name": "موازنہ"
+    },
+    "page-recently": {
+      "name": "حال ہی میں دیکھا گیا"
+    },
+    "page-sale-banner": {
+      "name": "سیلز بینر",
+      "settings": {
+        "color_scheme": {
+          "label": "کلر اسکیما"
+        },
+        "text_size": {
+          "label": "متن کا سائز",
+          "options__1": {
+            "label": "چھوٹا"
+          },
+          "options__2": {
+            "label": "درمیانہ"
+          },
+          "options__3": {
+            "label": "بڑا"
+          }
+        },
+        "text_transform": {
+          "label": "متن سرخی کی تبدیلی",
+          "options__1": {
+            "label": "ڈیفالٹ"
+          },
+          "options__2": {
+            "label": "پہلا حرف بڑا کریں"
+          },
+          "options__3": {
+            "label": "بڑے حروف"
+          }
+        },
+        "heading_fw": {
+          "label": "سرخی کے فونٹ کا وزن"
+        }
+      },
+      "blocks": {
+        "item": {
+          "name": "بینر سیل آئٹم",
+          "settings": {
+            "sale_label": {
+              "label": "سیل لیبل"
+            },
+            "eb_animation_label": {
+              "label": "اینیمیشن لیبل فعال کریں"
+            },
+            "sale_title": {
+              "label": "سیل عنوان"
+            },
+            "sale_desc": {
+              "label": "سیل کی تفصیل"
+            },
+            "sale_code": {
+              "label": "سیل کوڈ"
+            },
+            "banner_width": {
+              "label": "آئٹم کی چوڑائی"
+            }
+          }
+        }
+      }
+    },
+    "page-wishlist": {
+      "name": "خواہش کی فہرست"
+    },
+    "page_404": {
+      "name": "صفحہ 404",
+      "blocks": {
+        "button": {
+          "settings": {
+            "first_button_label": {
+              "label": "بٹن لیبل"
+            },
+            "first_button_link": {
+              "label": "بٹن لنک"
+            }
+          }
+        }
+      }
+    },
+    "product-bundle": {
+      "name": "پروڈکٹ بنڈل",
+      "settings": {
+        "discount": {
+          "name": "رعایت",
+          "info": "رعایت بنانے کا طریقہ [یہاں](https://help.shopify.com/manual/discounts)",
+          "minimum": "بنڈل میں کم سے کم آئٹمز",
+          "maximum": "بنڈل میں زیادہ سے زیادہ آئٹمز",
+          "edit_quantity": "بنڈل میں مصنوعات کی مقدار میں ترمیم فعال کریں"
+        },
+        "your_bundle": {
+          "name": "آپ کا بنڈل"
+        }
+      },
+      "blocks": {
+        "settings": {
+          "product_discount": {
+            "name": "پروڈکٹ رعایت",
+            "info": "منتخب ہونے پر کلیکشن کی مصنوعات تبدیل کریں"
+          }
+        }
+      }
+    },
+    "product-information-tabs": {
+      "name": "پروڈکٹ معلوماتی ٹیبز",
+      "settings": {
+        "description": "تفصیل",
+        "color_scheme": {
+          "label": "کلر اسکیما"
+        },
+        "design": {
+          "label": "ڈیزائن",
+          "options__1": {
+            "label": "ٹیبز"
+          },
+          "options__2": {
+            "label": "اکارڈین"
+          },
+          "options__3": {
+            "label": "سب کھلا دکھائیں"
+          }
+        },
+        "position": {
+          "label": "پوزیشن (صرف اکارڈین کے لیے)",
+          "options__1": {
+            "label": "ڈیفالٹ"
+          },
+          "options__2": {
+            "label": "پروڈکٹ کی مرکزی معلومات کے اندر"
+          }
+        },
+        "open_first_tab": {
+          "label": "پہلا ٹیب خودکار کھولنا فعال کریں",
+          "info": "صرف 'Accordion' لے آؤٹ کے ساتھ کام کرتا ہے"
+        },
+        "show_two_column": {
+          "label": "دو کالم دکھانا فعال کریں",
+          "info": "صرف 'Show open all' لے آؤٹ کے ساتھ کام کرتا ہے"
+        },
+        "custom_class": {
+          "label": "کسٹم کلاس"
+        },
+        "reset_spacing": {
+          "label": "سیکشنز کے درمیان ڈیفالٹ فاصلہ ہٹائیں"
+        }
+      },
+      "blocks": {
+        "description": {
+          "name": "تفصیل",
+          "settings": {
+            "title": {
+              "label": "عنوان"
+            }
+          }
+        },
+        "review": {
+          "name": "جائزہ",
+          "settings": {
+            "title": {
+              "label": "عنوان"
+            }
+          }
+        },
+        "custom_tab": {
+          "name": "کسٹم ٹیب",
+          "settings": {
+            "title": {
+              "label": "عنوان"
+            },
+            "tab_content": {
+              "label": "ٹیب مواد",
+              "options__1": {
+                "label": "مواد"
+              },
+              "options__2": {
+                "label": "مواد کا صفحہ"
+              },
+              "options__3": {
+                "label": "میٹا فیلڈز میں مواد"
+              }
+            },
+            "content": {
+              "label": "ٹیب مواد"
+            },
+            "page": {
+              "label": "صفحے سے ٹیب مواد"
+            }
+          }
+        }
+      }
+    },
+    "product-single-layout": {
+      "blocks": {
+        "title": {
+          "name": "پروڈکٹ کا عنوان"
+        },
+        "price": {
+          "name": "قیمت",
+          "settings": {
+            "show_badge": "بیج دکھائیں"
+          }
+        },
+        "rate": {
+          "name": "پروڈکٹ ریٹنگ",
+          "settings": {
+            "paragraph": "ریٹنگ دکھانے کے لیے پروڈکٹ ریٹنگ ایپ شامل کریں۔ [مزید جانیں](https://help.shopify.com/en/manual/online-store/themes/theme-structure/page-types#product-rating-block)"
+          }
+        },
+        "variant_picker": {
+          "name": "ویرینٹ چنندہ"
+        },
+        "buy_buttons": {
+          "name": "خریداری کے بٹن",
+          "settings": {
+            "show_dynamic_checkout_buttons": {
+              "label": "ڈائنامک چیک آؤٹ بٹن دکھائیں",
+              "info": "آپ کے اسٹور پر دستیاب ادائیگی کے طریقوں سے صارفین اپنی پسندیدہ آپشنز دیکھتے ہیں، جیسے PayPal یا Apple Pay۔ [مزید جانیں](https://help.shopify.com/en/manual/online-store/dynamic-checkout)"
+            }
+          }
+        },
+        "description": {
+          "name": "تفصیل"
+        },
+        "custom_liquid": {
+          "name": "کسٹم لیکوئڈ",
+          "settings": {
+            "custom_liquid": {
+              "label": "کسٹم Liquid",
+              "info": "جدید تخصیصات بنانے کے لیے ایپ اسنیپٹس یا دیگر Liquid کوڈ شامل کریں۔"
+            }
+          }
+        },
+        "product_meta": {
+          "name": "پروڈکٹ میٹا",
+          "settings": {
+            "show_available": "دستیابی دکھائیں",
+            "show_sku": "SKU دکھائیں",
+            "show_collections": "کلیکشنز دکھائیں",
+            "show_tags": "ٹیگز دکھائیں",
+            "show_vendor": "وینڈر دکھائیں",
+            "show_type": "قسم دکھائیں"
+          }
+        },
+        "countdown": {
+          "name": "الٹی گنتی",
+          "settings": {
+            "countdown_message": "الٹی گنتی کا پیغام",
+            "timer_style": {
+              "label": "ٹائمر انداز",
+              "default": "ڈیفالٹ",
+              "highlight": "نمایاں"
+            }
+          }
+        },
+        "text": {
+          "name": "متن",
+          "settings": {
+            "text": "متن"
+          }
+        }
+      }
+    },
+    "products-carousel": {
+      "name": "مصنوعات کیروسل",
+      "settings": {
+        "products": {
+          "header": "مصنوعات",
+          "collection": "کلیکشن"
+        }
+      }
+    },
+    "products-deal": {
+      "name": "مصنوعات ڈیل",
+      "settings": {
+        "products": {
+          "header": "مصنوعات",
+          "collection": "کلیکشن"
+        },
+        "deal": {
+          "header": "ڈیل",
+          "messages": "پیغام",
+          "end_time": {
+            "label": "اختتامی وقت",
+            "info": "مثلاً mm-dd-yyyy hh:mm:ss"
+          },
+          "timer_style": {
+            "label": "ٹائمر انداز",
+            "default": {
+              "label": "ڈیفالٹ"
+            },
+            "highlight": {
+              "label": "نمایاں"
+            }
+          }
+        }
+      }
+    },
+    "products-grid": {
+      "name": "مصنوعات گرڈ",
+      "settings": {
+        "products": {
+          "header": "مصنوعات",
+          "collection": "کلیکشن",
+          "rows_on_desktop": "ڈیسک ٹاپ پر قطاریں",
+          "action_with_additional_products": {
+            "label": "اضافی مصنوعات کے ساتھ کارروائی",
+            "load_more": "مزید لوڈ کریں",
+            "view_all": "سب دیکھیں"
+          },
+          "button_label": "بٹن لیبل",
+          "use_outline_button_style": "آؤٹ لائن بٹن انداز استعمال کریں"
+        }
+      }
+    },
+    "products-list": {
+      "name": "مصنوعات کی فہرست",
+      "settings": {
+        "products": {
+          "header": "مصنوعات",
+          "columns_per_row": "فی قطار کالم",
+          "items_per_row": "فی قطار آئٹمز"
+        }
+      },
+      "blocks": {
+        "name": "کلیکشن",
+        "collection": "کلیکشن",
+        "collection_title": {
+          "label": "کلیکشن کا عنوان",
+          "info": "کلیکشن کا عنوان استعمال کرنے کے لیے خالی چھوڑیں"
+        }
+      }
+    },
+    "products-recently-viewed": {
+      "name": "حال ہی میں دیکھی گئی مصنوعات",
+      "settings": {
+        "products": {
+          "header": "مصنوعات"
+        }
+      }
+    },
+    "products-set": {
+      "name": "مصنوعات سیٹ"
+    },
+    "promotion-popup": {
+      "name": "پروموشن پاپ اپ",
+      "settings": {
+        "show": {
+          "label": "پر دکھائیں",
+          "hide": {
+            "label": "پوشیدہ پاپ اپ"
+          },
+          "show_homepage": {
+            "label": "ہوم پیج"
+          },
+          "show_all_page": {
+            "label": "تمام صفحات"
+          }
+        },
+        "show_on_mobile": {
+          "label": "موبائل پر دکھائیں"
+        },
+        "width": {
+          "label": "پروموشن کی چوڑائی"
+        },
+        "show_promotion": {
+          "label": "پروموشن پاپ اپ دکھائیں"
+        },
+        "promotion_code": {
+          "label": "پروموشن کوڈ"
+        },
+        "show_promotion_code": {
+          "label": "پروموشن کوڈ دکھائیں"
+        },
+        "promotion_banner": {
+          "label": "پس منظر کی تصویر",
+          "info": "570 x 430px تجویز کردہ"
+        },
+        "promotion_content": {
+          "label": "پروموشن مواد",
+          "info": "[promotion_code] متغیر کا نام ہے جو خودکار طور پر تبدیل ہو جائے گا، آپ کو اسے تبدیل نہیں کرنا چاہیے۔ لیکن آپ متن میں اس کی جگہ تبدیل کر سکتے ہیں"
+        }
+      }
+    },
+    "promotion_banner": {
+      "name": "پروموشن بینر",
+      "settings": {
+        "background_image": {
+          "label": "پس منظر کی تصویر"
+        }
+      },
+      "block": {
+        "name": "مواد",
+        "button_copy": {
+          "name": "بٹن کاپی",
+          "settings": {
+            "button_label": "بٹن کاپی لیبل",
+            "button_link": "بٹن کاپی لنک",
+            "button_type": "بٹن کاپی قسم"
+          }
+        },
+        "button": {
+          "name": "بٹن",
+          "settings": {
+            "button_label": "بٹن لیبل",
+            "button_link": "بٹن لنک",
+            "button_type": "بٹن کی قسم"
+          }
+        }
+      }
+    },
+    "quickview": {
+      "name": "کوئک ویو",
+      "settings": {
+        "paragraph": "یہ سیکشن آپ کو کوئک ویو پاپ اپ اپنی مرضی کے مطابق بنانے کی اجازت دیتا ہے۔"
+      }
+    },
+    "related-products": {
+      "name": "متعلقہ پروڈکٹ",
+      "settings": {
+        "products": {
+          "header": "مصنوعات"
+        }
+      }
+    },
+    "rich_text": {
+      "name": "رچ ٹیکسٹ",
+      "expand_content": {
+        "label": "مواد پھیلائیں",
+        "enable_expand_content": {
+          "label": "توسیعی مواد فعال کریں"
+        }
+      }
+    },
+    "scrolling-text-and-images": {
+      "name": "اسکرولنگ متن اور تصاویر",
+      "settings": {
+        "scrolling-settings": "اسکرولنگ ترتیبات",
+        "image-roundness": "تصویر کی گولائی",
+        "enable-reflection": "عکاسی فعال کریں",
+        "swap-direction": "سمت تبدیل کریں",
+        "opacity": "شفافیت",
+        "gap": "فاصلہ",
+        "reflection-settings": "عکاسی کی ترتیبات"
+      }
+    },
+    "scrolling_text": {
+      "name": "اسکرولنگ متن",
+      "settings": {
+        "scrolling": {
+          "label": "اسکرولنگ",
+          "info": "اسکرولنگ صرف اس وقت کام کرتی ہے جب اسکرولنگ آئٹمز کی تعداد 1 سے زیادہ ہو۔"
+        },
+        "direction": {
+          "label": "سمت",
+          "left": {
+            "label": "بائیں"
+          },
+          "right": {
+            "label": "دائیں"
+          }
+        },
+        "icon_between_item": {
+          "label": "آئٹمز کے درمیان آئیکن",
+          "unset": {
+            "label": "غیر مقرر"
+          },
+          "dot": {
+            "label": "نقطہ"
+          },
+          "star": {
+            "label": "اسٹار"
+          },
+          "wireless": {
+            "label": "وائرلیس"
+          },
+          "flower": {
+            "label": "پھول"
+          },
+          "petal": {
+            "label": "پنکھڑی"
+          },
+          "hight_light": {
+            "label": "ہائی لائٹ"
+          },
+          "image": {
+            "label": "تصویر"
+          }
+        },
+        "speed": {
+          "label": "رفتار"
+        },
+        "space_between_text": {
+          "label": "متن کے درمیان فاصلہ"
+        },
+        "use_heading_font": {
+          "label": "سرخی کا فونٹ استعمال کریں"
+        }
+      }
+    },
+    "search-main": {
+      "name": "تلاش صفحہ"
+    },
+    "shop-by-color": {
+      "name": "رنگ کے لحاظ سے خریدیں",
+      "settings": {
+        "color_list": {
+          "label": "بلاک سیٹنگ",
+          "swatch_size": {
+            "label": "سواچ سائز"
+          }
+        }
+      },
+      "blocks": {
+        "color_item": {
+          "name": "رنگ آئٹم",
+          "settings": {
+            "label": {
+              "label": "لیبل"
+            },
+            "caption": {
+              "label": "کیپشن"
+            },
+            "color": {
+              "label": "رنگ"
+            },
+            "link": {
+              "label": "لنک"
+            }
+          }
+        }
+      }
+    },
+    "shopable-video": {
+      "name": "شاپ ایبل ویڈیو",
+      "settings": {
+        "video_settings": {
+          "header": "ویڈیو ترتیبات",
+          "autoplay": "خودکار چلائیں"
+        }
+      },
+      "blocks": {
+        "name": "ویڈیو",
+        "product": "پروڈکٹ",
+        "poster_image": "پوسٹر تصویر",
+        "video_url": {
+          "label": "ویڈیو یو آر ایل",
+          "info": "YouTube یا Vimeo لنکس قبول کرتا ہے"
+        },
+        "video_local": {
+          "label": "مقامی ویڈیو"
+        }
+      }
+    },
+    "shopable-video-sticky": {
+      "name": "شاپ ایبل ویڈیو اسٹکی",
+      "action_close": {
+        "name": "بند کرنے کی کارروائی",
+        "info": "بند بٹن پر کلک کرنے پر پاپ اپ 24 گھنٹے تک دوبارہ ظاہر نہیں ہوگا"
+      },
+      "blocks": {
+        "settings": {
+          "offset_bottom": "نیچے سے فاصلہ",
+          "offset_left": "بائیں سے فاصلہ"
+        }
+      }
+    },
+    "slideshow": {
+      "name": "سلائیڈ شو",
+      "settings": {
+        "slide_height": {
+          "label": "سلائیڈ اونچائی",
+          "info": "بہترین نتائج کے لیے 16:9 اسپیکٹ ریشو والی تصویر استعمال کریں۔ [مزید جانیں](https://help.shopify.com/manual/shopify-admin/productivity-tools/image-editor#understanding-image-aspect-ratio)"
+        },
+        "custom_height": {
+          "content": "کسٹم اونچائی",
+          "adapt": "پہلی تصویر کے مطابق ڈھالیں",
+          "height_dk": "ڈیسک ٹاپ اونچائی",
+          "height_mb": "موبائل اونچائی",
+          "info": "صرف اس وقت کام کرتا ہے جب آپ سلائیڈ اونچائی میں کسٹم منتخب کریں"
+        },
+        "design": {
+          "label": "موبائل پر مواد"
+        },
+        "autorotate_speed": {
+          "label": "سلائیڈز ہر وقفے پر تبدیل کریں",
+          "info": "خودکار چلائیں منتخب ہونے پر کام کرتا ہے"
+        }
+      },
+      "blocks": {
+        "slider_item": {
+          "name": "تصویری سلائیڈ",
+          "settings": {
+            "header": {
+              "content_image": "تصویر کی ترتیبات",
+              "content_text": "مواد",
+              "button_title": "بٹن"
+            },
+            "image": {
+              "info": "1920 x 800px تجویز کردہ"
+            },
+            "image_mobile": {
+              "info": "600 x 480px تجویز کردہ"
+            },
+            "content_background_color": {
+              "label": "پس منظر کا رنگ"
+            },
+            "content_opacity": {
+              "label": "شفافیت"
+            },
+            "horizontal_position": {
+              "label": "افقی پوزیشن"
+            },
+            "vertical_position": {
+              "label": "عمودی پوزیشن"
+            },
+            "slider_effect": {
+              "label": "سلائیڈر ایفیکٹ",
+              "options__1": {
+                "label": "فیڈ ان"
+              },
+              "options__2": {
+                "label": "فیڈ اپ"
+              },
+              "options__3": {
+                "label": "فیڈ ان ڈاؤن"
+              },
+              "options__4": {
+                "label": "زوم ان"
+              },
+              "options__5": {
+                "label": "زوم آؤٹ"
+              },
+              "options__6": {
+                "label": "فیڈ لیفٹ"
+              },
+              "options__7": {
+                "label": "فیڈ رائٹ"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "سلائیڈ شو"
+      }
+    },
+    "slideshow-with-banner": {
+      "name": "بینر کے ساتھ سلائیڈ شو",
+      "blocks": {
+        "slideshow_parent": {
+          "name": "سلائیڈ شو پیرنٹ"
+        },
+        "slideshow_child": {
+          "name": "سلائیڈ شو چائلڈ"
+        },
+        "banner_parent": {
+          "name": "بینر پیرنٹ"
+        },
+        "banner_child": {
+          "name": "بینر چائلڈ"
+        },
+        "slide_width": {
+          "label": "سلائیڈ چوڑائی"
+        }
+      }
+    },
+    "store-location-page": {
+      "name": "اسٹور لوکیشن صفحہ",
+      "blocks": {
+        "item": {
+          "name": "اسٹور لوکیشن",
+          "settings": {
+            "header": {
+              "content1": "اسٹور معلومات کی ترتیبات",
+              "content2": "اسٹور لوکیشن ترتیبات"
+            },
+            "store_lng": {
+              "label": "طول بلد",
+              "info": "جغرافیائی کوآرڈینیٹ سسٹم میں طول بلد کے کوآرڈینیٹس۔ مثال: 105.77925"
+            },
+            "store_lat": {
+              "label": "عرض بلد",
+              "info": "جغرافیائی کوآرڈینیٹ سسٹم میں عرض بلد کے کوآرڈینیٹس۔ مثال: 21.0075"
+            },
+            "paragraph": {
+              "label": "طول و عرض کے ذریعے کوآرڈینیٹس حاصل کرنے یا تلاش کرنے کا طریقہ[https://support.google.com/maps/answer/18539](https://support.google.com/maps/answer/18539)"
+            },
+            "store_name": {
+              "label": "اسٹور کا نام"
+            },
+            "store_address": {
+              "label": "اسٹور کا پتہ"
+            },
+            "store_phone": {
+              "label": "اسٹور فون نمبر"
+            }
+          }
+        }
+      }
+    },
+    "subcollection-list": {
+      "name": "ذیلی کلیکشن"
+    },
+    "testimonials": {
+      "name": "تعریفیں",
+      "settings": {
+        "testimonials_setting": {
+          "show_rate": "ریٹنگ دکھائیں",
+          "show_author_image": "مصنف کی تصویر دکھائیں",
+          "show_author_name": "مصنف کا نام دکھائیں",
+          "show_author_info": "مصنف کی معلومات دکھائیں",
+          "show_date_published": "اشاعت کی تاریخ دکھائیں",
+          "img_width_info": "صرف اس وقت کام کرتا ہے جب آپ تصویر کی پوزیشن سیٹنگ میں بائیں یا دائیں منتخب کریں",
+          "framed": "فریم شدہ",
+          "img_position": {
+            "label": "تصویر کی پوزیشن",
+            "top": {
+              "label": "اوپر"
+            },
+            "right": {
+              "label": "دائیں"
+            },
+            "bottom": {
+              "label": "نیچے"
+            },
+            "left": {
+              "label": "بائیں"
+            }
+          },
+          "img_style": {
+            "label": "تصویر کا انداز",
+            "options__1": {
+              "label": "مربع (1:1)"
+            },
+            "options__2": {
+              "label": "گول"
+            }
+          }
+        },
+        "header": {
+          "heading": "سیکشن سرخی",
+          "heading_setting": "تعریفی سیٹنگ"
+        },
+        "block": {
+          "add_testimonial": "تعریفی آئٹم",
+          "rating": "ریٹنگ اسٹار",
+          "author_image": "تصویر",
+          "author_name": "نام",
+          "author_text": "اقتباس",
+          "author_address": "مصنف کی معلومات",
+          "author_content": "مصنف کا مواد",
+          "author_published": "شائع شدہ",
+          "show_author_image": "مصنف کی تصویر دکھائیں",
+          "show_rating": "ریٹنگ دکھائیں",
+          "logo": "لوگو"
+        }
+      },
+      "presets": {
+        "name": "تعریفیں"
+      }
+    },
+    "testimonials_product": {
+      "name": "پروڈکٹ تعریفیں",
+      "settings": {
+        "design": {
+          "info": "ماڈرن ڈیزائن ہمیشہ تصاویر چھپائے گا"
+        },
+        "select_product": "پروڈکٹ منتخب کریں",
+        "show_image": "تصویر دکھائیں",
+        "show_verified_buyer": "تصدیق شدہ خریدار دکھائیں"
+      },
+      "presets": {
+        "name": "پروڈکٹ تعریفیں"
+      }
+    },
+    "testimonials_single": {
+      "name": "واحد تعریف",
+      "presets": {
+        "name": "واحد تعریف"
+      }
+    },
+    "tiktok-video": {
+      "name": "ٹک ٹاک ویڈیو",
+      "settings": {
+        "auto_play": "خودکار چلائیں",
+        "tiktok_handle": "ٹک ٹاک ہینڈل",
+        "general": {
+          "label": "عمومی"
+        }
+      },
+      "blocks": {
+        "video": {
+          "name": "ٹک ٹاک",
+          "settings": {
+            "tiktok_embed_url": "ویڈیو ایمبیڈ یو آر ایل",
+            "info": "ویڈیو ایمبیڈ یو آر ایل حاصل کرنے کا طریقہ دیکھنے کے لیے دستاویز چیک کریں [ویڈیو ایمبیڈ یو آر ایل حاصل کرنے کا طریقہ دیکھیں]()"
+          }
+        }
+      },
+      "presets": {
+        "name": "ٹک ٹاک ویڈیو"
+      }
+    },
+    "top-bar": {
+      "name": "ٹاپ بار",
+      "settings": {
+        "show_mobile": {
+          "label": "موبائل پر دکھائیں"
+        },
+        "show_separator_line": {
+          "label": "جدا کرنے والی لکیر دکھائیں"
+        }
+      },
+      "blocks": {
+        "hidden_on_mobile": {
+          "label": "موبائل پر پوشیدہ"
+        },
+        "store_information": {
+          "name": "اسٹور کی معلومات",
+          "settings": {
+            "show_email": {
+              "label": "ای میل دکھائیں"
+            },
+            "show_phone": {
+              "label": "فون دکھائیں"
+            }
+          }
+        },
+        "social_link": {
+          "name": "سوشل لنک"
+        },
+        "text": {
+          "name": "متن"
+        },
+        "text_slider": {
+          "name": "متن سلائیڈر",
+          "settings": {
+            "text_1": {
+              "label": "متن 1"
+            },
+            "text_2": {
+              "label": "متن 2"
+            },
+            "text_3": {
+              "label": "متن 3"
+            },
+            "change_every": {
+              "label": "ہر بار تبدیل کریں"
+            }
+          }
+        },
+        "link_list": {
+          "name": "لنک لسٹ",
+          "settings": {
+            "menu": {
+              "label": "مینیو منتخب کریں"
+            }
+          }
+        },
+        "cur_lang": {
+          "name": "ایڈ آنز",
+          "settings": {
+            "show_language": {
+              "label": "زبان دکھائیں"
+            },
+            "show_currency": {
+              "label": "کرنسی دکھائیں"
+            },
+            "show_our_store": {
+              "label": "ہمارا اسٹور دکھائیں"
+            }
+          }
+        }
+      }
+    },
+    "video_with_text_overlay": {
+      "name": "متن اوورلے کے ساتھ ویڈیو"
+    }
+  },
+  "blocks": {
+    "general": {
+      "block_settings": "بلاک کی ترتیبات",
+      "collapsible_row": {
+        "name": "قابل سکیڑنے والی قطار"
+      },
+      "countdown": {
+        "name": "الٹی گنتی ٹائمر"
+      },
+      "custom_liquid": {
+        "name": "کسٹم لیکوئڈ"
+      },
+      "highlight_text": "نمایاں متن",
+      "text": {
+        "name": "متن"
+      }
+    },
+    "names": {
+      "accordion": "اکارڈین",
+      "accordion_row": "اکارڈین قطار",
+      "collection": "کلیکشن",
+      "counter": "کاؤنٹر",
+      "counter_item": "کاؤنٹر آئٹم",
+      "divider": "ڈیوائیڈر",
+      "form_subscribe": "سبسکرائب فارم",
+      "group": "گروپ",
+      "group_content": "گروپ مواد",
+      "icon": "آئیکن",
+      "icon_with_text": "متن کے ساتھ آئیکن",
+      "image_with_text_overlay": "متن اوورلے والی تصویر",
+      "media_banner": "میڈیا بینر",
+      "media_with_text": "میڈیا مواد",
+      "menu": "مینیو",
+      "popup_link": "پاپ اپ لنک",
+      "product": "پروڈکٹ",
+      "spacer": "اسپیسر",
+      "text": "متن"
+    },
+    "product": {
+      "badge": {
+        "name": "بیجز"
+      },
+      "buy_buttons": {
+        "name": "خریداری کے بٹن"
+      },
+      "complementary_products": {
+        "name": "تکمیلی مصنوعات"
+      },
+      "delivery_return": {
+        "name": "ڈیلیوری اور واپسی"
+      },
+      "live_view": {
+        "name": "براہ راست منظر"
+      },
+      "model_size": {
+        "name": "ماڈل کا سائز"
+      },
+      "more_colors": {
+        "name": "مزید رنگ"
+      },
+      "pickup_availability": {
+        "name": "پک اپ کی دستیابی"
+      },
+      "price": {
+        "name": "قیمت"
+      },
+      "product_addons": {
+        "name": "پروڈکٹ ایڈ آنز"
+      },
+      "product_custom_field": {
+        "name": "پروڈکٹ کسٹم فیلڈ"
+      },
+      "product_grouped": {
+        "name": "گروپ شدہ پروڈکٹ"
+      },
+      "product_meta": {
+        "name": "پروڈکٹ میٹا"
+      },
+      "rate": {
+        "name": "مصنوعات کی درجہ بندی"
+      },
+      "review": "جائزہ",
+      "review_and_sold": {
+        "name": "جائزہ اور فروخت"
+      },
+      "short_description": {
+        "name": "مختصر تفصیل"
+      },
+      "stock_countdown": {
+        "name": "اسٹاک الٹی گنتی"
+      },
+      "title": {
+        "name": "مصنوعات کا عنوان"
+      },
+      "trust_badge": {
+        "name": "اعتماد کا بیج"
+      },
+      "variant_picker": {
+        "name": "ویرینٹ چنندہ"
+      }
+    }
+  },
+  "settings": {
+    "background": "پس منظر",
+    "background_color": "پس منظر کا رنگ",
+    "background_rounded": "گول پس منظر",
+    "below_image": "تصویر کے نیچے",
+    "block_padding": "بلاک پیڈنگ",
+    "block_position": "بلاک پوزیشن",
+    "bottom": "نیچے",
+    "button_dashed": "دھاری دار",
+    "button_label": "بٹن لیبل",
+    "button_link": "بٹن لنک",
+    "carousel": "کیروسل",
+    "collection_deal": "کلیکشن ڈیل",
+    "collections": "کلیکشنز",
+    "collections_type": "کلیکشنز کی قسم",
+    "color": "رنگ",
+    "content_type": "مواد کی قسم",
+    "custom_mobile_size": "کسٹم موبائل سائز",
+    "email_placeholder": "ای میل پلیس ہولڈر",
+    "enable_collection_deal": "کلیکشن ڈیل فعال کریں",
+    "enable_load_more_button": "مزید لوڈ کریں فعال کریں",
+    "end_number": "اختتامی نمبر",
+    "ending_number": "اختتامی نمبر",
+    "equal_height_adjustment": "مساوی اونچائی کی ایڈجسٹمنٹ",
+    "grid": "گرڈ",
+    "icon_1": "آئیکن #1",
+    "icon_2": "آئیکن #2",
+    "icon_3": "آئیکن #3",
+    "icon_4": "آئیکن #4",
+    "inherit_color_scheme": "رنگ اسکیم وراثت میں لیں",
+    "large": "بڑا",
+    "left": "بائیں",
+    "media_type": {
+      "image": "تصویر",
+      "label": "میڈیا کی قسم",
+      "video": "ویڈیو"
+    },
+    "medium": "درمیانہ",
+    "open_default": "ڈیفالٹ کھولیں",
+    "open_in_new_tab": "نئے ٹیب میں کھولیں",
+    "overlay_image": "اوورلے تصویر",
+    "overlay_image_settings": "اوورلے تصویر کی ترتیبات",
+    "percent": "فیصد",
+    "pixel": "پکسل",
+    "popup_max_width": "پاپ اپ کی زیادہ سے زیادہ چوڑائی",
+    "position": "پوزیشن",
+    "price_font_weight": "قیمت کے فونٹ کا وزن",
+    "product_font_weight": "عنوان کے فونٹ کا وزن",
+    "right": "دائیں",
+    "size": "سائز",
+    "small": "چھوٹا",
+    "space_between_header": "ہیڈر کے ساتھ فاصلہ",
+    "spacing": "فاصلہ",
+    "start_number": "ابتدائی نمبر",
+    "sticky_block": "اسٹکی بلاک",
+    "top": "اوپر",
+    "unit": "یونٹ",
+    "video_ratio": "ویڈیو تناسب"
+  },
+  "names": {
+    "banner": "بینر",
+    "banner_item": "بینر آئٹم",
+    "collection": "کلیکشن",
+    "featured_collection": "نمایاں کلیکشن",
+    "slide_item": "سلائیڈ آئٹم"
+  },
+  "categories": {
+    "banners": "1. بینرز",
+    "basic": "بنیادی",
+    "blog": "2. بلاگ",
+    "collection": "3. کلیکشنز",
+    "custom": "5. حسب ضرورت",
+    "form": "6. فارمز",
+    "layout": "لے آؤٹ",
+    "link": "لنک",
+    "marketing": "7. مارکیٹنگ اور تبدیلی",
+    "popup": "پاپ اپ",
+    "product": "8. مصنوعات",
+    "shopable": "9. قابل خرید",
+    "storytelling": "10. کہانی سنانا",
+    "support": "4. کسٹمر اور سپورٹ"
+  },
+  "info": {
+    "rounded_lg": "موبائل تھیم کی ترتیبات کے مطابق خودکار طور پر ظاہر ہوگا"
+  }
+}

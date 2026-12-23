@@ -1,0 +1,812 @@
+{
+  "accessibility": {
+    "play_video": "הפעל סרטון",
+    "skip_to_text": "דלג לתוכן",
+    "refresh_page": "בחירת אפשרות גורמת לרענון מלא של הדף.",
+    "unit_price_separator": "TODO",
+    "link_messages": {
+      "new_window": "נפתח בחלון חדש."
+    },
+    "error": "שגיאה",
+    "close": "סגור",
+    "complementary_products": "מוצרים משלימים",
+    "promotion_banner": "באנר מבצע",
+    "payment_methods": "אמצעי תשלום"
+  },
+  "page_sale": {
+    "use_code": "השתמש בקוד:"
+  },
+  "recipient": {
+    "form": {
+      "checkbox": "אני רוצה לשלוח זאת כמתנה",
+      "expanded": "טופס נמען כרטיס המתנה נפתח",
+      "collapsed": "טופס נמען כרטיס המתנה נסגר",
+      "email_label": "אימייל של הנמען...",
+      "email_label_optional_for_no_js_behavior": "אימייל של הנמען (אופציונלי)",
+      "email": "אימייל",
+      "name_label": "שם הנמען (אופציונלי)...",
+      "name": "שם",
+      "message_label": "הודעה (אופציונלי)...",
+      "message": "הודעה",
+      "max_characters": "{{ max_chars }} תווים לכל היותר",
+      "send_on": "YYYY-MM-DD",
+      "send_on_label": "תאריך שליחה (אופציונלי)"
+    }
+  },
+  "general": {
+    "content": {
+      "discount_code_error": "לא ניתן להחיל את קוד ההנחה על העגלה שלך",
+      "discount_code_remove": "קוד ההנחה הוסר.",
+      "discount_code_applied": "קוד ההנחה הוחל.",
+      "discount_code_already": "קוד ההנחה כבר הוחל"
+    },
+    "outfit-idea": {
+         "view_products" : "צפה במוצרים",
+         "shop_the_look" : "קנה את המראה"
+    },
+    "password_page": {
+      "login_form_heading": "היכנס לחנות באמצעות סיסמה:",
+      "login_password_button": "היכנס באמצעות סיסמה",
+      "login_form_password_label": "סיסמה",
+      "login_form_password_placeholder": "הסיסמה שלך",
+      "login_form_error": "סיסמה שגויה!",
+      "login_form_submit": "היכנס",
+      "admin_link_html": "האם אתה בעל החנות? <a href=\"/admin\" class=\"link underlined-link\">התחבר כאן</a>",
+      "powered_by_shopify_html": "חנות זו תופעל על ידי {{ shopify }}",
+      "coming_soon": "בקרוב"
+    },
+    "contact": {
+      "success": "תודה שפנית אלינו! ההודעה שלך נשלחה בהצלחה. נגיב בהקדם."
+    },
+    "show_all": "הצג הכל",
+    "show_less": "הצג פחות",
+    "continue_shopping": "המשך בקניות",
+    "social": {
+      "links": {
+        "twitter": "Twitter",
+        "facebook": "Facebook",
+        "pinterest": "Pinterest",
+        "instagram": "Instagram",
+        "tumblr": "Tumblr",
+        "snapchat": "Snapchat",
+        "youtube": "YouTube",
+        "vimeo": "Vimeo",
+        "tiktok": "TikTok",
+        "linkedin": "Linkedin",
+        "whatsapp": "Whatsapp",
+        "threads": "Threads",
+        "spotify": "Spotify",
+        "discord": "Discord",
+        "twitch": "Twitch",
+        "line": "LINE",
+        "kakaotalk": "KakaoTalk",
+        "wechat": "WeChat",
+        "weibo": "Weibo",
+        "inbox": "Shopify Inbox"
+      }
+    },
+    "pagination": {
+      "label": "עימוד",
+      "page": "עמוד {{ number }}",
+      "next": "הבא",
+      "previous": "הקודם",
+      "load_more": "טען עוד",
+      "result": "צפית ב-{{ amount }} מתוך {{ count }} תוצאות"
+    },
+    "breadcrumb": {
+      "home": "דף הבית"
+    },
+    "meta": {
+      "tags": "מתויג \"{{ tags }}\""
+    },
+    "placeholder": {
+      "label": "אין תמונה"
+    },
+    "search": {
+      "search": "אני מחפש…",
+      "quick_search": "חיפושים פופולריים",
+      "all_categories": "כל הקטגוריות",
+      "popular_products": "מוצרים פופולריים",
+      "view_all": "צפה בכל התוצאות",
+      "results_with_count": {
+        "one": "נמצאה {{ count }} תוצאה עבור \"{{ terms }}\"",
+        "other": "נמצאו {{ count }} תוצאות עבור \"{{ terms }}\""
+      },
+      "title": "חפש בחנות שלנו"
+    },
+    "cart": {
+      "label": "עגלה",
+      "view": "צפה בעגלה שלי ({{ count }})",
+      "item_added": "המוצר נוסף לעגלה בהצלחה",
+      "title": "עגלת קניות",
+      "cart_edit": "ערוך אפשרות",
+      "remove_title": "הסר",
+      "close": "סגור",
+      "subtitle": "העגלה שלך כרגע ריקה!.",
+      "empty": "העגלה שלך ריקה",
+      "description": "תוכל לעיין בכל המוצרים הזמינים ולקנות בחנות.",
+      "timeout_message": "נגמר לך הזמן! בצע תשלום עכשיו כדי לא לאבד את ההזמנה!",
+      "countdown_message_html": "המוצרים מוגבלים, בצע תשלום בתוך",
+      "countdown_cart_message_html": "בבקשה, מהר! מישהו הזמין אחד מהפריטים שבעגלה שלך. המוצרים מוגבלים, בצע תשלום בתוך {{ html }}",
+      "cart_thres1_html": "משלוח חינם לכל ההזמנות מעל <span class=\"price\">{{ price }}</span>",
+      "cart_thres2_html": "הוצא עוד <span class=\"price\">{{ price }}</span> כדי ליהנות <span class=\"subheading_weight primary-color\">ממשלוח חינם!</span>",
+      "cart_thres3_html": "<span class=\"congratulations\">מזל טוב!</span> קיבלת משלוח חינם!",
+      "free_shipping": "הוצא עוד <span class=\"price\">{{ amount }}</span> כדי ליהנות <span class=\"subheading_weight primary-color\">ממשלוח חינם!</span>",
+      "free_shipping_avaiable": "מזל טוב! קיבלת משלוח חינם!",
+      "terms_conditions_text": "תנאי שירות",
+      "taxes_and_shipping_policy_at_checkout_html": "מיסים ו<a href=\"{{ link }}\">משלוח</a> והנחות מחושבים בקופה",
+      "taxes_included_but_shipping_at_checkout": "מס כלול והמשלוח מחושב בקופה",
+      "taxes_included_and_shipping_policy_html": "מס כלול. <a href=\"{{ link }}\">משלוח</a> והנחות מחושבים בקופה.",
+      "taxes_and_shipping_at_checkout": "מיסים ומשלוח מחושבים בקופה.",
+      "return_shop": "המשך בקניות",
+      "remove": "הסר פריט זה",
+      "edit": "ערוך פריט זה",
+      "subtotal": "סכום ביניים",
+      "viewcart": "צפה בעגלה",
+      "checkout": "לתשלום",
+      "save": "שמור",
+      "cancel": "בטל",
+      "heading_payment": "תמיכה בתשלומים",
+      "heading_delivery": "מידע על משלוחים",
+      "heading_guarantee": "אחריות עד 30 יום",
+      "note": {
+        "title": "הוסף הערה להזמנה",
+        "placeholder": "איך נוכל לעזור לך?"
+      },
+        "gift": {
+          "title": "הוסף מתנה",
+          "gift_wrap_html": "נא לעטוף את המוצר בקפידה. העלות היא רק <span class=\"price heading-style\">{{ price }}</span>. (תוכל לבחור או לא)",
+          "button_text": "הוסף עטיפת מתנה"
+        },
+        "shipping_protection": {
+          "title": "הגנת משלוח",
+          "description": "מגן על ההזמנה שלך מפני נזקי משלוח, אובדן וגניבה."
+        },
+        "shipping": {
+          "title": "הערכה",
+          "estimate_shipping_title": "הערכת משלוח",
+          "estimate_shipping_button": "הערך משלוח",
+          "cart_estimate_shipping_button": "חשב משלוח"
+      },
+      "coupon": {
+        "title": "הוסף קופון",
+        "enter_discount_code": "קוד קופון"
+      },
+      "headings": {
+        "product": "מוצר",
+        "price": "מחיר",
+        "total": "סך הכל",
+        "quantity": "כמות",
+        "image": "תמונת מוצר"
+      },
+      "delivery_days": {
+        "one": "יום",
+        "other": "ימים"
+      },
+      "login": {
+        "title": "יש לך חשבון?",
+        "paragraph_html": "<a href=\"{{ link }}\" class=\"link underlined-link\">התחבר</a> כדי לבצע תשלום מהר יותר."
+      }
+    },
+    "page_cart": {
+      "checkout": "לתשלום"
+    },
+    "collections": {
+      "label": "קולקציה",
+      "collection_count_multiple": "{{ number }} מוצרים",
+      "collection_count_single": "{{ number }} מוצר",
+      "collection_count_multiple_noP": "({{ number }})",
+      "collection_count_single_noP": "({{ number }})",
+      "collection_count_multiple_noCP": "{{ number }}",
+      "collection_count_single_noCP": "{{ number }}"
+    },
+    "product": {
+      "view_detail": "צפה בפרטים",
+      "size_guide": "מדריך מידות"
+    },
+    "hotspot": {
+      "dot": "נקודות",
+      "plus": "פלוס"
+    },
+    "image_alt_default": "תמונה",
+    "banner": "באנר",
+    "view_all": "צפה בהכל",
+    "policies_html": "אני מסכים ל<a href=\"{{ link }}\" target=\"_blank\" title=\"Privacy Policy\"><strong>מדיניות הפרטיות</strong></a> של האתר."
+  },
+  "blogs": {
+    "article": {
+      "blog": "בלוג",
+      "tags": "תגיות",
+      "by": "מאת {{ author }}",
+      "read_more_title": "קרא עוד: {{ title }}",
+      "comments": {
+        "one": "{{ count }} תגובה",
+        "other": "{{ count }} תגובות"
+      },
+      "sharing": {
+        "share": "שתף",
+        "twitter": "Twitter",
+        "facebook": "Facebook",
+        "pinterest": "Pinterest"
+      },
+      "previous_post": "פוסט קודם",
+      "next_post": "פוסט הבא",
+      "moderated": "שים לב, תגובות צריכות אישור לפני פרסומן.",
+      "comment_form_title": "השאר תגובה",
+      "info": "כתובת האימייל שלך לא תפורסם. שדות חובה מסומנים ב-*",
+      "name": "השם שלך*",
+      "email": "האימייל שלך*",
+      "message": "התגובה שלך*",
+      "post": "פרסם תגובה",
+      "back_to_blog": "חזרה לבלוג",
+      "share": "שתף מאמר זה",
+      "empty": "לא נמצאו פוסטים התואמים לבחירה.",
+      "success": "התגובה שלך נשלחה. היא תוצג לאחר שבעל החנות יאשר אותה!",
+      "success_moderated": "התגובה שלך פורסמה בהצלחה. נפרסם אותה בקרוב, שכן הבלוג שלנו מנוהל.",
+      "label_all": "הכל"
+    }
+  },
+  "collections": {
+    "sidebar": {
+      "clear_all": "נקה הכל",
+      "selected": "נבחר",
+      "clear": "נקה",
+      "apply": "החל"
+    },
+    "pagination": {
+      "load_more": "טען עוד",
+      "load_more_amount": "מציג {{ amount }} מתוך {{ count }} מוצרים"
+    },
+    "toolbar": {
+      "filter": "סינון",
+      "progress_bar": {
+        "list": "רשימה",
+        "grid": "רשת",
+        "columns": "{{ amount }} עמודות"
+      }
+    }
+  },
+  "lookbook_image": {
+    "show_product": "הצג מוצרים",
+    "hide_product": "הסתר מוצרים",
+    "lookbook_product": "מוצר לוקבוק"
+  },
+  "subscribe": {
+    "label": "הזן את האימייל שלך",
+    "success": "תודה שנרשמת",
+    "button_label": "הירשם",
+    "first_name": "שם פרטי",
+    "last_name": "שם משפחה"
+  },
+  "newsletter": {
+    "label": "אימייל",
+    "success": "תודה שנרשמת",
+    "error": "אימייל לא תקין או כבר רשום",
+    "button_label": "הירשם",
+    "policy_note_html": "בהזנת האימייל שלך, אתה מסכים ל{{ terms }} ול{{ privacy }}.",
+    "terms_of_service": "תנאי השירות",
+    "privacy_policy": "מדיניות הפרטיות"
+  },
+  "templates": {
+    "search": {
+      "no_results": "לא נמצאו תוצאות עבור “{{ terms }}”. בדוק את האיות או השתמש במילה או ביטוי אחר.",
+      "page": "עמוד",
+      "products": "מוצרים",
+      "tooltip": "חיפוש",
+      "no_products_found": "לא נמצאו מוצרים",
+      "use_fewer_filters_html": "השתמש בפחות מסננים או <a class=\"{{ class }}\" href=\"{{ link }}\">הסר הכל</a>",
+      "results_with_count": {
+        "one": "{{ count }} תוצאה",
+        "other": "{{ count }} תוצאות"
+      },
+      "results_with_count_and_term": {
+        "none": "לא נמצאו תוצאות עבור “{{ terms }}”",
+        "one": "נמצאה {{ count }} תוצאה עבור “{{ terms }}”",
+        "other": "נמצאו {{ count }} תוצאות עבור “{{ terms }}”"
+      },
+      "title_no_search": "חיפוש",
+      "title": "חפש באתר שלנו",
+      "suggestions": "הצעות",
+      "pages": "עמוד",
+      "article": "מאמר"
+    },
+    "rvp": {
+      "title": "נצפה לאחרונה",
+      "rvp": "מוצרים שנצפו לאחרונה",
+      "no_product": "לא היו מוצרים שנצפו לאחרונה.",
+      "redirect": "חזרה לקניות"
+    },
+    "wishlist": {
+      "wishlist": "רשימת משאלות",
+      "no_product": "רשימת המשאלות שלך ריקה",
+      "empty_des": "לא נוספו מוצרים לעמוד רשימת המשאלות.",
+      "redirect": "חזרה לקניות",
+      "title_remove": "להוסיף לרשימת המשאלות לפני ההסרה?",
+      "action_yes": "כן",
+      "action_no": "לא"
+    },
+    "compare": {
+      "no_product": "ההשוואה שלך ריקה",
+      "empty_des": "לא נוספו מוצרים לעמוד ההשוואה.",
+      "redirect": "חזרה לקניות"
+    },
+    "recently_viewed": {
+      "recently_viewed_products": "מוצרים שנצפו לאחרונה"
+    },
+    "contact": {
+      "form": {
+        "title": "טופס יצירת קשר",
+        "name": "השם שלך*",
+        "email": "האימייל שלך *",
+        "phone": "מספר הטלפון שלך",
+        "comment": "ההודעה שלך*",
+        "send": "שלח עכשיו",
+        "note": "* לא ניתן להשאיר שדות חובה ריקים.",
+        "send_contact": "שלח את ההודעה שלך",
+        "post_success": "תודה שיצרת קשר. נחזור אליך בהקדם האפשרי.",
+        "error_heading": "אנא תקן את הפרטים הבאים:"
+      }
+    }
+  },
+  "main_menu": {
+    "horizontal": {
+      "close": "סגור",
+      "title": "תפריט"
+    },
+    "vertical": {
+      "title": "קטגוריות",
+      "close": "סגור",
+      "more": "כל הקטגוריות",
+      "hide": "הסתר קטגוריות"
+    },
+    "categories": {
+      "close": "סגור",
+      "title": "קטגוריות"
+    },
+    "currency": {
+      "title": "מטבע"
+    },
+    "language": {
+      "title": "שפה"
+    }
+  },
+  "customer": {
+    "account": {
+      "my_account": "החשבון שלי",
+      "title": "חשבון",
+      "dashboard": "לוח בקרה",
+      "details": "פרטי חשבון",
+      "view_addresses": "צפה בכתובות",
+      "your_addresses": "הכתובות שלך",
+      "your_wishlist": "רשימת המשאלות שלך",
+      "return": "חזרה לפרטי החשבון",
+      "welcome": "ברוך הבא",
+      "no": "לא?",
+      "required": "* הוא שדה חובה"
+    },
+    "account_fallback": "חשבון",
+    "activate_account": {
+      "title": "הפעל חשבון",
+      "subtext": "צור את הסיסמה שלך כדי להפעיל את החשבון.",
+      "password": "סיסמה",
+      "password_confirm": "אשר סיסמה",
+      "submit": "הפעל חשבון",
+      "cancel": "דחה הזמנה",
+      "or": "או"
+    },
+    "addresses": {
+      "title": "כתובות",
+      "default": "כתובות ברירת מחדל",
+      "add_new": "הוסף כתובת חדשה",
+      "edit_address": "ערוך כתובת",
+      "first_name": "שם פרטי",
+      "last_name": "שם משפחה",
+      "company": "חברה",
+      "address1": "כתובת 1",
+      "address2": "כתובת 2",
+      "city": "עיר",
+      "country": "מדינה/אזור",
+      "province": "מחוז",
+      "zip": "מיקוד",
+      "phone": "טלפון",
+      "set_default": "הגדר ככתובת ברירת מחדל",
+      "add": "הוסף כתובת",
+      "update": "עדכן כתובת",
+      "cancel": "בטל",
+      "edit": "ערוך",
+      "delete": "מחק",
+      "delete_confirm": "האם אתה בטוח שברצונך למחוק כתובת זו?",
+      "name": "שם",
+      "email": "אימייל"
+    },
+    "log_in": "התחבר",
+    "log_out": "התנתק",
+    "login_menu_mobile": "התחברות / הרשמה",
+    "login_page": {
+      "cancel": "בטל",
+      "create_account": "צור חשבון",
+      "create_account_info": "אנא הירשם למטה כדי ליצור חשבון.",
+      "email": "אימייל",
+      "forgot_password": "שכחת את הסיסמה?",
+      "forgot_password_info": "אנא הזן את כתובת האימייל שלך למטה כדי לקבל קישור לאיפוס הסיסמה.",
+      "guest_continue": "המשך",
+      "guest_title": "המשך כאורח",
+      "password": "סיסמה",
+      "title": "התחברות",
+      "sign_in": "התחבר",
+      "sign_in_info": "אנא הזן את הפרטים שלך למטה כדי להתחבר.",
+      "submit": "התחבר",
+      "placeholder_email": "האימייל שלך*",
+      "placeholder_pass": "סיסמה*"
+    },
+    "order": {
+      "title": "הזמנה {{ name }}",
+      "date_html": "בוצעה ב-{{ date }}",
+      "cancelled_html": "ההזמנה בוטלה ב-{{ date }}",
+      "cancelled_reason": "סיבה: {{ reason }}",
+      "billing_address": "כתובת לחיוב",
+      "payment_status": "סטטוס תשלום",
+      "shipping_address": "כתובת למשלוח",
+      "fulfillment_status": "סטטוס ביצוע",
+      "discount": "הנחה",
+      "shipping": "משלוח",
+      "tax": "מס",
+      "product": "מוצר",
+      "sku": "מק״ט",
+      "price": "מחיר",
+      "quantity": "כמות",
+      "total": "סך הכל",
+      "fulfilled_at_html": "בוצע ב-{{ date }}",
+      "track_shipment": "עקוב אחר המשלוח",
+      "tracking_url": "קישור מעקב",
+      "tracking_company": "מוביל",
+      "tracking_number": "מספר מעקב",
+      "subtotal": "סכום ביניים",
+      "total_duties": "מכסים"
+    },
+    "orders": {
+      "title": "היסטוריית הזמנות",
+      "order_number": "הזמנה",
+      "order_number_link": "הזמנה מספר {{ number }}",
+      "date": "תאריך",
+      "payment_status": "סטטוס תשלום",
+      "fulfillment_status": "סטטוס ביצוע",
+      "total": "סך הכל",
+      "make": "בצע את ההזמנה הראשונה שלך.",
+      "none": "טרם ביצעת הזמנות."
+    },
+    "recover_password": {
+      "title": "שכחתי סיסמה",
+      "email": "אימייל",
+      "submit": "אפס סיסמה",
+      "subtext": "שכחת את הסיסמה? אנא הזן את כתובת האימייל שלך. תקבל קישור ליצירת סיסמה חדשה באימייל.",
+      "success": "שלחנו לך אימייל עם קישור לעדכון הסיסמה."
+    },
+    "register": {
+      "title": "צור חשבון",
+      "first_name": "שם פרטי",
+      "last_name": "שם משפחה",
+      "email": "אימייל",
+      "password": "סיסמה",
+      "submit": "צור חשבון",
+      "title_content": "לקוח חדש",
+      "content": "הירשם לגישה מוקדמת למבצעים ולקבלת מוצרים חדשים, טרנדים ומבצעים מותאמים אישית. לביטול, לחץ על הסרה מרשימת התפוצה באימיילים שלנו.",
+      "content_form_html": "הנתונים האישיים שלך ישמשו לתמיכה בחווייתך באתר זה, לניהול הגישה לחשבונך ולמטרות אחרות המתוארות <a href=\"{{ link }}\">במדיניות הפרטיות שלנו.</a>"
+    },
+    "reset_password": {
+      "title": "אפס סיסמת חשבון",
+      "subtext": "הזן סיסמה חדשה",
+      "password": "סיסמה",
+      "password_confirm": "אשר סיסמה",
+      "submit": "אפס סיסמה"
+    }
+  },
+  "gift_cards": {
+    "issued": {
+      "title": "הנה כרטיס המתנה שלך בסך {{ value }} עבור {{ shop }}!",
+      "subtext": "כרטיס המתנה שלך",
+      "gift_card_code": "קוד כרטיס מתנה",
+      "shop_link": "המשך בקניות",
+      "remaining_html": "יתרה {{ balance }}",
+      "add_to_apple_wallet": "הוסף ל-Apple Wallet",
+      "qr_image_alt": "קוד QR — סרוק למימוש כרטיס המתנה",
+      "copy_code": "העתק קוד",
+      "expired": "פג תוקף",
+      "copy_code_success": "הקוד הועתק בהצלחה",
+      "print_gift_card": "הדפס",
+      "expiration_date": "תאריך תפוגה {{ expires_on }}"
+    }
+  },
+  "onboarding": {
+    "collection_description": "השתמש בסעיף זה כדי לספק תיאור תמציתי של פרטי הקולקציה",
+    "product_title_example": "כותרת מוצר לדוגמה",
+    "collection_title": "כותרת קולקציה",
+    "collection_count": "0 מוצרים",
+    "default_description": "השתמש בסעיף זה כדי לספק תיאור תמציתי של פרטי המוצר. שתף מידע על המראה, החומרים, הצבעים, אפשרויות המידה ומקור הייצור. הדגש את המשיכה החזותית, האיכויות המישושיות ומאפייני העיצוב הייחודיים.",
+    "faq_question": "הוסיפו שאלה ותשובה"
+  },
+  "products": {
+    "price": {
+      "from_price_html": "החל מ-{{ price }}",
+      "regular_price": "מחיר רגיל",
+      "sale_price": "מחיר מבצע",
+      "unit_price": "מחיר ליחידה"
+    },
+    "product": {
+      "label_set": "סגנון #{{ index }}",
+      "review_app": "ביקורות לקוחות",
+      "shop_now": "קנה עכשיו",
+      "addSuccess": "המוצר נוסף לעגלה בהצלחה",
+      "addGiftCard": "כרטיס המתנה נוסף בהצלחה",
+      "removeCartItem": "הפריט הוסר בהצלחה",
+      "loading": "טוען",
+      "label": {
+        "sale_label": "מבצע",
+        "new_label": "חדש",
+        "subscription": "מנוי"
+      },
+      "price": {
+        "from_price_html": "החל מ-{{ price }}",
+        "regular_price": "מחיר רגיל",
+        "sale_price": "מחיר מבצע",
+        "unit_price": "מחיר ליחידה",
+        "unit_price_separator": "ל-"
+      },
+      "actions": {
+        "quickview": {
+          "label": "תצוגה מהירה"
+        },
+        "select_options": {
+          "label": "בחר אפשרויות"
+        },
+        "wishlist": {
+          "add": "הוסף לרשימת משאלות",
+          "remove": "הסר מרשימת המשאלות",
+          "redirect": "עיין ברשימת המשאלות"
+        },
+        "compare": {
+          "add": "השווה",
+          "remove": "הסר מההשוואה",
+          "redirect": "עיין בהשוואה"
+        },
+        "add_to_cart": {
+          "default": {
+            "label": "הוסף לעגלה"
+          },
+          "sold_out": {
+            "label": "אזל מהמלאי"
+          }
+        },
+        "add_to_bundle": {
+          "label_bundle": "הוסף לחבילה",
+          "label_bundle_added": "נוסף לחבילה",
+          "label_add_all": "הוסף הכל לעגלה"
+        },
+        "property" : {
+          "custom_text": "טקסט מותאם אישית",
+          "custom_image": "תמונה מותאמת אישית"
+        }
+      },
+      "bought_together": {
+        "add_cart": "הוסף הכל לעגלה",
+        "text": "נרכשים יחד לעיתים קרובות",
+        "total": "מחיר כולל",
+        "save": "אתה חוסך"
+      },
+      "general": {
+        "sku": "מק״ט",
+        "available": "זמין",
+        "collections": "קולקציות",
+        "tags": "תגיות",
+        "vendor": "ספק",
+        "type": "סוג",
+        "view_full_details": "צפה בפרטים מלאים",
+        "instock": "במלאי",
+        "outstock": "אזל מהמלאי",
+        "pre_order": "הזמנה מוקדמת",
+        "add_to_cart": "הוסף לעגלה"
+      },
+      "quantity": {
+        "label": "כמות",
+        "input_label": "כמות עבור {{ product }}",
+        "increase": "הגדל כמות עבור {{ product }}",
+        "decrease": "הקטן כמות עבור {{ product }}",
+        "minimum_of": "מינימום של {{ quantity }}",
+        "maximum_of": "מקסימום של {{ quantity }}",
+        "multiples_of": "בקפיצות של {{ quantity }}",
+        "in_cart_html": "<span class=\"quantity-cart\">{{ quantity }}</span> בעגלה"
+      },
+      "countdown": {
+        "days": "ימים",
+        "hours": "שעות",
+        "mins": "דקות",
+        "secs": "שניות",
+        "day": "d",
+        "hour": "h",
+        "min": "m",
+        "sec": "s"
+      },
+      "addons": {
+        "compare_colors": "השווה צבעים",
+        "ask_question": "שאל שאלה",
+        "share": {
+          "share": "שתף",
+          "share_popup": "שתף:",
+          "copy_link": "העתק קישור"
+        },
+        "compare_colors_header": "השווה צבע",
+        "ask_question_header": "שאל שאלה"
+      },
+      "pickup_availability": {
+        "view_store_info": "צפה במידע החנות",
+        "check_other_stores": "בדוק זמינות בחנויות אחרות",
+        "pick_up_available": "זמין לאיסוף",
+        "pick_up_available_at_html": "זמין לאיסוף ב<span class=\"color-foreground bold heading-color\">{{ location_name }}. </span>",
+        "pick_up_unavailable_at_html": "כרגע לא זמין לאיסוף ב<span class=\"color-foreground bold heading-color\">{{ location_name }}. </span>",
+        "unavailable": "לא ניתן לטעון זמינות איסוף",
+        "refresh": "רענן",
+        "pickup_location": "הצג במפות גוגל",
+        "address": "כתובת",
+        "city": "עיר",
+        "country": "מדינה/אזור",
+        "phone": "טלפון"
+      },
+      "model_size_title": {
+        "model_size": "הדוגמן לובש:",
+        "model_height": "גובה:",
+        "model_weight": "משקל:",
+        "model_shoulder_width": "רוחב כתפיים:",
+        "model_bust_waist_hips": "חזה/מותן/ירכיים:"
+      }
+      ,
+      "inventory_status": {
+        "incoming": "מלאי בדרך",
+        "incoming_with_date": "המלאי יגיע ב-{{ date }}"
+      },
+      "add_cart_error_qty": "אנא בחר כמות מוצר!",
+      "buy_it_now": "קנה עכשיו",
+      "barcode": "ברקוד",
+      "instock": "במלאי",
+      "outstock": "אזל מהמלאי",
+      "save": "שמור",
+      "sale": "{{discount}}% הנחה",
+      "value_unavailable": "{{ option_value }} - לא זמין",
+      "sold_out": "אזל מהמלאי",
+      "pre_order": "הזמנה מוקדמת",
+      "unavailable": "לא זמין",
+      "add_to_cart": "הוסף לעגלה",
+      "fake_sold": "{{ sold }} נמכרו ב-{{ hours }} השעות האחרונות",
+      "xr_button": "צפה במרחב שלך",
+      "xr_button_label": "צפה במרחב שלך, טוען פריט בחלון מציאות רבודה",
+      "product_title": "מוצר",
+      "product_compare": "מוצרים",
+      "back_to_product": "חזרה למוצרים",
+      "availability": "זמינות",
+      "available": "זמין",
+      "vendor": "ספק",
+      "tags": "תגיות",
+      "review": "ביקורת",
+      "sku": "מק״ט",
+      "type": "סוג",
+      "collections": "קולקציות",
+      "size": "מידה",
+      "color": "צבע"
+    },
+    "facets": {
+      "product_count": {
+        "one": "{{ product_count }} מתוך {{ count }} מוצר",
+        "other": "{{ product_count }} מתוך {{ count }} מוצרים"
+      },
+      "product_count_simple": {
+        "one": "יש {{ count }} תוצאות בסך הכל",
+        "other": "יש {{ count }} תוצאות בסך הכל"
+      },
+      "sort_by_label": "מיין לפי:"
+    }
+  },
+  "sections": {
+    "times_bn": {
+      "days": "ימים",
+      "hour": "שעה",
+      "mins": "דקות",
+      "secs": "שניות"
+    },
+    "header": {
+      "announcement": "הודעה",
+      "menu": "תפריט",
+      "cart_count": {
+        "one": "{{ count }} פריט",
+        "other": "{{ count }} פריטים"
+      }
+    },
+    "testimonial": {
+      "alt": "המלצה",
+      "verified_buyer": "קונה מאומת"
+    },
+    "brand_logo": {
+      "alt": "לוגו מותג"
+    },
+    "button_comparison": {
+      "label": "השוואה",
+      "before": "לפני",
+      "after": "אחרי"
+    },
+    "cart": {
+      "cart_error": "אירעה שגיאה בעת עדכון העגלה. אנא נסה שוב.",
+      "no_shipping": "איננו שולחים לכתובת זו.",
+      "shipping_rate": "תעריף משלוח עבור {{address}}",
+      "quick_edit": "ערוך אפשרות",
+      "cart_quantity_error_html": "תוכל להוסיף רק {{ quantity }} מפריט זה לעגלה."
+    },
+    "collection_tab": {
+      "tab_header_select": "אתה נמצא ב"
+    },
+    "instagram": {
+      "label": "Instagram"
+    },
+    "related_products": {
+      "no_product": "לא נמצאו מוצרים קשורים"
+    },
+    "recently-viewed-products": {
+      "no_product": "לא נמצאו מוצרים שנצפו לאחרונה"
+    },
+    "collection_list": {
+      "view_all": "צפה בכל הקולקציות",
+      "sample_name": "כותרת קולקציה",
+      "item": "פריט",
+      "items": "פריטים",
+      "collection_list_image": "תמונת רשימת קולקציות"
+    },
+    "collection_template": {
+      "empty": "לא נמצאו מוצרים",
+      "title": "קולקציה",
+      "use_fewer_filters_html": " השתמש בפחות מסננים או <a class=\"{{ class }}\" href=\"{{ link }}\">הסר הכל</a>"
+    },
+    "shopable_video": {
+      "countdown_message": "מהר! המבצע מסתיים בעוד:"
+    },
+    "video_with_text_overlay": {
+      "alt": "וידאו עם שכבת טקסט"
+    }
+  },
+  "section": {
+    "google_map": {
+      "no_iframe": "ספק את קוד ה-iframe של המפה כדי להשתמש בסעיף זה."
+    }
+  },
+  "blog_post": {
+    "view_all": "צפה בהכל",
+    "category": "חדשות",
+    "title": "קיץ חדש",
+    "short_content": "אלו האנשים שמקלים על חייך. אריחים גדולים סודרו על משטח הדלפק ליד חלון הסלון, הם היו מחוברים למטבח...",
+    "date": "Oct 13 2022",
+    "post_by": "פורסם על ידי",
+    "author": "Blueskytech",
+    "read_more": "קרא עוד"
+  },
+  "popup": {
+    "do_not": "לא, תודה! לא להציג שוב",
+    "copy": "העתק קוד קופון",
+    "copied": "הועתק"
+  },
+  "newsletter_popup": {
+    "dialog_label": "הרשמה לניוזלטר",
+    "do_not_show_again": "לא, תודה! לא להציג שוב"
+  },
+  "mobile_navbar": {
+    "shop": "חנות",
+    "homepage": "בית",
+    "account": "חשבון",
+    "cart": "עגלה",
+    "wishlist": "רשימת משאלות"
+  },
+  "rich_text": {
+    "see_all": "צפה בכל המידע",
+    "hide_less": "הסתר מידע"
+  },
+  "fake_order": {
+    "purchased": "רכש",
+    "time_minutes": "לפני דקות",
+    "product_name": "Glozin by Blueskytechco"
+  }
+}

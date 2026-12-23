@@ -1,0 +1,51 @@
+/* Directional exceptions only; component layout uses logical properties. */
+.rtl {
+  direction: rtl;
+}
+.ltr {
+  direction: ltr;
+}
+.rtl .tingle-modal__close {
+  inset-inline-end: auto;
+  inset-inline-start: 2.5rem;
+}
+body.rtl .tingle-modal__close {
+  inset-inline-start: 0;
+  inset-inline-end: auto;
+}
+@media (max-width: 575.98px) {
+  body.rtl .tingle-modal__close {
+    inset-inline-start: 1rem;
+  }
+}
+.rtl .toolbar-amount .icon-load {
+  inset-inline-end: 0;
+}
+.rtl .icon_plus-animation:before,
+.rtl .icon_plus-animation:after {
+  inset-inline-start: 6px;
+  inset-inline-end: auto;
+}
+.rtl select {
+  background-position: 15px center;
+}
+body.rtl .product__badges-type-percent {
+  direction: ltr;
+}
+body.rtl .drop-range {
+  background: linear-gradient(
+    to right,
+    #dfdfdf 0%,
+    #dfdfdf calc(100% - var(--range-to)),
+    var(--color-dark) calc(100% - var(--range-to)),
+    var(--color-dark) calc(100% - var(--range-from)),
+    #dfdfdf calc(100% - var(--range-from)),
+    #dfdfdf 100%
+  );
+}
+@media (max-width: 1024.98px) {
+  .rtl .menu_label:after {
+    border-inline-start-color: var(--menu-label-bg);
+    border-inline-end-color: transparent;
+  }
+}

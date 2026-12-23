@@ -1,0 +1,47 @@
+{% liquid
+  assign background_media = settings.background_media
+  assign image = settings.image
+  assign video_local = settings.video_local
+%}
+<div
+  class="banner-background__image"
+>
+  {% if background_media == 'image' %}
+    {%- liquid
+      assign alt_default = 'accessibility.promotion_banner' | t
+      assign alt = image.alt | default: alt_default | escape
+    -%}
+    {% if image != blank %}
+      {% render 'responsive-image',
+        type: 'banner',
+        container: section_st.section_width,
+        image: image,
+        image_alt: alt,
+        motion: false
+      -%}
+    {%- else %}
+      {%- render 'placeholder-render', type: 'lifestyle-2', class: 'img-placeholder h-full w-full' -%}
+    {% endif %}
+  {% elsif background_media == 'video' %}
+    {%- if video_local != blank -%}
+      {% render 'video-media', video: video_local, autoplay: true, class: 'rounded', poster_width: 1920, defer: true %}
+    {% else %}
+      {%- render 'placeholder-render', class: 'rounded' -%}
+    {% endif %}
+  {% endif %}
+</div>
+{% style %}
+  .banner-background__image,
+  .banner-background__image img,
+  .banner-background__image svg,
+  .banner-background__image video {
+    position: absolute;
+    inset-inline-start: 0;
+    inset-inline-end: 0;
+    bottom: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+{% endstyle %}

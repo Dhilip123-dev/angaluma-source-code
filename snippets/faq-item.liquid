@@ -1,0 +1,48 @@
+{% doc %}
+  Renders one FAQ question and answer as a collapsible item with schema.org Question/Answer microdata.
+  Place it inside an element with itemscope itemtype="https://schema.org/FAQPage".
+  A blank question renders nothing on the storefront and a placeholder in the theme editor.
+
+  @param {object} block - Block that holds the question, for theme editor attributes
+  @param {string} question - Question text
+  @param {string} [answer] - Answer HTML
+  @param {string} [item_class] - Extra classes for the item
+  @param {string} [heading_class] - Extra classes for the question heading
+  @param {string} [content_class] - Extra classes for the answer wrapper
+  @param {string} [answer_class] - Extra classes for the answer text
+
+  @example
+  {% render 'faq-item', block: block, question: block.settings.faq_title, answer: block.settings.faq_content %}
+{% enddoc %}
+{%- liquid
+  assign faq_question = question | escape
+  if faq_question == blank and request.design_mode
+    assign faq_question = 'onboarding.faq_question' | t
+  endif
+-%}
+{%- if faq_question != blank -%}
+  <collapsible-block
+    tabindex="0"
+    {{ block.shopify_attributes }}
+    class="faq-section-items bls-toggle relative {{ item_class }}"
+    itemscope
+    itemprop="mainEntity"
+    itemtype="https://schema.org/Question"
+  >
+    <h3 class="faq-section-title h6 my-0 pointer py-20 relative collapsible-heading {{ heading_class }}">
+      <bdi itemprop="name">{{- faq_question -}}</bdi>
+      <span class="open-children-toggle absolute inset-0 flex flex-end pointer">
+        <span class="icon_plus-animation"> </span>
+      </span>
+    </h3>
+    <div
+      class="faq-section-content overflow-hidden collapsible-content {{ content_class }}"
+      style="display: none;"
+      itemscope
+      itemprop="acceptedAnswer"
+      itemtype="https://schema.org/Answer"
+    >
+      <div class="faq_content-inner {{ answer_class }}" itemprop="text">{{ answer }}</div>
+    </div>
+  </collapsible-block>
+{%- endif -%}

@@ -1,0 +1,181 @@
+{% liquid
+  capture text_direction
+    render 'rtl-direction'
+  endcapture
+  assign favicon_image = settings.favicon | default: shop.brand.square_logo
+  assign enable_rtl = false
+  if text_direction == 'rtl'
+    assign enable_rtl = true
+  endif
+%}
+
+<!doctype html>
+<html class="no-js" lang="{{ request.locale.iso_code }}" dir="{{ text_direction }}">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="">
+    <link rel="canonical" href="{{ canonical_url | escape }}">
+    {%- if favicon_image != blank -%}
+      <link rel="icon" type="image/png" href="{{ favicon_image | image_url: width: 32, height: 32 }}">
+    {%- endif -%}
+    {% render 'meta-tags' %}
+    {% render 'structured-data' %}
+    <script type="importmap">
+      {
+        "imports": {
+          "@shopify/standard-events": "https://cdn.shopify.com/storefront/standard-events.js"
+        }
+      }
+    </script>
+    {{ content_for_header }}
+    {{ 'critical.css' | asset_url | stylesheet_tag }}
+    {% if enable_rtl %}{{ 'rtl.css' | asset_url | stylesheet_tag: preload: true }}{% endif %}
+    {{ 'product-card.css' | asset_url | stylesheet_tag }}
+    {{ 'swiper-bundle.min.css' | asset_url | stylesheet_tag }}
+    {{ 'judgeme-reviews.css' | asset_url | stylesheet_tag }}
+    {% render 'font-variables' %}
+    {% if request.design_mode %}
+      {{ 'design-mode.css' | asset_url | stylesheet_tag: preload: true }}
+    {% endif %}
+    {% style %}
+      {% for scheme in settings.color_schemes -%}
+        {% # theme-check-disable UndefinedObject %}
+        {% assign scheme_classes = scheme_classes | append: ', .color-' | append: scheme.id %}
+        {% # theme-check-disable UndefinedObject %}
+        {% if forloop.index == 1 -%}
+          :root,
+        {%- endif %}
+        .color-{{ scheme.id }} {
+          {% render 'color-scheme-variables', scheme: scheme %}
+        }
+      {% endfor %}
+      {{ scheme_classes | prepend: 'body' }} {
+        color: var(--color-text);
+        background-color: var(--color-background);
+      }
+      :root {
+        --border-color-base: #e5e5e5;
+        --light-grey-color: #f5f5f5;
+        {% if settings.enable_rounded %} --rounded-radius: {{ settings.rounded_corner }}px;{% endif %}
+        --logo-width: {{ settings.mobile_logo_width | default: 82 }}px;
+        --body-font-size: {{ settings.body_font_size }}px;
+        --body-line-height: 1.714;
+        --body-weight: {{ settings.body_font_weight }};
+        --heading-font-scale: {{ settings.heading_font_scale | divided_by: 100.0 }};
+        --heading-text-transform: {{ settings.heading_text_transform }};
+        --heading-letter-spacing: {% if settings.heading_letter_spacing == 'negative' %}-0.034em{% else %}{{ settings.heading_letter_spacing }}{% endif %};
+        --heading-weight: {{ settings.heading_font_weight }};
+        --subheading-weight: {{ settings.subheading_font_weight }};
+        --btn-text-transform: {{ settings.btn_text_transform }};
+        --btn-radius: {{ settings.button_radius }}px;
+        --btn-font-size: var(--body-font-size, 1.4rem);
+        --btn-padding-y: 1.5rem;
+        --btn-padding-x: 3rem;
+        --btn-letter-spacing:  {% if settings.heading_letter_spacing == 'negative' %}calc(var(--heading-letter-spacing) + 0.01em){% else %}calc(var(--heading-letter-spacing) - 0.01em){% endif %};
+        --input-height: 5rem;
+        {% if settings.rounded_corner > 1 %}
+        --input-padding: 1rem 2rem;
+        {% else %}
+        --input-padding: 1rem 1.5rem;
+        {% endif %}
+        --inputs-border-width: 1px;
+        --input-color: var(--color-text);
+        --input-border-radius: var(--btn-radius);
+        --input-font-size:  {% if settings.body_font_size < 16 %}16px{% else %}{{ settings.body_font_size }}{% endif %}  ;
+        --input-placeholder-color: rgba(var(--color-heading-rgb), 0.6);
+        --page-width: {{ settings.page_width }}px;
+        --page-width-value: {{ settings.page_width }};
+        --fluid-container-width: {{ settings.fluid_container_width }}px;
+        --fluid-container-width-value: {{ settings.fluid_container_width }}px;
+        --color-white: #FFF;
+        --color-dark: #111;
+        --h0-size: calc(var(--heading-font-scale) * 4.8rem);
+        --h1-size: calc(var(--heading-font-scale) * 4rem);
+        --h2-size: calc(var(--heading-font-scale) * 3.6rem);
+        --h3-size: calc(var(--heading-font-scale) * 3rem);
+        --h4-size:  calc(var(--heading-font-scale) * 2.4rem);
+        --h5-size: calc(var(--heading-font-scale) * 1.8rem);
+        --h6-size: calc(var(--heading-font-scale) * 1.6rem);
+        --transition: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        --duration-short: 0.3s;
+        --duration-long: 0.5s;
+        --transition-popup: transform .4s cubic-bezier(0.32, 0.72, 0, 1);
+        --zoom-transform: scale(1.05);
+        --dur-hover: 200ms;
+        --dur-press: 60ms;
+        --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+        --overlay-bg: rgba(0, 0, 0, 0.50);
+        --grey-color: #f5f5f5;
+        --section-spacing: {{ settings.space_mobile }}px;
+        --bs-gutter-x: 1.5rem;
+        --shadow: 5px 0px 30px 0px rgba(0, 0, 0, 0.08);
+        /* Badge color */
+        --bages-radius: {{ settings.badges_rounded_corner }}px;
+        --bages-sale-color: {{ settings.sale_color }};
+        --bages-sale-bg-color: {{ settings.sale_background }};
+        --bages-new-color: {{ settings.new_color }};
+        --bages-new-bg-color: {{ settings.new_background }};
+        --bages-pre-order-color: {{ settings.pre_order_color }};
+        --bages-pre-order-bg-color: {{ settings.pre_order_background }};
+        --bages-sold-out-color: {{ settings.sold_out_color }};
+        --bages-sold-out-bg-color: {{ settings.sold_out_background }};
+        --bages-custom-color: {{ settings.custom_badge_color }};
+        --bages-custom-bg-color: {{ settings.custom_badge_background }};
+        --responsive-rate: ((100vw - 575px) / (1600 - 575));
+      }
+      @media (min-width: 768px) {
+        :root{
+          --section-spacing: {{ settings.spacing_desktop }}px;
+          --logo-width: {{ settings.desktop_logo_width | default: 82 }}px;
+          --btn-padding-y: 1.5rem;
+           --btn-padding-x: 5.5rem;
+           --input-font-size: calc(var(--body-font-size) - 1px);
+        }
+      }
+    {% endstyle %}
+    <link rel="stylesheet" href="{{ 'theme.css' | asset_url }}" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="{{ 'theme.css' | asset_url }}"></noscript>
+    <link rel="stylesheet" href="{{ 'popup.css' | asset_url }}" media="print" onload="this.media='all'">
+    <noscript><link rel="stylesheet" href="{{ 'popup.css' | asset_url }}"></noscript>
+    <script src="{{ 'swiper-bundle.min.js' | asset_url }}" defer="defer"></script>
+    <script src="{{ 'motion.min.js' | asset_url }}" type="module" defer="defer"></script>
+    <script src="{{ 'utils.js' | asset_url }}" defer="defer"></script>
+    <script src="{{ 'global.js' | asset_url }}" defer="defer"></script>
+    {% if settings.scroll_animation or settings.zoom_image %}
+      <script src="{{ 'motion-effect.js' | asset_url }}" defer="defer"></script>
+    {% endif %}
+    <script>
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+      if (Shopify.designMode) {
+        document.documentElement.classList.add('shopify-design-mode');
+      }
+    </script>
+  </head>
+  <body
+    class="gradient{% if settings.rounded_corner > 1 and settings.enable_rounded %} rounded-style{% endif %}{% if settings.action_after_add_cart == 'show_popup' %} minicart_type-popup{% endif %}{% if enable_rtl %} rtl{% endif %} {% if request.page_type == 'cart'%}template-cart{% endif %} {{ request.page_type }}"
+  >
+    {%- liquid
+      render 'preload-page'
+      sections 'header-group'
+    -%}
+
+    <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+      {{ content_for_layout }}
+    </main>
+    {% sections 'footer-group' %}
+    {%- liquid
+      sections 'overlay-group'
+      section 'mobile-navigation-bar'
+      section 'product-quickview'
+      section 'custom-colors'
+      section 'fake-order'
+    -%}
+    {% section 'top-search' %}
+    {%- render 'minicart' -%}
+    {%- render 'scripts-tag' -%}
+    {%- render 'sprite-svg' -%}
+    {%- render 'content-bottom' -%}
+  </body>
+</html>

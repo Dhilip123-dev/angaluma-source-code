@@ -1,0 +1,21 @@
+{%- comment -%}
+  Outputs "rtl" or "ltr" for the current locale.
+  - Right-to-left locales (Shopify locale direction, or ar/he/iw/ur) always render right-to-left.
+  - Codes in the "More right-to-left language codes" setting also render right-to-left.
+  - "Use right-to-left layout for all languages" forces every locale right-to-left only while that list is empty,
+    the meaning the setting had before right-to-left locales became automatic, so stores that ticked it with a code list keep English left-to-right.
+{%- endcomment -%}
+{%- liquid
+  assign locale_code = request.locale.iso_code | downcase
+  assign language_code = locale_code | split: '-' | first
+  assign default_rtl_languages = 'ar,he,iw,ur' | split: ','
+  assign language_rtl_setting = settings.language_rtl | downcase | remove: ' ' | strip_newlines | strip
+  assign configured_rtl_languages = language_rtl_setting | split: ','
+  assign direction = request.locale.direction | default: 'ltr'
+  if default_rtl_languages contains language_code or configured_rtl_languages contains locale_code or configured_rtl_languages contains language_code
+    assign direction = 'rtl'
+  elsif settings.rtl and language_rtl_setting == blank
+    assign direction = 'rtl'
+  endif
+  echo direction
+-%}

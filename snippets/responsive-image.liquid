@@ -1,0 +1,187 @@
+{%- liquid
+  assign theme_st = settings
+  assign type = type
+  assign container = container
+  assign image = image.preview_image | default: image
+  assign image_mobile = image_mobile
+  assign image_alt = image_alt
+  assign colunm = colunm | default: 1
+  assign tablet_columns = colunm_tablet
+  assign colunm_tablet = colunm_tablet | default: colunm | at_least: 1
+  assign colunm_mobile = colunm_mobile | default: 1
+  assign padding = padding | default: 0
+  assign class = class
+  if type == 'product' and lazy_product != false
+    assign class = class | append: ' bls-loaded-image bls-loading-image'
+  endif
+  assign sizes = sizes
+  assign section_width = '100vw'
+  assign section_width_mobile = '100vw'
+  assign section_width_desktop = '100vw'
+  if container == 'stretch_width'
+    assign section_width = '100vw - 60px'
+    assign section_width_mobile = '100vw - 30px'
+    assign section_width_desktop = '100vw - 30px'
+  elsif container == 'fluid_container'
+    assign section_width = 'min(' | append: theme_st.fluid_container_width | append: 'px, 95vw - 30px)'
+    assign section_width_mobile = '100vw - 30px'
+    assign section_width_desktop = '95vw - 30px'
+  elsif container == 'container'
+    assign section_width = 'min(' | append: theme_st.page_width | append: 'px, 90vw - 30px)'
+    assign section_width_mobile = '100vw - 30px'
+    assign section_width_desktop = '90vw - 30px'
+  else
+    assign section_width = '100vw'
+    assign section_width_mobile = '100vw'
+  endif
+
+  if container_width_percent != blank
+    assign container_fraction = container_width_percent | divided_by: 100.0
+    assign container_width_gap = container_width_gap | default: 0
+    assign section_width = section_width | prepend: '(' | append: ') * ' | append: container_fraction | append: ' - ' | append: container_width_gap | append: 'px'
+    assign section_width_desktop = section_width_desktop | prepend: '(' | append: ') * ' | append: container_fraction | append: ' - ' | append: container_width_gap | append: 'px'
+  endif
+
+  if type == 'product'
+    assign widths = '185, 240, 330, 480, 550, 660, 720, 900, 1100, 1500, 1920, 2400'
+    assign zoom_out = 'zoom-out-sm'
+  elsif type == 'blog'
+    assign widths = '360, 480, 550, 660, 720, 900, 1100, 1500, 1920, 2400'
+    assign zoom_out = 'zoom-out-sm'
+  elsif type == 'banner'
+    assign widths = '3840, 3000, 2400, 1920, 1500, 1370, 1100, 900, 720, 660, 550, 480, 360'
+    assign zoom_out = 'zoom-out'
+  elsif type == 'cart'
+    assign widths = '550, 480, 360, 160, 90'
+    assign section_width = '160px'
+    assign section_width_mobile = '90px'
+    assign section_width_desktop = section_width
+  else
+    assign widths = '60, 120, 185, 240, 360, 480, 550, 660, 720, 900, 1100, 1500, 1920, 2400'
+    assign zoom_out = 'zoom-out-sm'
+  endif
+
+  if tablet_columns == blank and image_layout != 'grid'
+    if type == 'product' or type == 'blog'
+      assign colunm_tablet = colunm | at_most: 3
+    elsif colunm > 2
+      assign colunm_tablet = colunm | minus: 1
+    endif
+  endif
+  assign padding_mobile = padding | at_most: 15
+  assign padding_tablet = padding | at_most: 30
+  if image_layout == 'grid'
+    assign padding_tablet = padding_mobile
+  endif
+
+  if custom_widths != blank
+    assign widths = custom_widths
+  endif
+
+  assign loading = 'lazy'
+  if lazy_load == true
+    assign loading = 'eager'
+  endif
+  assign secondary_image = false
+  if class contains 'secondary-image'
+    assign secondary_image = true
+  endif
+  assign scroll_animation = settings.scroll_animation
+  if max_width > 0
+    assign size_limit_start = 'min(' | append: max_width | append: 'px, '
+    assign size_limit_end = ')'
+  endif
+-%}
+{% if sizes == blank %}
+  {%- capture sizes -%}
+    (min-width: 1200px) {{ size_limit_start }}calc(({{ section_width }} - {{ padding }}px * {{ colunm | minus: 1 }}) / {{ colunm }}){{ size_limit_end }},
+    (min-width: 1025px) {{ size_limit_start }}calc(({{ section_width_desktop }} - {{ padding }}px * {{ colunm | minus: 1 }}) / {{ colunm }}){{ size_limit_end }},
+    {% if image_layout == 'grid' -%}
+      (min-width: 992px) {{ size_limit_start }}calc(({{ section_width_mobile }} - {{ padding }}px * {{ colunm | minus: 1 }}) / {{ colunm }}){{ size_limit_end }},
+    {%- endif %}
+    (min-width: 768px) {{ size_limit_start }}calc(({{ section_width_mobile }} - {{ padding_tablet }}px * {{ colunm_tablet | minus: 1 }}) / {{ colunm_tablet }}){{ size_limit_end }},
+    {% if image_layout == 'grid' -%}
+      (min-width: 576px) {{ size_limit_start }}calc(({{ section_width_mobile }} - {{ padding_mobile }}px * {{ colunm | at_most: 3 | minus: 1 }}) / {{ colunm | at_most: 3 }}){{ size_limit_end }},
+    {%- endif %}
+    {{ size_limit_start }}calc(({{ section_width_mobile }} - {{ padding_mobile }}px * {{ colunm_mobile | minus: 1 }}) / {{ colunm_mobile }}){{ size_limit_end }}
+  {%- endcapture -%}
+{% endif %}
+{% if no_animate == blank and secondary_image == false and settings.zoom_image == true %}
+  <motion-element
+    data-motion="{{ custom_zoom | default: zoom_out }}"
+    data-image
+    {% if hold == false or scroll_animation == 'none' %}
+      hold
+    {% endif %}
+    {% if delay != blank %}
+      data-motion-delay="{{ delay}}"
+    {% endif %}
+    class="block {{ class | remove: 'drift-trigger' }} motion-image h-full w-full"
+  >
+{% endif %}
+{% if image_mobile != blank %}
+  <picture class="image-picture ">
+    {%- liquid
+      assign mobile_image_tag = image_mobile | image_url: width: image_mobile.width | image_tag: widths: widths
+      if mobile_image_tag contains 'srcset="'
+        assign srcset_mobile = mobile_image_tag | split: 'srcset="' | last | split: '"' | first
+      else
+        assign srcset_mobile = image_mobile | image_url: width: image_mobile.width | append: ' ' | append: image_mobile.width | append: 'w'
+      endif
+    -%}
+    <source
+      media="(max-width: 767px)"
+      sizes="{{ sizes | strip | escape }}"
+      width="{{ image_mobile.width }}"
+      height="{{ image_mobile.height }}"
+      srcset="{{ srcset_mobile }}"
+    >
+    {%- liquid
+      if image == blank
+        assign image = image_mobile
+      endif
+    -%}
+    {{-
+      image
+      | image_url: width: image.width
+      | image_tag:
+        loading: loading,
+        fetchpriority: fetchpriority,
+        width: image.width,
+        height: image.height,
+        sizes: sizes,
+        class: class,
+        widths: widths,
+        alt: image_alt
+    -}}
+  </picture>
+{% else %}
+  {%- liquid
+    assign width = width | default: image.width
+    assign height = width | divided_by: image.aspect_ratio | round
+  -%}
+  {{-
+    image
+    | image_url: width: image.width
+    | image_tag:
+      loading: loading,
+      fetchpriority: fetchpriority,
+      width: width,
+      height: height,
+      sizes: sizes,
+      class: class,
+      widths: widths,
+      alt: image_alt
+  -}}
+{% endif %}
+{% if no_animate == blank and secondary_image == false and settings.zoom_image == true %}
+  </motion-element>
+{% endif %}
+
+
+{% if type == 'product' %}
+  {% unless class contains 'secondary-image' %}
+    <div class="loading_image skeleton">
+    </div>
+  {% endunless %}
+{% endif %}

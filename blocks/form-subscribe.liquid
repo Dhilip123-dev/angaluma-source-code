@@ -1,0 +1,115 @@
+<div
+  {{ block.shopify_attributes }}
+  class="bls__subcribe-submit"
+  style="--mb: {{ block.settings.bottom }}px; --mt:{{  block.settings.top }}px"
+>
+  {%- assign newsletter_form_id = 'NewsletterBlockForm--' | append: section.id | append: '--' | append: block.id -%}
+  {%- form 'customer', id: newsletter_form_id, class: 'subscribe-form', data-newsletter-form: '' -%}
+    <input
+      type="hidden"
+      name="contact[tags]"
+      value="newsletter"
+    >
+    {%- unless customer.accepts_marketing or form.posted_successfully? -%}
+    <div class=" flex flex-wrap gap-10">
+      <label class="visually-hidden" for="NewsletterEmail--{{ section.id }}--{{ block.id }}">{{ 'newsletter.label' | t }}</label>
+      <input
+        id="NewsletterEmail--{{ section.id }}--{{ block.id }}"
+        type="email"
+        required
+        name="contact[email]"
+        value="{{ form.email | default: customer.email | escape }}"
+        autocomplete="email"
+        autocapitalize="off"
+        autocorrect="off"
+        spellcheck="false"
+        {% if form.errors %}
+          aria-invalid="true"
+          aria-describedby="NewsletterError--{{ section.id }}--{{ block.id }}"
+        {% endif %}
+        placeholder="{% if block.settings.email_placeholder != blank %}{{ block.settings.email_placeholder | escape }}{% else %}{{ 'newsletter.label' | t | escape }}{% endif %}"
+        class="bls__subcribe-input btn-radius mr-10 flex-fill"
+      >
+      <button
+        type="submit"
+        name="commit"
+        class="bls__subcribe-button btn btn-{{ block.settings.button_type }} "
+      >
+        {%- if block.settings.btn_label != blank -%}{{ block.settings.btn_label }}{%- else -%}{{ 'newsletter.button_label' | t }}{%- endif -%}
+      </button>
+    </div>
+    {%- endunless -%}
+    {%- if form.errors -%}
+      <div id="NewsletterError--{{ section.id }}--{{ block.id }}" class="form__message error" role="alert">
+        {{ form.errors | default_errors }}
+      </div>
+    {%- elsif form.posted_successfully? or customer.accepts_marketing -%}
+      <p class="form__message success" role="status">{{ 'newsletter.success' | t }}</p>
+    {%- endif -%}
+  {%- endform -%}
+</div>
+{% schema %}
+{
+  "name": "t:blocks.names.form_subscribe",
+  "settings": [
+    {
+      "type": "text",
+      "id": "email_placeholder",
+      "label": "t:settings.email_placeholder",
+      "default": "Enter your email..."
+    },
+    {
+      "type": "text",
+      "id": "btn_label",
+      "label": "t:settings.button_label",
+      "default": "Subscribe"
+    },
+    {
+      "type": "select",
+      "id": "button_type",
+      "label": "t:sections.all.contents.button.button_type.label",
+      "default": "primary",
+      "options": [
+        {
+          "value": "primary",
+          "label": "t:sections.all.contents.button.button_type.primary.label"
+        },
+        {
+          "value": "outline",
+          "label": "t:sections.all.contents.button.button_type.outline.label"
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": "t:settings.spacing"
+    },
+    {
+      "type": "range",
+      "id": "top",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 0,
+      "label": "t:settings.top"
+    },
+    {
+      "type": "range",
+      "id": "bottom",
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px",
+      "default": 25,
+      "label": "t:settings.bottom"
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:blocks.names.form_subscribe",
+      "category": "t:categories.form"
+    }
+  ]
+}
+{% endschema %}

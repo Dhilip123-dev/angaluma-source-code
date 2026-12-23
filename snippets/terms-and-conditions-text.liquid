@@ -1,0 +1,34 @@
+{% doc %}
+  Renders the terms and conditions checkbox label from theme settings.
+  The terms page chosen in theme settings is used first, then the store Terms of service policy.
+  Empty links in the merchant text point to that page; when the text has no link, a link is added at the end.
+
+  @example
+  {% render 'terms-and-conditions-text' %}
+{% enddoc %}
+{%- liquid
+  assign terms_text = settings.text_terms_conditions
+  assign terms_page = settings.page_terms_conditions
+  if terms_page.content != blank
+    assign terms_url = terms_page.url
+    assign terms_title = terms_page.title | escape
+  elsif shop.terms_of_service.body != blank
+    assign terms_url = shop.terms_of_service.url
+    assign terms_title = shop.terms_of_service.title | escape
+  endif
+
+  if terms_url != blank
+    assign terms_href = 'href="' | append: terms_url | append: '"'
+    assign terms_text = terms_text | replace: "href=''", terms_href | replace: 'href=""', terms_href
+    unless terms_text contains '<a '
+      assign terms_link = ' <a ' | append: terms_href | append: ' target="_blank">' | append: terms_title | append: '</a>'
+      if terms_text contains '</p>'
+        assign terms_link = terms_link | append: '</p>'
+        assign terms_text = terms_text | replace_last: '</p>', terms_link
+      else
+        assign terms_text = terms_text | append: terms_link
+      endif
+    endunless
+  endif
+-%}
+{{- terms_text -}}

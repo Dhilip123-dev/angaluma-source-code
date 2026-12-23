@@ -1,0 +1,19 @@
+{% doc %}
+  Renders the published store policies (Settings > Policies) as list items. Policies with an empty body are skipped.
+
+  @example
+  <ul>{% render 'policy-links' %}</ul>
+{% enddoc %}
+{%- for policy in shop.policies -%}
+  {%- assign policy_content = policy.body | strip_html | strip -%}
+  {%- if policy_content != blank and policy.url != blank -%}
+    <li>
+      <a
+        href="{{ policy.url | escape }}"
+        class="no-underline word-break reversed-links relative{% if request.path == policy.url %} list-menu__item--active{% endif %}"
+      >
+        {{- policy.title | escape -}}
+      </a>
+    </li>
+  {%- endif -%}
+{%- endfor -%}

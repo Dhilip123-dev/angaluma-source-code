@@ -1,0 +1,4901 @@
+{
+  "settings_schema": {
+    "purchase_code": {
+      "name": "קוד רכישה",
+      "info": "אל תשכחו ללחוץ על כפתור השמירה!",
+      "how_to_get": {
+        "content": "[איפה קוד הרכישה שלי?](https://help.market.envato.com/hc/en-us/articles/202822600-Where-Is-My-Purchase-Code-)"
+      },
+      "buy_now": {
+        "content": "[קנו רישיון Glozin!](xx)"
+      },
+      "purchase_code_action": {
+        "label": "פעולת רכישה",
+        "active": {
+          "label": "הפעלת קוד רכישה"
+        },
+        "remove": {
+          "label": "הסרת קוד רכישה"
+        }
+      }
+    },
+    "logo_favicon": {
+      "name": "לוגו וסמל אתר",
+      "settings": {
+        "favicon": {
+          "label": "סמל אתר"
+        },
+        "favicon_image": {
+          "label": "תמונת סמל אתר",
+          "info": "מומלץ 32 x 32px בפורמט .png"
+        },
+        "logo": {
+          "label": "לוגו",
+          "info": "Leave blank to use the logo from Settings > Brand.",
+          "logo_on_transparent": {
+            "label": "לוגו על כותרת שקופה"
+          }
+        },
+        "logo_width": {
+          "label": "רוחב לוגו",
+          "desktop": {
+            "label": "מחשב"
+          },
+          "mobile": {
+            "label": "נייד"
+          }
+        }
+      }
+    },
+    "layout": {
+      "name": "פריסה",
+      "settings": {
+        "page_width": {
+          "label": "רוחב עמוד"
+        },
+        "fluid_container_width": {
+          "label": "רוחב מיכל גמיש",
+          "info": "המיכל הגמיש מספק רוחב גדול יותר מרוחב ברירת המחדל של האתר."
+        },
+        "site_style": {
+          "label": "סגנון אתר",
+          "enable_rounded": {
+            "label": "הפעלת סגנון פינות מעוגלות"
+          },
+          "rounded_corner": {
+            "label": "פינות מעוגלות"
+          }
+        },
+        "rtl": {
+          "label": "פריסה מימין לשמאל לכל השפות",
+          "info": "חל רק כאשר רשימת קודי השפה למטה ריקה. ערבית, עברית, אורדו והקודים ברשימה תמיד מוצגים בפריסה מימין לשמאל.",
+          "language_rtl": {
+            "label": "קודי שפה נוספים מימין לשמאל",
+            "info": "ערבית, עברית, אורדו ושפות אחרות מימין לשמאל כבר מוצגות בפריסה מימין לשמאל. הוסיפו קודי שפה ISO נוספים מופרדים בפסיקים, לדוגמה: fa,ku,ps"
+          }
+        }
+      }
+    },
+    "section": {
+      "name": "מקטע",
+      "settings": {
+        "spacing_desktop": {
+          "label": "רווח בין מקטעים במחשב"
+        },
+        "space_mobile": {
+          "label": "רווח בין מקטעים בנייד"
+        }
+      }
+    },
+    "typography": {
+      "name": "טיפוגרפיה",
+      "settings": {
+        "font_type": {
+          "label": "סוג גופן"
+        },
+        "font_source": {
+          "label": "גופן גוף",
+          "shopify": {
+            "label": "Shopify"
+          },
+          "google": {
+            "label": "Google"
+          },
+          "default_font": {
+            "label": "גופן ברירת מחדל"
+          }
+        },
+        "font_shopify": {
+          "label": "גופן Shopify"
+        },
+        "font_google": {
+          "heading": "גופן Google",
+          "label": "שם גופן Google",
+          "info": "[קבלו גופנים של Google](https://fonts.google.com/)",
+          "embed_font": "הטמעת קוד של גופן"
+        },
+        "font_size": {
+          "label": "גודל גופן"
+        },
+        "font_size_scale": {
+          "label": "קנה מידה של גודל גופן"
+        },
+        "font_weight": {
+          "label": "משקל גופן"
+        },
+        "subheading_font_weight": {
+          "label": "משקל כותרת משנה"
+        },
+        "text_transform": {
+          "label": "טרנספורמציית טקסט",
+          "unset": {
+            "label": "ללא הגדרה"
+          },
+          "capitalize": {
+            "label": "אות ראשונה גדולה"
+          },
+          "uppercase": {
+            "label": "אותיות גדולות"
+          }
+        },
+        "letter_spacing": {
+          "label": "מרווח אותיות",
+          "negative": {
+            "label": "שלילי"
+          },
+          "unset": {
+            "label": "ללא הגדרה"
+          },
+          "small": {
+            "label": "קטן"
+          },
+          "medium": {
+            "label": "בינוני"
+          },
+          "large": {
+            "label": "גדול"
+          }
+        },
+        "font": {
+          "label": "גופן"
+        },
+        "body_font": {
+          "label": "גופן גוף"
+        },
+        "heading_font": {
+          "label": "גופן כותרת"
+        },
+        "body": {
+          "label": "גוף"
+        },
+        "heading": {
+          "label": "כותרת"
+        },
+        "menu": {
+          "label": "תפריט",
+          "menu_font": {
+            "label": "גופן רמה ראשונה"
+          }
+        },
+        "button": {
+          "label": "כפתור"
+        }
+      }
+    },
+    "colors": {
+      "name": "צבע",
+      "settings": {
+        "header": {
+          "button_primary": "כפתור ראשי",
+          "button_outline": "כפתור מתאר",
+          "button_link": "כפתור קישור",
+          "mobile_browser": "צבע לדפדפן נייד",
+          "background": "רקע",
+          "general": "כללי"
+        },
+        "background_gradient": {
+          "label": "מעבר צבע רקע",
+          "info": "לא נבחר צבע. מעבר צבע רקע מחליף את הרקע היכן שניתן."
+        },
+        "primary_color": {
+          "label": "ראשי"
+        },
+        "text_color": {
+          "label": "צבע טקסט"
+        },
+        "heading_color": {
+          "label": "כותרת"
+        },
+        "border_color": {
+          "label": "גבול"
+        },
+        "solid": {
+          "label": "אחיד"
+        },
+        "hover_color": {
+          "label": "צבע ריחוף"
+        },
+        "hover_background": {
+          "label": "רקע ריחוף"
+        },
+        "hover_background_gradient": {
+          "label": "מעבר צבע רקע בריחוף"
+        },
+        "Content_color": {
+          "label": "רקע תוכן"
+        }
+      }
+    },
+    "browser_tab_notifications": {
+      "name": "התראות בלשונית הדפדפן",
+      "settings": {
+        "notification_info": "השאירו ריק כדי להשתמש בכותרת העמוד המקורית",
+        "enable_browser_tab_notifications": {
+          "label": "הפעלה"
+        },
+        "first_notification": {
+          "label": "התראה ראשונה"
+        },
+        "secondary_notification": {
+          "label": "התראה שנייה"
+        }
+      }
+    },
+    "badges": {
+      "name": "תגים",
+      "settings": {
+        "rounded_corner": {
+          "label": "פינה מעוגלת"
+        },
+        "color": {
+          "label": "צבע"
+        },
+        "background_color": {
+          "label": "צבע רקע"
+        },
+        "sale": {
+          "label": "מבצע",
+          "show_sale": "הצגת תג מבצע",
+          "sale_badge_addons": {
+            "label": "תוספות לתג מבצע",
+            "option_1": "טקסט מבצע",
+            "option_2": "לפי אחוז (%)",
+            "option_3": "לפי מחיר ($)"
+          },
+          "sale_badge_type": {
+            "label": "סוג תג מבצע",
+            "badges": {
+              "label": "תגים"
+            },
+            "none": {
+              "label": "ללא"
+            },
+            "scrolling": {
+              "label": "גלילה",
+              "info": "הדגשת פריטים במבצע באמצעות גלילה אוטומטית של תג המבצע. [מידע נוסף](#)"
+            },
+            "countdown": {
+              "label": "ספירה לאחור"
+            }
+          },
+          "badge_show_as": {
+            "label": "הצגת התג כ",
+            "text": {
+              "label": "טקסט מבצע"
+            },
+            "percent": {
+              "label": "אחוז"
+            },
+            "savings_amount": {
+              "label": "סכום החיסכון"
+            }
+          },
+          "scrolling_text": {
+            "label": "טקסט גולל",
+            "info": "* [percent_sale] הוא שם המשתנה שיוחלף אוטומטית, ניתן לשנות את מיקומו לפי הצורך"
+          },
+          "countdown_style": {
+            "label": "סגנון",
+            "normal": {
+              "label": "רגיל"
+            },
+            "hight_light": {
+              "label": "מודגש"
+            }
+          }
+        },
+        "new": {
+          "label": "חדש",
+          "show_new": {
+            "label": "הצגת חדש"
+          },
+          "new_badge_display_period": {
+            "label": "תקופת הצגת תג חדש",
+            "info": "בחרו כמה זמן מוצרים יסומנו כ'חדש' מהיום שבו נוצרו"
+          }
+        },
+        "pre_order": {
+          "label": "הזמנה מוקדמת",
+          "show_pre_order": {
+            "label": "הצגת הזמנה מוקדמת"
+          }
+        },
+        "sold_out": {
+          "label": "אזל מהמלאי",
+          "show_sold_out": {
+            "label": "הצגת אזל מהמלאי"
+          }
+        },
+        "custom_badge": {
+          "label": "תג מותאם אישית",
+          "info": "יש לעקוב אחר המסמך כדי לראות [כיצד להגדיר תג מותאם אישית](https://blueskytechco.gitbook.io/glimo-shopify/get-started/import-data/create-required-metafield#id-8.-custom-product-badge)"
+        }
+      }
+    },
+    "product_card": {
+      "name": "כרטיסי מוצר",
+      "settings": {
+        "style": {
+          "label": "סגנון",
+          "standard": {
+            "label": "רגיל"
+          },
+          "card": {
+            "label": "כרטיס"
+          }
+        },
+        "truncate_product_title": {
+          "label": "קיצוץ כותרת מוצר",
+          "option_1": "ללא",
+          "option_2": "שורה אחת",
+          "option_3": "שתי שורות",
+          "option_4": "שלוש שורות",
+          "info": "בחרו כמה שורות טקסט להציג לכותרות מוצרים, ומילים שייחתכו יוחלפו בשלוש נקודות."
+        },
+        "product_actions": {
+          "label": "פעולות מוצר",
+          "show_quick_view": {
+            "label": "הצגת תצוגה מהירה"
+          },
+          "show_add_cart": {
+            "label": "הצגת הוספה לעגלה"
+          },
+          "show_wishlist": {
+            "label": "הצגת הוספה לרשימת משאלות"
+          },
+          "show_compare": {
+            "label": "הצגת הוספה להשוואה"
+          },
+          "show_variant": {
+            "label": "הצגת דוגמיות צבע"
+          },
+          "show_quantity": {
+            "label": "הצגת שדה כמות"
+          }
+        },
+        "product_info": {
+          "label": "מידע מוצר",
+          "alignment": {
+            "label": "יישור",
+            "left": {
+              "label": "שמאל"
+            },
+            "center": {
+              "label": "מרכז"
+            },
+            "right": {
+              "label": "ימין"
+            }
+          },
+          "product_name_text_transform": {
+            "label": "טרנספורמציית טקסט",
+            "unset": {
+              "label": "ללא הגדרה"
+            },
+            "capitalize": {
+              "label": "אות ראשונה גדולה"
+            },
+            "uppercase": {
+              "label": "אותיות גדולות"
+            }
+          },
+          "product_size": {
+            "label": "גודל כותרת"
+          },
+          "price_size": {
+            "label": "גודל מחיר"
+          },
+          "show_vendor": {
+            "label": "הצגת יצרן"
+          },
+          "show_short_description": {
+            "label": "הצגת תיאור קצר"
+          },
+          "show_rate": {
+            "label": "הצגת דירוג",
+            "info": "כדי להציג דירוג, הוסיפו אפליקציית דירוג מוצרים. [מידע נוסף](https://help.shopify.com/manual/online-store/themes/theme-structure/theme-features#featured-collection-show-product-rating)"
+          },
+          "rate_color": {
+            "label": "צבע דירוג"
+          }
+        },
+        "product_image": {
+          "label": "תמונת מוצר",
+          "show_secondary_image": {
+            "label": "הצגת תמונה משנית"
+          },
+          "product_image_ratio": {
+            "label": "יחס תמונה",
+            "adapt": {
+              "label": "התאמה לתמונה"
+            },
+            "square": {
+              "label": "ריבוע (1:1)"
+            },
+            "portrait": {
+              "label": "פורטרט (3:4)"
+            },
+            "landscape": {
+              "label": "נוף (4:3)"
+            },
+            "custom": {
+              "label": "מותאם אישית"
+            },
+            "custom_ratio": {
+              "label": "יחס מותאם אישית",
+              "info": "לדוגמה: 2:3"
+            }
+          }
+        },
+        "catalog_mode": {
+          "label": "מצב קטלוג",
+          "enable_catalog_mode": {
+            "label": "הפעלת מצב קטלוג"
+          },
+          "hidden_price": {
+            "label": "מחיר מוסתר"
+          }
+        },
+        "show_action_on_mobile": {
+          "label": "הצגת פעולות מוצר בנייד"
+        },
+        "size_trigger": {
+          "label": "טריגר מידה",
+          "info": "הגדירו את שם אפשרות המידה. יש להפריד בפסיק. לדוגמה: Size, Taglia"
+        }
+      }
+    },
+    "color_swatches": {
+      "name": "דוגמיות צבע",
+      "settings": {
+        "enable_color_swatches": {
+          "label": "הפעלת דוגמיות צבע לתצוגה מהירה ולעמוד המוצר"
+        },
+        "limit_color": {
+          "label": "מגבלת צבעים",
+          "default": "ללא הגבלה",
+          "3": "3 צבעים",
+          "4": "4 צבעים",
+          "5": "5 צבעים",
+          "6": "6 צבעים"
+        },
+        "swatch_item_type": {
+          "label": "סוג פריט דוגמית",
+          "color_swatches": "דוגמיות צבע",
+          "variant_images": "תמונות וריאנט"
+        },
+        "color_swatch_trigger": {
+          "label": "טריגר דוגמיות צבע",
+          "info": "הגדירו את שם אפשרות הצבע. יש להפריד בפסיק. לדוגמה: Color, Colour, Cor"
+        },
+        "color_swatch_custom": {
+          "label": "צבעים מותאמים אישית",
+          "info": "פורמט תקין: Muesli: #ddd5bc, יש להפריד בפסיק"
+        }
+      }
+    },
+    "search_behavior": {
+      "name": "התנהגות חיפוש",
+      "settings": {
+        "type": {
+          "label": "סוג",
+          "default": {
+            "label": "ברירת מחדל"
+          },
+          "popup": {
+            "label": "חלון קופץ"
+          },
+          "drawer": {
+            "label": "מגירה"
+          }
+        },
+        "search_result": {
+          "label": "תוצאות חיפוש",
+          "all": {
+            "label": "הכול"
+          },
+          "products": {
+            "label": "מוצרים"
+          }
+        },
+        "search_suggestion": {
+          "label": "הצעות חיפוש",
+          "enable_search_suggestion": {
+            "label": "הפעלת הצעות חיפוש",
+            "popular_key_word": {
+              "label": "מילות חיפוש פופולריות",
+              "info": "המליצו ללקוחות על מילות חיפוש פופולריות בחנות. לדוגמה: t-shirt, dress, jean"
+            }
+          },
+          "collection_suggestion": {
+            "label": "הצעות קולקציה",
+            "info": "בחרו קולקציה להמלצה ללקוחות"
+          },
+          "show_search_price": "הצגת מחיר"
+        }
+      }
+    },
+    "wishlist": {
+      "name": "רשימת משאלות",
+      "settings": {
+        "show_message_when_remove": {
+          "label": "הצגת הודעת הוספה לרשימת משאלות בעת הסרת פריט מהעגלה"
+        },
+        "action_when_click_added_wishlist": {
+          "label": "פעולה בלחיצה על פריט ברשימת משאלות",
+          "remove": {
+            "label": "הסרה מרשימת המשאלות"
+          },
+          "go_to_page": {
+            "label": "מעבר לעמוד רשימת המשאלות"
+          }
+        }
+      }
+    },
+    "cart": {
+      "name": "עגלה",
+      "settings": {
+        "action_after_add_cart": {
+          "label": "פעולה לאחר הוספה לעגלה",
+          "open_drawer": {
+            "label": "פתיחת מגירה"
+          },
+          "show_popup": {
+            "label": "הצגת חלון קופץ"
+          },
+          "go_to_cart_page": {
+            "label": "מעבר לעמוד העגלה"
+          }
+        },
+        "show_on_minicart_cart_page": {
+          "label": "הצגה בעגלת המיני ובעמוד העגלה"
+        },
+        "free_shipping": {
+          "label": "הודעת משלוח חינם",
+          "info": "ודאו שהגדרתם כראוי את תעריפי המשלוח",
+          "message": {
+            "label": "הודעה",
+            "info": "השתמשו ב-{{amount}} כדי להציג את הסכום המינימלי למשלוח חינם."
+          },
+          "free_shipping_minimum": {
+            "label": "סכום מינימלי למשלוח חינם",
+            "info": "השתמשו במספרים עגולים. ללא מטבע, סמלים ואותיות."
+          }
+        },
+        "cart_count_down": {
+          "label": "ספירה לאחור של העגלה",
+          "duration": {
+            "label": "משך"
+          }
+        },
+        "cart_addons": {
+          "label": "תוספות לעגלה",
+          "enable_cart_note": {
+            "label": "הפעלת הערת עגלה"
+          },
+          "enable_gift_wrap": {
+            "label": "הפעלת עטיפת מתנה"
+          },
+          "choose_gift_wrap_product": {
+            "label": "בחירת מוצר לעטיפת מתנה"
+          },
+          "enable_shipping_protection": {
+            "label": "הפעלת הגנת משלוח"
+          },
+          "choose_shipping_protection_product": {
+            "label": "בחירת מוצר להגנת משלוח"
+          },
+          "enable_discount_code": {
+            "label": "הפעלת קוד הנחה"
+          }
+        },
+        "product_recommendations": {
+          "label": "המלצות מוצרים",
+          "minicart_type": {
+            "label": "סוג עגלת מיני",
+            "disable": "השבתה",
+            "show_inside": "הצגה בפנים",
+            "show_beside": "הצגה בצד"
+          },
+          "show_on_cart_page": {
+            "label": "הצגה בעמוד העגלה"
+          },
+          "heading": {
+            "label": "כותרת"
+          },
+          "product_recommendations_type": {
+            "label": "סוג המלצות מוצרים",
+            "auto": "אוטומטי",
+            "select": "בחירה"
+          },
+          "select_product_recommendations": {
+            "label": "בחירת מוצרים"
+          }
+        },
+        "shipping_rate_calculator": {
+          "label": "מחשבון תעריפי משלוח",
+          "info": "עיינו ב[תיעוד](https://help.shopify.com/en/manual/shipping/shopify-shipping/rates) להבנה טובה יותר.",
+          "show_estimate_shipping_rates": {
+            "label": "הצגת הערכת תעריפי משלוח"
+          },
+          "show_delivery_day": {
+            "label": "הצגת ימי אספקה להערכת המשלוח"
+          }
+        }
+      }
+    },
+    "social_media": {
+      "name": "רשתות חברתיות",
+      "settings": {
+        "facebook": {
+          "label": "פייסבוק",
+          "info": "https://facebook.com/shopify"
+        },
+        "instagram": {
+          "label": "אינסטגרם",
+          "info": "https://nstagram.com/shopify"
+        },
+        "twitter": {
+          "label": "טוויטר",
+          "info": "https://twitter.com/shopify"
+        },
+        "tiktok": {
+          "label": "טיקטוק",
+          "info": "https://tiktok.com/shopify"
+        },
+        "youtube": {
+          "label": "יוטיוב",
+          "info": "https://youtube.com/shopify"
+        },
+        "pinterest": {
+          "label": "פינטרסט",
+          "info": "https://pinterest.com/shopify"
+        },
+        "vimeo": {
+          "label": "וימאו",
+          "info": "https://vimeo.com/shopify"
+        },
+        "linkedin": {
+          "label": "לינקדאין",
+          "info": "https://linkedin.com/shopify"
+        },
+        "whatsapp": {
+          "label": "וואטסאפ",
+          "info": "https://whatsapp.com/shopify"
+        },
+        "tumblr": {
+          "label": "טאמבלר",
+          "info": "https://tumblr.com/shopify"
+        },
+        "snapchat": {
+          "label": "סנאפצ׳ט",
+          "info": "https://snapchat.com/shopify"
+        }
+      }
+    },
+    "preload_page": {
+      "name": "טעינת עמוד מקדימה",
+      "settings": {
+        "enable": "הפעלת טעינת עמוד מקדימה",
+        "icon_preload": {
+          "label": "סמל טעינת עמוד מקדימה",
+          "dot": "נקודה",
+          "spin": "סיבוב"
+        }
+      }
+    },
+    "animation": {
+      "name": "אנימציה",
+      "info": "אנימציה בטעינה ובגלילה של הדף",
+      "zoom_image": "הגדלת תמונה",
+      "settings": {
+        "scroll_animation": {
+          "label": "אנימציית גלילה",
+          "none": "ללא",
+          "fade_in": "הופעה בהדרגה",
+          "slide_in": "החלקה פנימה",
+          "zoom": "הגדלה",
+          "mix": "מעורב"
+        },
+        "hover_effect": {
+          "label": "אפקט ריחוף",
+          "info": "משפיע על כרטיסים כגון: באנר, קולקציה, בלוג...",
+          "none": "ללא",
+          "fade_in": "הופעה בהדרגה",
+          "zoom": "הגדלה"
+        }
+      }
+    },
+    "store_information": {
+      "name": "מידע חנות",
+      "settings": {
+        "store_phone": {
+          "label": "טלפון"
+        },
+        "store_email": {
+          "label": "אימייל"
+        },
+        "store_address": {
+          "label": "כתובת"
+        },
+        "store_page": {
+          "label": "בחירת עמוד חנות"
+        }
+      }
+    },
+    "currency_format": {
+      "name": "פורמט מטבע",
+      "settings": {
+        "currency_code": {
+          "label": "קוד מטבע"
+        },
+        "show_currency_code": {
+          "label": "הצגת קוד מטבע",
+          "info": "מחירי העגלה והקופה מציגים תמיד קודי מטבע. לדוגמה: $1.00 USD."
+        }
+      }
+    },
+    "cookies": {
+      "name": "עוגיות",
+      "info": "העוגייה תוצג אוטומטית למבקרים כאשר היא חובה. ודאו שהפעלתם את האפשרות 'הגבלת מעקב ללקוחות באירופה'. [מידע נוסף](https://help.shopify.com/en/manual/your-account/privacy/cookies#tracking-european-customers-and-gdpr-compliance)",
+      "settings": {
+        "enable_cookies": {
+          "label": "הפעלת עוגיות"
+        },
+        "show_in_editor": {
+          "label": "הצגה בעורך ההתאמה האישית"
+        },
+        "content_settings": {
+          "label": "הגדרות תוכן"
+        },
+        "heading_cookies": {
+          "label": "עוגיות"
+        },
+        "content_cookies": {
+          "label": "תוכן"
+        },
+        "label_allow": {
+          "label": "תווית כפתור אישור"
+        },
+        "label_refuse": {
+          "label": "תווית כפתור דחייה"
+        }
+      }
+    },
+    "terms_conditions": {
+      "name": "תנאים והגבלות",
+      "settings": {
+        "show_check_box_in_cart": {
+          "label": "הצגת תיבת סימון בעגלת המיני ובעמוד העגלה"
+        },
+        "show_checkbox_in_product_page": {
+          "label": "הצגת תיבת סימון בעמוד המוצר"
+        },
+        "show_check_box_in_quick_view": {
+          "label": "הצגת תיבת סימון בתצוגה מהירה"
+        },
+        "text_terms_conditions": {
+          "label": "טקסט"
+        },
+        "page_terms_conditions": {
+          "label": "עמוד תנאים והגבלות"
+        }
+      }
+    },
+    "customer_account": {
+      "how_to_use": {
+        "label": "[כיצד להשתמש בהגדרה זו](#)"
+      },
+      "name": "חשבון לקוח",
+      "settings": {
+        "customer_account_menu": {
+          "label": "תפריט"
+        },
+        "open_as": {
+          "label": "פתיחה כ",
+          "options": {
+            "popup": "חלון קופץ",
+            "link": "קישור"
+          }
+        }
+      }
+    }
+  },
+  "content": {
+    "manage_customer_accounts": "[נהל נראות](/admin/settings/customer_accounts) בהגדרות חשבון לקוח. חשבונות מדור קודם אינם נתמכים."
+  },
+  "sections": {
+    "product-bundle": {
+      "name": "חבילת מוצרים",
+      "settings": {
+        "discount": {
+          "name": "הנחה",
+          "info": "כיצד ליצור הנחה [כאן](https://help.shopify.com/manual/discounts)",
+          "minimum": "מספר פריטים מינימלי בחבילה",
+          "maximum": "מספר פריטים מרבי בחבילה",
+          "edit_quantity": "הפעל עריכת כמות המוצרים בחבילה"
+        },
+        "your_bundle": {
+          "name": "החבילה שלך"
+        }
+      },
+      "blocks": {
+        "settings": {
+          "product_discount": {
+            "name": "הנחות מוצרים",
+            "info": "החלף את מוצרי הקולקציה בעת בחירה"
+          }
+        }
+      }
+    },
+    "product-information-tabs": {
+      "name": "לשוניות מידע על המוצר",
+      "settings": {
+        "description": "תיאור",
+        "color_scheme": {
+          "label": "ערכת צבעים"
+        },
+        "design": {
+          "label": "עיצוב",
+          "options__1": {
+            "label": "לשוניות"
+          },
+          "options__2": {
+            "label": "אקורדיון"
+          },
+          "options__3": {
+            "label": "הצג את כל הפתוחות"
+          }
+        },
+        "position": {
+          "label": "מיקום (לאקורדיון בלבד)",
+          "options__1": {
+            "label": "ברירת מחדל"
+          },
+          "options__2": {
+            "label": "בתוך מידע המוצר הראשי"
+          }
+        },
+        "open_first_tab": {
+          "label": "הפעל פתיחה אוטומטית של הלשונית הראשונה",
+          "info": "עובד רק עם פריסת «אקורדיון»"
+        },
+        "show_two_column": {
+          "label": "הפעל תצוגת שתי עמודות",
+          "info": "עובד רק עם פריסת «הצג את כל הפתוחות»"
+        },
+        "custom_class": {
+          "label": "מחלקה מותאמת אישית"
+        },
+        "reset_spacing": {
+          "label": "הסר רווח ברירת מחדל בין מקטעים"
+        }
+      },
+      "blocks": {
+        "description": {
+          "name": "תיאור",
+          "settings": {
+            "title": {
+              "label": "כותרת"
+            }
+          }
+        },
+        "review": {
+          "name": "ביקורת",
+          "settings": {
+            "title": {
+              "label": "כותרת"
+            }
+          }
+        },
+        "custom_tab": {
+          "name": "לשונית מותאמת אישית",
+          "settings": {
+            "title": {
+              "label": "כותרת"
+            },
+            "tab_content": {
+              "label": "תוכן לשונית",
+              "options__1": {
+                "label": "תוכן"
+              },
+              "options__2": {
+                "label": "עמוד תוכן"
+              },
+              "options__3": {
+                "label": "תוכן בשדות מטא"
+              }
+            },
+            "content": {
+              "label": "תוכן לשונית"
+            },
+            "page": {
+              "label": "תוכן לשונית מעמוד"
+            }
+          }
+        }
+      }
+    },
+    "main-password-footer": {
+      "name": "כותרת תחתונה לסיסמה"
+    },
+    "main-password-header": {
+      "name": "כותרת עליונה לסיסמה",
+      "settings": {
+        "logo_header": {
+          "content": "לוגו"
+        },
+        "logo": {
+          "label": "תמונת לוגו"
+        },
+        "logo_help": {
+          "content": "עזרה"
+        },
+        "logo_width": {
+          "unit": "px",
+          "label": "רוחב לוגו בשולחני"
+        },
+        "logo_width_mobile": {
+          "unit": "px",
+          "label": "רוחב לוגו בנייד"
+        }
+      }
+    },
+    "main-password-content": {
+      "name": "עמוד סיסמה ראשי",
+      "settings": {
+        "header__1": {
+          "content": "לוגו",
+          "info": "ערוך את הלוגו שלך בהגדרות הערכה"
+        },
+        "enable_banner": {
+          "label": "הצג באנר"
+        },
+        "banner_img": {
+          "label": "תמונה"
+        },
+        "banner_position": {
+          "label": "מיקום",
+          "options__1": {
+            "label": "שמאל"
+          },
+          "options__2": {
+            "label": "ימין"
+          }
+        },
+        "banner_width": {
+          "label": "רוחב באנר"
+        },
+        "header__2": {
+          "content": "הגדרת תוכן"
+        },
+        "text_horizontal_position": {
+          "label": "תוכן (מיקום אופקי) ",
+          "options__1": {
+            "label": "שמאל"
+          },
+          "options__2": {
+            "label": "מרכז"
+          },
+          "options__3": {
+            "label": "ימין"
+          }
+        },
+        "text_position": {
+          "label": "תוכן (מיקום אנכי) ",
+          "options__1": {
+            "label": "עליון"
+          },
+          "options__2": {
+            "label": "מרכז"
+          },
+          "options__3": {
+            "label": "תחתון"
+          }
+        },
+        "content_width": {
+          "label": "רוחב תוכן מרבי"
+        }
+      }
+    },
+    "all": {
+      "animation": {
+        "content": "אנימציות",
+        "image_behavior": {
+          "options__1": {
+            "label": "ללא"
+          },
+          "options__2": {
+            "label": "תנועה סביבתית"
+          },
+          "options__3": {
+            "label": "מיקום רקע קבוע"
+          },
+          "options__4": {
+            "label": "התקרבות בגלילה"
+          },
+          "label": "התנהגות תמונה"
+        }
+      },
+      "divider": {
+        "section_divider_heading": "מפריד מקטעים",
+        "show_divider": "הצג מפריד"
+      },
+      "page_heading": {
+        "label": "כותרת עמוד",
+        "use_collection_image": "השתמש בתמונת קולקציה",
+        "info": "עקוף הגדרת תמונת רקע",
+        "height": {
+          "label": "גובה",
+          "option__1": "התאם לתמונה",
+          "option__2": "מבוסס על תוכן"
+        },
+        "description": {
+          "label": "תיאור",
+          "info": "השאר את התיאור ריק כדי להשתמש בתיאור העמוד המוגדר כברירת מחדל"
+        },
+        "heading": {
+          "label": "כותרת",
+          "info": "השאר את הכותרת ריקה כדי להשתמש בכותרת העמוד המוגדרת כברירת מחדל"
+        },
+        "breadcrumb": {
+          "label": "פירורי לחם"
+        }
+      },
+      "section_width": {
+        "label": "רוחב מקטע",
+        "container": {
+          "label": "ברירת מחדל"
+        },
+        "fluid_container": {
+          "label": "מיכל נוזלי"
+        },
+        "stretch_width": {
+          "label": "רוחב מתוח"
+        },
+        "full_width": {
+          "label": "רוחב מלא"
+        }
+      },
+      "color_scheme": {
+        "label": "ערכת צבעים",
+        "info": "כדי לשנות את ערכת הצבעים של הכרטיס, עדכן את הגדרות הערכה שלך."
+      },
+      "content_setting": {
+        "label": "הגדרות תוכן",
+        "info": "כל ההגדרות מותאמות אוטומטית לנייד",
+        "font_size": {
+          "label": "גודל גופן"
+        },
+        "uppercase": {
+          "label": "אותיות גדולות"
+        },
+        "font_weight": {
+          "label": "משקל גופן",
+          "body_weight": {
+            "label": "משקל גוף"
+          },
+          "heading_weight": {
+            "label": "משקל כותרת"
+          },
+          "subheading_weight": {
+            "label": "משקל כותרת משנה"
+          }
+        },
+        "spacing": {
+          "label": "אותיות גדולות"
+        },
+        "width": {
+          "label": "רוחב"
+        }
+      },
+      "email_placeholder": {
+        "label": "ממלא מקום לדואל"
+      },
+      "desktop_content_position": {
+        "label": "מיקום תוכן בשולחני",
+        "info": "המיקום מותאם אוטומטית לנייד.",
+        "options__1": {
+          "label": "שמאל למעלה"
+        },
+        "options__2": {
+          "label": "מרכז למעלה"
+        },
+        "options__3": {
+          "label": "ימין למעלה"
+        },
+        "options__4": {
+          "label": "שמאל באמצע"
+        },
+        "options__5": {
+          "label": "מרכז באמצע"
+        },
+        "options__6": {
+          "label": "ימין באמצע"
+        },
+        "options__7": {
+          "label": "שמאל למטה"
+        },
+        "options__8": {
+          "label": "מרכז למטה"
+        },
+        "options__9": {
+          "label": "ימין למטה"
+        }
+      },
+      "section_header": {
+        "label": "כותרת מקטע",
+        "heading": {
+          "label": "כותרת"
+        },
+        "login_popup": {
+          "label": "הפעל חלון התחברות"
+        },
+        "description": {
+          "label": "תיאור"
+        },
+        "alignment": {
+          "label": "יישור",
+          "left": {
+            "label": "שמאל"
+          },
+          "center": {
+            "label": "מרכז"
+          },
+          "right": {
+            "label": "ימין"
+          }
+        },
+        "show_header_on_mobile": {
+          "label": "הצג כותרת בנייד"
+        },
+        "show_view_all_button": {
+          "label": "הצג כפתור הצג הכל",
+          "label_link": "הצג קישור כפתור הצג הכל"
+        },
+        "header_size": {
+          "label": "גודל כותרת",
+          "small": {
+            "label": "קטן"
+          },
+          "medium": {
+            "label": "בינוני"
+          },
+          "large": {
+            "label": "גדול"
+          }
+        }
+      },
+      "contents": {
+        "label": "תוכן",
+        "info": "כל ההגדרות מותאמות אוטומטית לנייד",
+        "heading": {
+          "label": "כותרת"
+        },
+        "highlight_text": {
+          "label": "טקסט מודגש"
+        },
+        "custom_svg": {
+          "label": "SVG מותאם אישית"
+        },
+        "subheading": {
+          "label": "כותרת משנה"
+        },
+        "description": {
+          "label": "תיאור"
+        },
+        "drawn_underline": {
+          "label": "הפעל אנימציית קו תחתון לכותרת",
+          "info": "הוסף קו תחתון על ידי עטיפת טקסט בנטוי. השתמש בלחצן נטוי (I) בעורך כדי להחיל זאת.",
+          "type": "סגנון קו תחתון",
+          "value": {
+            "simple_underline": "קו תחתון פשוט",
+            "curve_underline": "קו מעוקל",
+            "squiggle_underline": "קו תחתון גלי",
+            "text_color_only": "צבע טקסט בלבד"
+          },
+          "color": "צבע קו תחתון"
+        },
+        "button": {
+          "label": "כפתור",
+          "first_button_label": {
+            "label": "תווית כפתור ראשון",
+            "info": "השאר את התווית ריקה כדי להסתיר את הכפתור."
+          },
+          "first_button_link": {
+            "label": "קישור כפתור ראשון"
+          },
+          "button_width": {
+            "label": "רוחב כפתור"
+          },
+          "show_full": {
+            "label": "הצג מלא"
+          },
+          "secondary_button_label": {
+            "label": "תווית כפתור שני",
+            "info": "השאר את התווית ריקה כדי להסתיר את הכפתור."
+          },
+          "secondary_button_link": {
+            "label": "קישור כפתור שני"
+          },
+          "use_outline_button_style": "השתמש בסגנון כפתור מתאר",
+          "button_type": {
+            "label": "סוג",
+            "primary": {
+              "label": "ראשי"
+            },
+            "outline": {
+              "label": "מתאר"
+            },
+            "link": {
+              "label": "קישור"
+            }
+          }
+        }
+      },
+      "content_settings": {
+        "label": "הגדרות תוכן",
+        "typography": {
+          "label": "טיפוגרפיה"
+        },
+        "number": {
+          "label": "=== מספר ==="
+        },
+        "heading": {
+          "label": "=== כותרת ==="
+        },
+        "custom_svg": {
+          "label": "=== SVG מותאם אישית ==="
+        },
+        "subheading": {
+          "label": "=== כותרת משנה ==="
+        },
+        "description": {
+          "label": "=== תיאור ==="
+        },
+        "content_width": {
+          "label": "רוחב תוכן"
+        },
+        "max_width": {
+          "label": "רוחב מרבי",
+          "info": "רוחב התוכן המרבי מותאם אוטומטית לנייד."
+        },
+        "content_padding_inline": {
+          "label": "ריפוד תוכן שמאל/ימין"
+        },
+        "content_padding_block": {
+          "label": "ריפוד תוכן עליון/תחתון"
+        },
+        "max_height": {
+          "label": "גובה תוכן מרבי"
+        },
+        "font_size": {
+          "label": "גודל גופן",
+          "default": {
+            "label": "ברירת מחדל"
+          },
+          "small": {
+            "label": "קטן"
+          },
+          "large": {
+            "label": "גדול"
+          }
+        },
+        "font_weight": {
+          "label": "משקל גופן",
+          "body_weight": {
+            "label": "משקל גוף"
+          },
+          "subheading_weight": {
+            "label": "משקל כותרת משנה"
+          },
+          "heading_weight": {
+            "label": "משקל כותרת"
+          }
+        },
+        "spacing": {
+          "label": "מרווח",
+          "spacing_top": {
+            "label": "מרווח עליון"
+          },
+          "spacing_bottom": {
+            "label": "מרווח תחתון"
+          },
+          "desktop_spacing": {
+            "label": "מרווח בשולחני"
+          },
+          "mobile_spacing": {
+            "label": "מרווח בנייד"
+          }
+        },
+        "content_alignment": {
+          "label": "יישור תוכן",
+          "left": {
+            "label": "שמאל"
+          },
+          "center": {
+            "label": "מרכז"
+          },
+          "right": {
+            "label": "ימין"
+          }
+        },
+        "content_position": {
+          "label": "מיקום תוכן",
+          "top_left": {
+            "label": "שמאל למעלה"
+          },
+          "top_center": {
+            "label": "מרכז למעלה"
+          },
+          "top_right": {
+            "label": "ימין למעלה"
+          },
+          "middle_left": {
+            "label": "שמאל באמצע"
+          },
+          "middle_center": {
+            "label": "מרכז באמצע"
+          },
+          "middle_right": {
+            "label": "ימין באמצע"
+          },
+          "bottom_left": {
+            "label": "שמאל למטה"
+          },
+          "bottom_center": {
+            "label": "מרכז למטה"
+          },
+          "bottom_right": {
+            "label": "ימין למטה"
+          }
+        }
+      },
+      "content_box": {
+        "label": "תיבת תוכן",
+        "show_content_background": {
+          "label": "הצג רקע תוכן"
+        },
+        "content_background": {
+          "label": "רקע תוכן"
+        },
+        "content_box_opacity": {
+          "label": "שקיפות"
+        }
+      },
+      "text_transform": {
+        "label": "טרנספורמציית טקסט",
+        "unset": {
+          "label": "לא מוגדר"
+        },
+        "default": {
+          "label": "ברירת מחדל"
+        },
+        "capitalize": {
+          "label": "אות ראשונה גדולה"
+        },
+        "uppercase": {
+          "label": "אותיות גדולות"
+        }
+      },
+      "carousel_settings": {
+        "label": "הגדרות קרוסלה",
+        "show-next-back": {
+          "label": "הצג הבא/הקודם"
+        },
+        "slide_effect": {
+          "label": "אפקט שקופית",
+          "fadein": "דהייה פנימה",
+          "slide": "החלקה",
+          "parallax": "פרלקסה"
+        },
+        "fade_image_effect": {
+          "label": "אפקט תמונה",
+          "info": "בעת בחירת אפקטי תמונה «התקרב» או «התרחק», מומלץ להפעיל «החלפה אוטומטית של שקופיות» לאנימציה חלקה ורציפה.",
+          "zoom_in": "התקרב",
+          "zoom_out": "התרחק"
+        },
+        "pagination": {
+          "label": "נקודה",
+          "disable": {
+            "label": "השבתה"
+          },
+          "show_dots": {
+            "label": "הצג נקודות"
+          },
+          "show_dots_on_mobile": {
+            "label": "הצג נקודות בנייד"
+          },
+          "show_progress_bar": {
+            "label": "הצג פס התקדמות"
+          }
+        },
+        "pagination_position": {
+          "label": "מיקום נקודות בשולחני",
+          "left": {
+            "label": "שמאל"
+          },
+          "center": {
+            "label": "מרכז"
+          },
+          "right": {
+            "label": "ימין"
+          }
+        },
+        "infinite": {
+          "label": "שקופית אינסופית"
+        },
+        "auto_change": {
+          "label": "החלפה אוטומטית של שקופיות"
+        },
+        "change_slides_every": {
+          "label": "החלף שקופיות כל"
+        },
+        "reveal": {
+          "label": "חשוף שקופית הבאה",
+          "info": "הצג חלק מהשקופית הבאה."
+        }
+      },
+      "mobile_options": {
+        "label": "אפשרויות נייד",
+        "content_below_image": {
+          "label": "הצג תוכן מתחת לתמונה"
+        },
+        "content_position": {
+          "label": "מיקום תוכן בנייד",
+          "top": {
+            "label": "עליון"
+          },
+          "middle": {
+            "label": "אמצע"
+          },
+          "bottom": {
+            "label": "תחתון"
+          }
+        },
+        "carousel_on_mobile": {
+          "label": "הפעל קרוסלה בנייד"
+        },
+        "enable_grid_scroll_on_mobile": {
+          "label": "הפעל גלילת רשת בנייד",
+          "info": "עובד רק כאשר הגדרת הפעל קרוסלה בנייד מסומנת"
+        },
+        "display_mode": {
+          "label": "מצב תצוגה",
+          "default": {
+            "label": "ברירת מחדל"
+          },
+          "grid_scroll": {
+            "label": "גלילת רשת"
+          },
+          "carousel": {
+            "label": "קרוסלה"
+          }
+        }
+      },
+      "image": {
+        "label": "תמונה",
+        "link": "קישור",
+        "mobile_image": {
+          "label": "תמונה לנייד"
+        },
+        "background_image": {
+          "label": "תמונת רקע"
+        },
+        "image_curved": {
+          "label": "תמונה מעוגלת"
+        },
+        "image_badge": {
+          "label": "תג תמונה"
+        },
+        "overlay_opacity": {
+          "label": "שקיפות שכבה"
+        },
+        "image_overlay_opacity": {
+          "label": "שקיפות שכבת תמונה"
+        },
+        "image_ratio": {
+          "label": "יחס תמונה",
+          "height": {
+            "label": "גובה",
+            "full_screen": {
+              "label": "מסך מלא"
+            },
+            "custom_height": {
+              "label": "גובה מותאם אישית",
+              "info": "עובד רק כאשר בוחרים מותאם אישית בהגדרת הגובה"
+            },
+            "desktop_height": {
+              "label": "גובה בשולחני"
+            },
+            "mobile_height": {
+              "label": "גובה בנייד"
+            }
+          },
+          "adapt": {
+            "label": "התאם לתמונה"
+          },
+          "square": {
+            "label": "מרובע (1:1)"
+          },
+          "portrait": {
+            "label": "דיוקן (3:4)"
+          },
+          "landscape": {
+            "label": "נוף (4:3)"
+          },
+          "custom": {
+            "label": "מותאם אישית"
+          },
+          "custom_ratio": {
+            "label": "יחס מותאם אישית"
+          }
+        }
+      },
+      "video": {
+        "label": "סרטון",
+        "video_url": {
+          "label": "כתובת סרטון",
+          "info": "מקבל קישורי YouTube או Vimeo"
+        },
+        "video_local": {
+          "label": "סרטון מקומי",
+          "info": "אם תעלה גם כתובת סרטון וגם סרטון מקומי, ייעשה שימוש בסרטון המקומי."
+        },
+        "autoplay": {
+          "label": "ניגון אוטומטי",
+          "info": "הסרטונים מושתקים אוטומטית כדי לאפשר ניגון אוטומטי"
+        },
+        "video_poster": {
+          "label": "תמונת פוסטר לסרטון",
+          "info": "עובד רק עם סרטון מקומי"
+        },
+        "adapt_to_video": {
+          "label": "התאם לסרטון"
+        }
+      },
+      "svg": {
+        "label": "סמל SVG",
+        "custom_svg": {
+          "label": "SVG מותאם אישית",
+          "info": "אם בחרת גם תמונה וגם סמל SVG, ייעשה שימוש בסמל ה-SVG."
+        }
+      },
+      "icon": {
+        "label": "סמל",
+        "none": {
+          "label": "ללא"
+        },
+        "free_shipping": {
+          "label": "משלוח חינם"
+        },
+        "check_badge": {
+          "label": "תג אישור"
+        },
+        "message_communications": {
+          "label": "הודעות תקשורת"
+        },
+        "boat": {
+          "label": "סירה"
+        },
+        "truck": {
+          "label": "משאית"
+        },
+        "question": {
+          "label": "שאלה"
+        },
+        "secure": {
+          "label": "מאובטח"
+        },
+        "protection": {
+          "label": "הגנה"
+        },
+        "location": {
+          "label": "מיקום"
+        },
+        "leaf": {
+          "label": "עלה"
+        },
+        "blossom": {
+          "label": "פריחה"
+        },
+        "payment": {
+          "label": "תשלום"
+        },
+        "discount": {
+          "label": "הנחה"
+        },
+        "chat": {
+          "label": "צ'אט"
+        },
+        "email": {
+          "label": "דואל"
+        },
+        "phone": {
+          "label": "טלפון"
+        },
+        "bag": {
+          "label": "תיק"
+        },
+        "support": {
+          "label": "תמיכה"
+        },
+        "tree": {
+          "label": "עץ"
+        }
+      },
+      "design": {
+        "label": "עיצוב",
+        "default": {
+          "label": "ברירת מחדל"
+        },
+        "morden": {
+          "label": "מודרני"
+        }
+      },
+      "section_padding": {
+        "label": "ריפוד מקטע",
+        "horizontal": "ריפוד אופקי",
+        "vertical": "ריפוד אנכי",
+        "top": {
+          "label": "עליון"
+        },
+        "bottom": {
+          "label": "תחתון"
+        },
+        "reset_spacing": {
+          "label": "הסר רווח ברירת מחדל בין מקטעים"
+        },
+        "reset_spacing_on_homepage": {
+          "label": "הסר ריווח עליון ברירת מחדל בעמוד הבית"
+        }
+      },
+      "items": {
+        "items_to_show": {
+          "label": "פריטים להצגה"
+        },
+        "items_per_row_on_desktop": {
+          "label": "פריטים לשורה בשולחני"
+        },
+        "items_per_row": {
+          "label": "פריטים לשורה"
+        },
+        "column_gap": {
+          "label": "מרווח בין עמודות"
+        },
+        "rows": {
+          "label": "שורות"
+        },
+        "no_gap": "ללא מרווח"
+      },
+      "settings": {
+        "show_separator_line": {
+          "label": "הצג קו מפריד"
+        }
+      },
+      "banner": {
+        "header": "הגדרות באנר",
+        "show_banner": "הצג באנר",
+        "sticky_banner": "תוכן דביק",
+        "banner_width": "רוחב",
+        "info": "הבאנר יוסתר אוטומטית בטאבלט ובמכשירים ניידים.",
+        "position": {
+          "label": "מיקום",
+          "left": {
+            "label": "שמאל"
+          },
+          "right": {
+            "label": "ימין"
+          }
+        },
+        "banner_link": "קישור באנר",
+        "banner_type": {
+          "label": "סוג באנר",
+          "image": {
+            "label": "תמונה"
+          },
+          "video": {
+            "label": "סרטון"
+          }
+        },
+        "banner_color_scheme": {
+          "label": "ערכת צבעים של באנר"
+        },
+        "image": "תמונה",
+        "video_url": {
+          "label": "כתובת סרטון",
+          "info": "מקבל קישורי YouTube או Vimeo"
+        },
+        "local_video": {
+          "label": "סרטון מקומי",
+          "info": "אם תעלה גם כתובת סרטון וגם סרטון מקומי, ייעשה שימוש בסרטון המקומי."
+        }
+      },
+      "display_mode": {
+        "label": "מצב תצוגה",
+        "grid": "רשת",
+        "carousel": "קרוסלה",
+        "masonry": "לבנים"
+      },
+      "blocks": {
+        "store_info": {
+          "info": "בלוק זה יציג את פרטי החנות שלך. [ערוך פרטי חנות](/editor?context=theme&category=store%20information)"
+        },
+        "socials": {
+          "info": "הגדר ב[הגדרת מדיה חברתית](/editor?context=theme&category=social%20media)"
+        },
+        "store": {
+          "info": "עמוד החנות שלנו מוגדר בפרטי החנות. [ערוך פרטי חנות](/editor?context=theme&category=store%20information)"
+        }
+      }
+    },
+    "store-location-page": {
+      "name": "עמוד מיקום חנות",
+      "blocks": {
+        "item": {
+          "name": "מיקום חנות",
+          "settings": {
+            "header": {
+              "content1": "הגדרות פרטי חנות",
+              "content2": "הגדרות מיקום חנות"
+            },
+            "store_lng": {
+              "label": "קו אורך",
+              "info": "קואורדינטות קו אורך במערכת קואורדינטות גאוגרפית. לדוגמה: 105.77925"
+            },
+            "store_lat": {
+              "label": "קו רוחב",
+              "info": "קואורדינטות קו רוחב במערכת קואורדינטות גאוגרפית. לדוגמה: 21.0075"
+            },
+            "paragraph": {
+              "label": "כיצד לקבל קואורדינטות או לחפש לפי קו רוחב וקו אורך[https://support.google.com/maps/answer/18539](https://support.google.com/maps/answer/18539)"
+            },
+            "store_name": {
+              "label": "שם החנות"
+            },
+            "store_address": {
+              "label": "כתובת החנות"
+            },
+            "store_phone": {
+              "label": "מספר טלפון של החנות"
+            }
+          }
+        }
+      }
+    },
+    "header": {
+      "name": "כותרת עליונה",
+      "header_menu_bottom": "תפריט תחתון של כותרת עליונה",
+      "header_mega_store": "חנות מגה של כותרת עליונה",
+      "header_vertical": "כותרת עליונה אנכית",
+      "settings": {
+        "logo_header": {
+          "content": "לוגו"
+        },
+        "logo": {
+          "label": "תמונת לוגו"
+        },
+        "logo_width": {
+          "unit": "px",
+          "label": "רוחב לוגו בשולחני"
+        },
+        "logo_width_mobile": {
+          "unit": "px",
+          "label": "רוחב לוגו בנייד"
+        },
+        "logo_position": {
+          "label": "מיקום לוגו בשולחני",
+          "info": "מיקום הלוגו מותאם אוטומטית לנייד.",
+          "options__1": {
+            "label": "לוגו משמאל, תפריט במרכז"
+          },
+          "options__2": {
+            "label": "לוגו במרכז, תפריט משמאל"
+          },
+          "options__3": {
+            "label": "לוגו במרכז, תפריט למטה"
+          }
+        },
+        "transparent_header": {
+          "label": "שקוף בעמוד הבית",
+          "info": "ודא שיש לך מקטע מצגת, סרטון עם שכבת טקסט או תמונה עם שכבת טקסט כמקטע הראשון בעמוד הבית שלך.",
+          "enable_mobile": {
+            "label": "הפעל בנייד"
+          },
+          "box_menu": {
+            "label": "הפעל קפסולת ניווט",
+            "info": "הצג תפריט בתוך מיכל רקע מעוגל."
+          },
+          "text_icon_color": {
+            "label": "צבע טקסט וסמלים"
+          }
+        },
+        "header_bottom": {
+          "label": "תחתית כותרת עליונה"
+        },
+        "mega_menu": {
+          "label": "מגה תפריט",
+          "dropdowns_animation": {
+            "label": "אנימציית תפריטים נפתחים",
+            "options__1": {
+              "label": "דהייה פנימה"
+            },
+            "options__2": {
+              "label": "דהייה פנימה מלמעלה"
+            },
+            "options__3": {
+              "label": "מלמטה למעלה"
+            }
+          },
+          "uppercase_first": {
+            "label": "אותיות גדולות לרמה ראשונה"
+          }
+        },
+        "vertical_menu": {
+          "label": "תפריט קטגוריות",
+          "title": "תפריט כותרת",
+          "background_title": "רקע כותרת",
+          "show_thumb_icon": {
+            "label": "הצג סמל ממוזער"
+          },
+          "enable_vertical_menu": {
+            "label": "הפעל תפריט אנכי"
+          },
+          "settings": {
+            "first_menu_icon_1": {
+              "label": "סמל תפריט ראשון 1"
+            },
+            "first_menu_icon_2": {
+              "label": "סמל תפריט ראשון 2"
+            },
+            "first_menu_icon_3": {
+              "label": "סמל תפריט ראשון 3"
+            },
+            "first_menu_icon_4": {
+              "label": "סמל תפריט ראשון 4"
+            },
+            "first_menu_icon_5": {
+              "label": "סמל תפריט ראשון 5"
+            },
+            "first_menu_icon_6": {
+              "label": "סמל תפריט ראשון 6"
+            },
+            "first_menu_icon_7": {
+              "label": "סמל תפריט ראשון 7"
+            },
+            "first_menu_icon_8": {
+              "label": "סמל תפריט ראשון 8"
+            },
+            "first_menu_icon_9": {
+              "label": "סמל תפריט ראשון 9"
+            },
+            "first_menu_icon_10": {
+              "label": "סמל תפריט ראשון 10"
+            }
+          }
+        },
+        "menu_label": {
+          "label": "תווית תפריט",
+          "label1": {
+            "content": "=== חם ===",
+            "text": "תווית חם",
+            "color": "צבע",
+            "background": "צבע רקע"
+          },
+          "label2": {
+            "content": "=== חדש ===",
+            "text": "תווית חדש",
+            "color": "צבע",
+            "background": "צבע רקע"
+          },
+          "label3": {
+            "content": "=== מבצע ===",
+            "text": "תווית מבצע",
+            "color": "צבע",
+            "background": "צבע רקע"
+          },
+          "label4": {
+            "content": "=== פופולרי ===",
+            "text": "תווית פופולרי",
+            "color": "צבע",
+            "background": "צבע רקע"
+          }
+        },
+        "menu_mobile": {
+          "label": "תפריט נייד",
+          "title": "כותרת תפריט נייד",
+          "color_title": "כותרת",
+          "background_title": "רקע",
+          "redirect_to_link": {
+            "label": "הפנה לקישור בלחיצה על פריט תפריט אב"
+          },
+          "collection_list": {
+            "label": "רשימת קולקציות"
+          },
+          "menu_tab": {
+            "label": "לשונית תפריט",
+            "options__1": {
+              "label": "לא מוגדר"
+            },
+            "options__2": {
+              "label": "פריט תפריט אנכי"
+            },
+            "options__3": {
+              "label": "רשימת קולקציות מותאמת אישית"
+            }
+          }
+        },
+        "addons": {
+          "label": "תוספים",
+          "show_search_icon": {
+            "label": "הצג סמל חיפוש"
+          },
+          "show_account": {
+            "label": "הצג חשבון"
+          },
+          "show_account_icon": {
+            "label": "הצג סמל חשבון"
+          },
+          "show_shopping_cart": {
+            "label": "הצג עגלת קניות"
+          },
+          "show_wishlist_icon": {
+            "label": "הצג סמל רשימת משאלות"
+          },
+          "show_currency": {
+            "label": "הצג מטבע"
+          },
+          "show_language": {
+            "label": "הצג שפה"
+          },
+          "show_recently_viewed": {
+            "label": "הצג נצפו לאחרונה"
+          }
+        },
+        "menu": {
+          "header": "ניווט",
+          "label": "תפריט",
+          "uppercase": "אותיות גדולות לרמה ראשונה"
+        },
+        "sticky_header_type": {
+          "label": "כותרת עליונה דביקה",
+          "options__1": {
+            "label": "לא מוגדר"
+          },
+          "options__2": {
+            "label": "בגלילה למעלה"
+          },
+          "options__3": {
+            "label": "תמיד"
+          }
+        },
+        "sticky_header_mobile": {
+          "label": "הפעל דביקות בנייד"
+        },
+        "show_border_bottom": {
+          "label": "הצג גבול"
+        },
+        "show_border_top": {
+          "label": "הצג גבול עליון"
+        },
+        "mobile_settings": {
+          "header": "הגדרות נייד",
+          "media_type": {
+            "label": "סוג מדיה",
+            "option_1": "קולקציה",
+            "option_2": "תמונת באנר",
+            "option_3": "ללא"
+          },
+          "banner_title": "כותרת",
+          "collection": "קולקציה",
+          "banner_img": "תמונת באנר",
+          "link": "קישור באנר"
+        },
+        "blocks": {
+          "description": "מוצג בשולחני בלבד, יוסר בתפריט הנייד",
+          "menu_item": {
+            "label": "פריט תפריט",
+            "info": "הזן את שם תפריט רמה 1 כדי להציג את תפריט המגה הנפתח. הבחן בין אותיות גדולות לקטנות. [למידע נוסף.]()",
+            "open_link_newtab": {
+              "label": "פתח קישור בלשונית חדשה"
+            },
+            "item_label": {
+              "label": "בחר תווית",
+              "unset": "לא מוגדר",
+              "hot": "חם",
+              "new": "חדש",
+              "sale": "מבצע",
+              "popular": "פופולרי"
+            },
+            "submenu": {
+              "label": "תת-תפריט"
+            },
+            "full_width": {
+              "label": "רוחב מלא",
+              "info": "עקוף הגדרת רוחב מותאם אישית של מגה תפריט"
+            },
+            "center_submenu": "מרכז תת-תפריט"
+          },
+          "menu_column": {
+            "label": "עמודות תפריט בשולחני"
+          },
+          "mega_custom_width": {
+            "label": "רוחב מותאם אישית למגה תפריט"
+          },
+          "promotion": {
+            "name": "מגה תפריט עם תמונת באנר",
+            "position": {
+              "label": "מיקום באנר",
+              "left": "שמאל",
+              "right": "ימין"
+            },
+            "style": {
+              "label": "סגנון באנר",
+              "style_1": "אופקי",
+              "style_2": "אנכי"
+            },
+            "upload_image_width": "רוחב",
+            "upload_image": "תמונה",
+            "label": "תמונת באנר",
+            "promotion_1": {
+              "label": "תמונת באנר 1",
+              "link": "קישור"
+            },
+            "promotion_2": {
+              "label": "תמונת באנר 2",
+              "link": "קישור"
+            }
+          },
+          "product": {
+            "all": {
+              "header": "מוצר"
+            },
+            "name": "מגה תפריט עם מוצר",
+            "width": "רוחב",
+            "product_1": "מוצר 1",
+            "product_2": "מוצר 2",
+            "product_3": "מוצר 3"
+          },
+          "collection": {
+            "all": {
+              "header": "קולקציה"
+            },
+            "width": "רוחב",
+            "collection_1": "קולקציה 1",
+            "collection_2": "קולקציה 2",
+            "collection_3": "קולקציה 3",
+            "name": "מגה תפריט עם קולקציה"
+          }
+        }
+      }
+    },
+    "footer": {
+      "name": "כותרת תחתונה",
+      "settings": {
+        "background_image": {
+          "label": "תמונת רקע"
+        },
+        "enable_back_top": {
+          "label": "הפעל חזרה לראש העמוד"
+        },
+        "separator_line": {
+          "label": "קו מפריד",
+          "unset": {
+            "label": "לא מוגדר"
+          },
+          "show_on_homepage": {
+            "label": "הצג בעמוד הבית"
+          },
+          "show_inner_page": {
+            "label": "הצג בעמוד פנימי"
+          },
+          "show_all_page": {
+            "label": "הצג בכל העמודים"
+          }
+        },
+        "social_icon": {
+          "content": "סמלי מדיה חברתית",
+          "info": "כדי להציג את חשבונות המדיה החברתית שלך, קשר אותם בהגדרות הערכה שלך."
+        },
+        "show_social": {
+          "label": "הצג סמלי מדיה חברתית"
+        },
+        "country_language": {
+          "content": "בורר מדינה/שפה",
+          "info": "כדי להוסיף מדינה/אזור, עבור ל[הגדרות השוק שלך.](/admin/settings/markets). כדי להוסיף שפה, עבור ל[הגדרות השפה שלך.](/admin/settings/languages)"
+        },
+        "enable_country_selector": {
+          "label": "הפעל בורר מדינה/אזור"
+        },
+        "enable_language_selector": {
+          "label": "הפעל בורר שפה"
+        },
+        "payment": {
+          "content": "אמצעי תשלום"
+        },
+        "payment_enable": {
+          "label": "הצג סמלי תשלום"
+        },
+        "copyright": "זכויות יוצרים",
+        "copyright_text": "טקסט זכויות יוצרים",
+        "same_line_with_country_language": "אותה שורה עם מדינה/שפה",
+        "content_setting": "הגדרת תוכן",
+        "footer_heading_size": "גודל כותרת תחתונה",
+        "header_follow": {
+          "content": "מעקב ב-Shop",
+          "info": "כדי לאפשר ללקוחות לעקוב אחר החנות שלך באפליקציית Shop מחזית החנות, יש להפעיל את Shop Pay. [למידע נוסף](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop)"
+        },
+        "enable_follow_on_shop": {
+          "label": "הפעל מעקב ב-Shop"
+        },
+        "policy_source": {
+          "label": "קישורי מדיניות",
+          "shop": "מדיניות החנות",
+          "none": "הסתר",
+          "info": "חל רק כשלא נבחר תפריט. מדיניות החנות נלקחת מהמדיניות שפורסמה בהגדרות Shopify > מדיניות. פריטי מדיניות ריקים מוסתרים."
+        }
+      },
+      "blocks": {
+        "content_width": {
+          "content_width": "רוחב"
+        },
+        "link_list": {
+          "name": "תפריט",
+          "settings": {
+            "heading": {
+              "label": "כותרת"
+            },
+            "menu": {
+              "label": "תפריט",
+              "info": "תפריט זה אינו תומך בפריט נפתח"
+            }
+          }
+        },
+        "newsletter": {
+          "name": "ניוזלטר",
+          "info": "מנויים מתווספים אוטומטית לרשימת הלקוחות שלך מסוג «שיווק מאושר». [למידע נוסף](https://help.shopify.com/manual/customers/manage-customers)",
+          "settings": {
+            "heading": {
+              "label": "כותרת"
+            },
+            "description": {
+              "label": "תיאור"
+            },
+            "button_label": {
+              "label": "תווית כפתור"
+            },
+            "email_placeholder": {
+              "label": "ממלא מקום לדואל"
+            },
+            "note": {
+              "label": "הערה"
+            },
+            "note_source": {
+              "label": "תוכן ההערה",
+              "custom": "הערה מותאמת אישית",
+              "info": "מדיניות החנות מציגה משפט עם קישורים לתנאי השירות ולמדיניות הפרטיות. מדיניות חסרה מוצגת ללא קישור."
+            }
+          }
+        },
+        "store_info": {
+          "name": "פרטי חנות",
+          "settings": {
+            "image": "תמונה",
+            "description": "תיאור",
+            "image_width": "רוחב תמונה",
+            "store_address": "הצג כתובת",
+            "store_phone": "הצג טלפון",
+            "store_email": "הצג דואל"
+          }
+        },
+        "custom_liquid": {
+          "label": "ליקוויד מותאם אישית"
+        }
+      }
+    },
+    "carousel_with_banner": {
+      "name": "קרוסלה עם באנר",
+      "blocks": {
+        "settings": {
+          "name": "באנר תוכן",
+          "desktop_image_position": {
+            "label": "מיקום תמונה בשולחני",
+            "left": "שמאל",
+            "right": "ימין"
+          }
+        }
+      }
+    },
+    "promotion-popup": {
+      "name": "חלון קידום",
+      "settings": {
+        "show": {
+          "label": "הצג ב",
+          "hide": {
+            "label": "חלון מוסתר"
+          },
+          "show_homepage": {
+            "label": "עמוד הבית"
+          },
+          "show_all_page": {
+            "label": "כל העמודים"
+          }
+        },
+        "show_on_mobile": {
+          "label": "הצג בנייד"
+        },
+        "width": {
+          "label": "רוחב קידום"
+        },
+        "show_promotion": {
+          "label": "הצג חלון קידום"
+        },
+        "promotion_code": {
+          "label": "קוד קידום"
+        },
+        "show_promotion_code": {
+          "label": "הצג קוד קידום"
+        },
+        "promotion_banner": {
+          "label": "תמונת רקע",
+          "info": "מומלץ 570 x 430px"
+        },
+        "promotion_content": {
+          "label": "תוכן קידום",
+          "info": "[promotion_code] הוא שם המשתנה שיוחלף אוטומטית, אין לשנות אותו. ניתן לשנות את מיקומו בטקסט"
+        }
+      }
+    },
+    "newsletter_popup": {
+      "name": "חלון ניוזלטר",
+      "shopify_forms_info": "Using a Shopify Forms popup (with Sign in with Shop)? Hide this section so customers don't see two popups. Customers who are signed in and already subscribed don't see this popup.",
+      "header": {
+        "heading": "הגדרות כלליות",
+        "banner_image": "הגדרות כלליות",
+        "content": "תוכן"
+      },
+      "settings": {
+        "heading": "כותרת",
+        "width": "רוחב מותאם אישית",
+        "disabled_mobile": "מושבת בנייד",
+        "short_description": "תיאור",
+        "email_placeholder": "ממלא מקום לדואל",
+        "button_label": "תווית כפתור",
+        "notice_info": "מידע על הודעה",
+        "banner_image": "תמונת באנר",
+        "info": "הבאנר יוסתר אוטומטית בנייד.",
+        "banner_width": "רוחב באנר",
+        "more_info": "מידע נוסף"
+      }
+    },
+    "mobile-navigation-bar": {
+      "name": "סרגל ניווט נייד",
+      "info": "מקטע זה מוצג בנייד בלבד. עבור לתצוגת נייד.",
+      "settings": {
+        "show_section": "הפעל סרגל ניווט נייד",
+        "show_shop": "הצג חנות",
+        "show_account": "הצג חשבון",
+        "show_cart": "הצג עגלה",
+        "show_homepage": "הצג עמוד בית",
+        "show_wishlist": "הצג רשימת משאלות"
+      },
+      "blocks": {
+        "homepage": "עמוד בית",
+        "shop": "חנות",
+        "account": "חשבון",
+        "cart": "עגלה",
+        "wishlist": "רשימת משאלות",
+        "currency": "מטבע",
+        "language": "שפה"
+      }
+    },
+    "announcement-bar": {
+      "name": "סרגל הודעות",
+      "settings": {
+        "show_close": {
+          "label": "הצג כפתור סגירה"
+        },
+        "homepage_only": {
+          "label": "עמוד בית בלבד"
+        },
+        "show_mobile": {
+          "label": "הצג בנייד"
+        },
+        "show_separator_line": {
+          "label": "הצג קו מפריד"
+        },
+        "marquee": {
+          "info": "מרקיזה מוצגת רק כאשר מספר ההודעות גדול מ-1.",
+          "label": "הגדרת מרקיזה",
+          "speed": {
+            "label": "מהירות"
+          },
+          "space_between": {
+            "label": "מרווח בין פריטים"
+          },
+          "icon_between": {
+            "label": "סמל בין פריטים",
+            "none": "ללא",
+            "dot": "נקודה",
+            "star": "כוכב"
+          }
+        },
+        "slide": {
+          "info": "מחוון עובד רק כאשר מספר ההודעות גדול מ-1.",
+          "label": "הגדרת מחוון",
+          "change_every": {
+            "label": "החלפה כל"
+          }
+        },
+        "announcement_actions": {
+          "label": "סוג",
+          "slide": {
+            "label": "החלקה"
+          },
+          "marquee": {
+            "label": "מרקיזה"
+          }
+        }
+      },
+      "blocks": {
+        "announcement": {
+          "name": "הודעה",
+          "settings": {
+            "text": {
+              "label": "טקסט"
+            },
+            "countdown_deadline": {
+              "label": "ספירה לאחור",
+              "info": "e.g. mm-dd-yyyy hh:mm:ss"
+            }
+          }
+        }
+      }
+    },
+    "top-bar": {
+      "name": "סרגל עליון",
+      "settings": {
+        "show_mobile": {
+          "label": "הצג בנייד"
+        },
+        "show_separator_line": {
+          "label": "הצג קו מפריד"
+        }
+      },
+      "blocks": {
+        "hidden_on_mobile": {
+          "label": "מוסתר בנייד"
+        },
+        "store_information": {
+          "name": "פרטי חנות",
+          "settings": {
+            "show_email": {
+              "label": "הצג דואל"
+            },
+            "show_phone": {
+              "label": "הצג טלפון"
+            }
+          }
+        },
+        "social_link": {
+          "name": "קישור חברתי"
+        },
+        "text": {
+          "name": "טקסט"
+        },
+        "text_slider": {
+          "name": "מחוון טקסט",
+          "settings": {
+            "text_1": {
+              "label": "טקסט 1"
+            },
+            "text_2": {
+              "label": "טקסט 2"
+            },
+            "text_3": {
+              "label": "טקסט 3"
+            },
+            "change_every": {
+              "label": "החלפה כל"
+            }
+          }
+        },
+        "link_list": {
+          "name": "רשימת קישורים",
+          "settings": {
+            "menu": {
+              "label": "בחר תפריט"
+            }
+          }
+        },
+        "cur_lang": {
+          "name": "תוספים",
+          "settings": {
+            "show_language": {
+              "label": "הצג שפה"
+            },
+            "show_currency": {
+              "label": "הצג מטבע"
+            },
+            "show_our_store": {
+              "label": "הצג את החנות שלנו"
+            }
+          }
+        }
+      }
+    },
+    "main-cart-items": {
+      "name": "עגלה ראשית",
+      "settings": {
+        "eb_cart_note": "הפעל הערות עגלה",
+        "show_estimate_shipping": "הצג הערכת משלוח",
+        "delivery": {
+          "label": "משלוח"
+        },
+        "guarantee": {
+          "label": "אחריות"
+        },
+        "payment": {
+          "label": "תשלום",
+          "icon_list_width": "Icon list width"
+        },
+        "icon_box": {
+          "heading": "תיבת סמלים",
+          "icon_box_1": "תיבת סמלים 1",
+          "icon_box_2": "תיבת סמלים 2",
+          "icon_box_3": "תיבת סמלים 3"
+        }
+      }
+    },
+    "testimonials_single": {
+      "name": "המלצות יחיד",
+      "presets": {
+        "name": "המלצות יחיד"
+      }
+    },
+    "collection_banner": {
+      "name": "באנר קולקציה"
+    },
+    "slideshow": {
+      "name": "מצגת",
+      "settings": {
+        "slide_height": {
+          "label": "גובה שקופית",
+          "info": "לקבלת התוצאות הטובות ביותר, השתמש בתמונה עם יחס גובה-רוחב של 16:9. [למידע נוסף](https://help.shopify.com/manual/shopify-admin/productivity-tools/image-editor#understanding-image-aspect-ratio)"
+        },
+        "custom_height": {
+          "content": "גובה מותאם אישית",
+          "adapt": "התאם לתמונה הראשונה",
+          "height_dk": "גובה בשולחני",
+          "height_mb": "גובה בנייד",
+          "info": "עובד רק כאשר בוחרים מותאם אישית בגובה השקופית"
+        },
+        "design": {
+          "label": "תוכן בנייד"
+        },
+        "autorotate_speed": {
+          "label": "החלף שקופיות כל",
+          "info": "עובד כאשר נבחר ניגון אוטומטי"
+        }
+      },
+      "blocks": {
+        "slider_item": {
+          "name": "שקופית תמונה",
+          "settings": {
+            "header": {
+              "content_image": "הגדרות תמונה",
+              "content_text": "תוכן",
+              "button_title": "כפתור"
+            },
+            "image": {
+              "info": "מומלץ 1920 x 800px"
+            },
+            "image_mobile": {
+              "info": "מומלץ 600 x 480px"
+            },
+            "content_background_color": {
+              "label": "צבע רקע"
+            },
+            "content_opacity": {
+              "label": "שקיפות"
+            },
+            "horizontal_position": {
+              "label": "מיקום אופקי"
+            },
+            "vertical_position": {
+              "label": "מיקום אנכי"
+            },
+            "slider_effect": {
+              "label": "אפקט מחוון",
+              "options__1": {
+                "label": "התפוגגות פנימה"
+              },
+              "options__2": {
+                "label": "התפוגגות כלפי מעלה"
+              },
+              "options__3": {
+                "label": "התפוגגות פנימה מלמעלה"
+              },
+              "options__4": {
+                "label": "התקרבות"
+              },
+              "options__5": {
+                "label": "התרחקות"
+              },
+              "options__6": {
+                "label": "התפוגגות משמאל"
+              },
+              "options__7": {
+                "label": "התפוגגות מימין"
+              }
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "מצגת"
+      }
+    },
+    "slideshow-with-banner": {
+      "name": "מצגת עם באנר",
+      "blocks": {
+        "slideshow_parent": {
+          "name": "מצגת אב"
+        },
+        "slideshow_child": {
+          "name": "מצגת צאצא"
+        },
+        "banner_parent": {
+          "name": "באנר ראשי"
+        },
+        "banner_child": {
+          "name": "באנר צאצא"
+        },
+        "slide_width": {
+          "label": "רוחב שקופית"
+        }
+      }
+    },
+    "testimonials_product": {
+      "name": "המלצות מוצר",
+      "settings": {
+        "design": {
+          "info": "עיצוב מודרני תמיד יסתיר את התמונות"
+        },
+        "select_product": "בחר מוצר",
+        "show_image": "הצג תמונה",
+        "show_verified_buyer": "הצג קונה מאומת"
+      },
+      "presets": {
+        "name": "המלצות מוצר"
+      }
+    },
+    "image-comparison-slider": {
+      "name": "מחוון השוואת תמונות",
+      "settings": {
+        "image": {
+          "label": "תמונת לפני ואחרי",
+          "before": "תמונת לפני",
+          "after": "תמונת אחרי",
+          "position": {
+            "label": "מיקום",
+            "options__1": {
+              "label": "שמאל"
+            },
+            "options__2": {
+              "label": "ימין"
+            }
+          }
+        },
+        "show_after_before_text": {
+          "label": "הצג טקסט לפני/אחרי"
+        }
+      },
+      "blocks": {
+        "product": {
+          "name": "מוצר"
+        },
+        "image_banner": {
+          "name": "פריט באנר",
+          "settings": {
+            "image_label": "תמונת באנר",
+            "image_info": "מומלץ 950 x 700px",
+            "image_mobile_label": "תמונת באנר לנייד",
+            "image_mobile_info": "מומלץ 380 x 280px"
+          }
+        }
+      },
+      "presets": {
+        "name": "מחוון השוואת תמונות"
+      }
+    },
+    "countdown": {
+      "name": "טיימר ספירה לאחור",
+      "content": "הגדרת תוכן",
+      "settings": {
+        "label": "הגדרת טיימר ספירה לאחור",
+        "layout": {
+          "desktop_height": "גובה בשולחני",
+          "mobile_height": "גובה בנייד",
+          "timer_style": {
+            "label": "סגנון טיימר",
+            "options__1": {
+              "label": "ברירת מחדל"
+            },
+            "options__2": {
+              "label": "הדגשה"
+            }
+          }
+        }
+      },
+      "blocks": {
+        "timer": {
+          "name": "טיימר",
+          "settings": {
+            "end_time": {
+              "label": "שעת סיום",
+              "info": "e.g. mm-dd-yyyy hh:mm:ss"
+            },
+            "expired_message": {
+              "label": "הודעת פקיעה",
+              "info": "הודעה זו תוצג כאשר הזמן יפוג."
+            },
+            "style": {
+              "label": "סגנון",
+              "normal": "רגיל",
+              "highlight": "הדגשה"
+            }
+          }
+        }
+      },
+      "presets": {
+        "name": "טיימר ספירה לאחור"
+      }
+    },
+    "fake-order": {
+      "name": "הזמנה מדומה",
+      "settings": {
+        "show_fake_order": {
+          "label": "הצג הזמנה מדומה"
+        },
+        "fake_product": {
+          "label": "בחר מוצר"
+        },
+        "fake_user": {
+          "label": "רשימת משתמשים שרכשו"
+        },
+        "text_verify": {
+          "label": "תווית אימות"
+        },
+        "delay_time": {
+          "label": "זמן השהיה",
+          "info": "במילישניות (1000 = שנייה אחת)"
+        },
+        "display_time": {
+          "label": "זמן תצוגה"
+        },
+        "disable_mobile": {
+          "label": "השבת בנייד"
+        }
+      }
+    },
+    "main-page": {
+      "name": "עמוד ראשי"
+    },
+    "before-you-leave": {
+      "name": "לפני שאתם עוזבים",
+      "settings": {
+        "header": {
+          "recommended_products": "מוצרים מומלצים",
+          "content_popup": "תוכן"
+        },
+        "show_time": {
+          "label": "הצג זמן לאחר (שניות)"
+        },
+        "banner": {
+          "label": "תמונת באנר",
+          "info": "מומלץ 380 x 350px"
+        },
+        "collection": {
+          "label": "קולקציה"
+        },
+        "heading": {
+          "label": "כותרת"
+        },
+        "sub_heading": {
+          "label": "כותרת משנה"
+        },
+        "desc": {
+          "label": "תיאור",
+          "info": "* [discount_code] הוא שם המשתנה שיוחלף אוטומטית, אין לשנות אותו. ניתן לשנות את מיקומו בטקסט"
+        },
+        "color_scheme": {
+          "info": "כדי לערוך את כל צבעי הערכה, עבור להגדרות צבעי הערכה שלך."
+        },
+        "code": {
+          "label": "קוד הנחה"
+        },
+        "button_label": {
+          "label": "תווית כפתור"
+        }
+      }
+    },
+    "collection-main": {
+      "name": "עמוד קולקציה",
+      "settings": {
+        "filter": "סינון ומיון",
+        "enable_filtering": "הפעל סינון",
+        "show_filter_counts": "הצג ספירת מסננים",
+        "header": {
+          "toolbar": "הגדרות סרגל כלים",
+          "product_grid": "רשת מוצרים",
+          "promotion": "תמונת קידום",
+          "info": "עובד רק עם פריסת רשת",
+          "mobile_options": "אפשרויות נייד"
+        },
+        "filter_layout": {
+          "label": "פריסת מסננים בשולחני",
+          "info": "מגירה היא פריסת הנייד המוגדרת כברירת מחדל.",
+          "horizontal": "אופקי",
+          "vertical": "אנכי",
+          "drawer": "מגירה"
+        },
+        "default_filter": {
+          "label": "פריסת מסננים ברירת מחדל",
+          "info": "שולחני בלבד ",
+          "open_all": "כל המסננים פתוחים ",
+          "close_all": "כל המסננים סגורים",
+          "first_open": "המסנן הראשון פתוח"
+        },
+        "toolbar": {
+          "number_products_per_page": "הפעל מספר מוצרים לעמוד",
+          "sorting": "הפעל מיון",
+          "grid_list": "הפעל רשת, רשימה"
+        },
+        "promotion": {
+          "image": "העלה תמונה",
+          "link": "קישור",
+          "postion": "מיקום"
+        },
+        "vertical_posion": {
+          "label": "מיקום מסנן אנכי בשולחני",
+          "left": "שמאל",
+          "right": "ימין"
+        }
+      },
+      "blocks": {
+        "categories": {
+          "name": "קטגוריות",
+          "settings": {
+            "title": "כותרת",
+            "menu": "בחר תפריט",
+            "info": "מציג פריטי תפריט ברמה ראשונה בלבד."
+          }
+        },
+        "filter": {
+          "name": "מסננים",
+          "settings": {
+            "info": "התאם אישית מסננים עם אפליקציית Search & Discovery. [למידע נוסף](https://help.shopify.com/en/manual/online-store/search-and-discovery/filters)"
+          }
+        },
+        "popular_product": {
+          "name": "מוצרים נבחרים",
+          "settings": {
+            "title": "כותרת",
+            "collection": "בחר קולקציה",
+            "items_to_show": "פריטים להצגה"
+          }
+        },
+        "image_banner": {
+          "name": "תמונת באנר",
+          "settings": {
+            "image": {
+              "label": "תמונה"
+            },
+            "url": {
+              "label": "קישור"
+            },
+            "open_link": {
+              "label": "פתח קישור בחלון חדש"
+            }
+          }
+        },
+        "html": {
+          "name": "HTML מותאם אישית",
+          "settings": {
+            "title": "כותרת",
+            "content": "תוכן"
+          }
+        }
+      }
+    },
+    "search-main": {
+      "name": "עמוד חיפוש"
+    },
+    "collections-list-page": {
+      "name": "עמוד רשימת קולקציות",
+      "settings": {
+        "header": {
+          "collection": "קולקציה",
+          "pagination": "עימוד"
+        },
+        "show_count_product": "הצג מספר מוצרים",
+        "image_ratio": {
+          "info": "הוסף תמונות על ידי עריכת הקולקציות שלך. למידע נוסף"
+        },
+        "information_position": {
+          "label": "מיקום מידע",
+          "overlay_image": {
+            "label": "מעל תמונה"
+          },
+          "beside_image": {
+            "label": "לצד התמונה"
+          }
+        },
+        "collections": {
+          "header": "קולקציות",
+          "label": "קולקציות להצגה",
+          "info": "כל הקולקציות שלך מוצגות כברירת מחדל. כדי להתאים אישית את הרשימה, בחר «נבחרות» והוסף קולקציות.",
+          "all": {
+            "label": "הכול"
+          },
+          "selected": {
+            "label": "נבחרות"
+          }
+        },
+        "pagination": {
+          "label": "סוג עימוד",
+          "button_show_more": "תווית כפתור טען עוד",
+          "page_number": {
+            "label": "מספר עמוד"
+          },
+          "load_more_button": {
+            "label": "כפתור טען עוד"
+          },
+          "infinite_scroll": {
+            "label": "גלילה אינסופית"
+          }
+        },
+        "sort_collections": {
+          "label": "מיין קולקציות לפי:",
+          "alphabetical": {
+            "label": "אלפביתי, א-ת"
+          },
+          "alphabetical_reversed": {
+            "label": "אלפביתי, ת-א"
+          },
+          "date_reversed": {
+            "label": "תאריך, מחדש לישן"
+          },
+          "date": {
+            "label": "תאריך, מישן לחדש"
+          },
+          "products_high": {
+            "label": "מספר מוצרים, מגבוה לנמוך"
+          },
+          "products_low": {
+            "label": "מספר מוצרים, מנמוך לגבוה"
+          }
+        },
+        "collections_design": {
+          "label": "עיצוב קולקציות",
+          "layout1": {
+            "label": "תוכן מעל תמונה"
+          },
+          "layout2": {
+            "label": "תוכן לצד תמונה"
+          }
+        }
+      },
+      "blocks": {
+        "collection": {
+          "name": "קולקציה",
+          "settings": {
+            "collection": "קולקציה",
+            "image": "תמונת קולקציה",
+            "title_collection": "כותרת קולקציה"
+          }
+        }
+      },
+      "presets": {
+        "name": "עמוד רשימת קולקציות"
+      }
+    },
+    "subcollection-list": {
+      "name": "אוסף משנה"
+    },
+    "newsletters": {
+      "name": "ניוזלטר",
+      "content": "הגדרת ניוזלטר",
+      "settings": {
+        "app_block_info": "To let customers subscribe with Sign in with Shop, add a Shopify Forms app block to this section. The theme form is hidden while an app block is present.",
+        "button_text": "תווית כפתור",
+        "background_image": "תמונת רקע",
+        "form_layout": {
+          "label": "עיצוב",
+          "vertical": {
+            "label": "אנכי"
+          },
+          "horizontal": {
+            "label": "אופקי"
+          }
+        }
+      },
+      "presets": {
+        "name": "ניוזלטר"
+      }
+    },
+    "counter": {
+      "name": "מונה",
+      "settings": {
+        "label": "כללי"
+      },
+      "presets": {
+        "name": "מונה"
+      }
+    },
+    "tiktok-video": {
+      "name": "סרטון Tiktok",
+      "settings": {
+        "auto_play": "ניגון אוטומטי",
+        "tiktok_handle": "שם משתמש Tiktok",
+        "general": {
+          "label": "כללי"
+        }
+      },
+      "blocks": {
+        "video": {
+          "name": "Tiktok",
+          "settings": {
+            "tiktok_embed_url": "כתובת הטמעה של סרטון",
+            "info": "יש לעיין במסמך כדי [לראות כיצד לקבל כתובת הטמעה של סרטון]()"
+          }
+        }
+      },
+      "presets": {
+        "name": "סרטון Tiktok"
+      }
+    },
+    "page-compare": {
+      "name": "השוואה"
+    },
+    "page-wishlist": {
+      "name": "רשימת משאלות"
+    },
+    "page-recently": {
+      "name": "נצפו לאחרונה"
+    },
+    "help-center": {
+      "name": "מרכז עזרה",
+      "settings": {
+        "button": {
+          "label": "תווית כפתור",
+          "link": "קישור כפתור"
+        },
+        "image_size": {
+          "label": "גודל תמונה"
+        },
+        "description_2": {
+          "label": "תיאור 2"
+        }
+      }
+    },
+    "faqs-page": {
+      "name": "שאלות נפוצות",
+      "settings": {
+        "header": {
+          "general": "הודעת שאלות נפוצות",
+          "button": "כפתור"
+        }
+      },
+      "blocks": {
+        "title": {
+          "name": "כותרת"
+        },
+        "question": {
+          "name": "שאלה",
+          "questions": "שאלות",
+          "group_faq_item": "פריט שאלות נפוצות",
+          "group_faq_content": "תוכן שאלות נפוצות",
+          "settings": {
+            "question": "שאלה",
+            "answer": "תשובה"
+          }
+        }
+      }
+    },
+    "promotion_banner": {
+      "name": "באנר קידום מכירות",
+      "settings": {
+        "background_image": {
+          "label": "תמונת רקע"
+        }
+      },
+      "block": {
+        "name": "תוכן",
+        "button_copy": {
+          "name": "העתקת כפתור",
+          "settings": {
+            "button_label": "תווית העתקת כפתור",
+            "button_link": "קישור העתקת כפתור",
+            "button_type": "סוג העתקת כפתור"
+          }
+        },
+        "button": {
+          "name": "כפתור",
+          "settings": {
+            "button_label": "תווית כפתור",
+            "button_link": "קישור כפתור",
+            "button_type": "סוג כפתור"
+          }
+        }
+      }
+    },
+    "breadcrumbs": {
+      "name": "פירורי לחם",
+      "settings": {
+        "next_prev": "הצג מוצר הבא וקודם"
+      }
+    },
+    "blog-post": {
+      "name": "בלוג",
+      "settings": {
+        "blog": {
+          "label": "קטגוריית בלוג"
+        },
+        "header": {
+          "label": "פוסט בבלוג"
+        },
+        "blog_setting": {
+          "show_category": "הצג קטגוריה",
+          "show_author": "הצג מחבר",
+          "show_date": "הצג תאריך פרסום",
+          "show_comment_count": "הצג מספר תגובות",
+          "show_excerpts": "הצג תקצירים",
+          "show_tag": "הצג תגיות",
+          "show_share": "הצג סמלי שיתוף"
+        }
+      },
+      "presets": {
+        "name": "פוסט בבלוג"
+      }
+    },
+    "main-article": {
+      "name": "פוסט בבלוג",
+      "blocks": {
+        "featured_image": {
+          "label": "תמונה ראשית",
+          "settings": {
+            "image_height": {
+              "label": "גובה תמונה",
+              "options__1": {
+                "label": "התאם לתמונה"
+              },
+              "options__2": {
+                "label": "קטן"
+              },
+              "options__3": {
+                "label": "בינוני"
+              },
+              "options__4": {
+                "label": "גדול"
+              }
+            }
+          }
+        },
+        "related": {
+          "heading": "כותרת",
+          "title": "מאמרים קשורים"
+        },
+        "title": {
+          "label": "כותרת"
+        },
+        "blog_meta": {
+          "label": "מטא בלוג"
+        },
+        "category": {
+          "label": "קטגוריה"
+        },
+        "content": {
+          "label": "תוכן"
+        },
+        "share": {
+          "label": "שתף"
+        },
+        "tag": {
+          "label": "תגית"
+        },
+        "prev_next_articles": {
+          "label": "מאמרים קודמים והבאים"
+        },
+        "content_article": {
+          "label": "תוכן"
+        }
+      }
+    },
+    "overlay_group": {
+      "name": "קבוצת שכבת-על"
+    },
+    "age-verifier-popup": {
+      "name": "חלון קופץ לאימות גיל",
+      "settings": {
+        "general": "כללי",
+        "decline_heading": "כותרת דחייה",
+        "show_on_design": {
+          "label": "הצג במצב עיצוב"
+        },
+        "color_scheme": {
+          "label": "ערכת צבעים"
+        },
+        "content_background": {
+          "label": "צבע רקע תוכן"
+        },
+        "show_logo": {
+          "label": "הצג לוגו"
+        },
+        "Decline-content": {
+          "content": "תוכן דחייה"
+        },
+        "paragraph": {
+          "content": "מידע זה יהיה גלוי אם המשתמש אינו עומד בקריטריוני אימות הגיל."
+        },
+        "decline_text": {
+          "label": "טקסט"
+        },
+        "button_return": {
+          "label": "טקסט כפתור חזרה"
+        }
+      },
+      "blocks": {
+        "heading": {
+          "name": "הגדרת תוכן"
+        },
+        "description": {
+          "name": "תיאור"
+        },
+        "button": {
+          "name": "כפתור",
+          "settings": {
+            "button_decline": {
+              "label": "תווית כפתור דחייה"
+            },
+            "button_approve": {
+              "label": "תווית כפתור אישור"
+            }
+          }
+        }
+      }
+    },
+    "page-sale-banner": {
+      "name": "באנר מבצעים",
+      "settings": {
+        "color_scheme": {
+          "label": "ערכת צבעים"
+        },
+        "text_size": {
+          "label": "גודל טקסט",
+          "options__1": {
+            "label": "קטן"
+          },
+          "options__2": {
+            "label": "בינוני"
+          },
+          "options__3": {
+            "label": "גדול"
+          }
+        },
+        "text_transform": {
+          "label": "שינוי אותיות כותרת",
+          "options__1": {
+            "label": "ברירת מחדל"
+          },
+          "options__2": {
+            "label": "אות ראשונה גדולה"
+          },
+          "options__3": {
+            "label": "אותיות גדולות"
+          }
+        },
+        "heading_fw": {
+          "label": "משקל גופן כותרת"
+        }
+      },
+      "blocks": {
+        "item": {
+          "name": "פריט באנר מבצע",
+          "settings": {
+            "sale_label": {
+              "label": "תווית מבצע"
+            },
+            "eb_animation_label": {
+              "label": "הפעל תווית אנימציה"
+            },
+            "sale_title": {
+              "label": "כותרת מבצע"
+            },
+            "sale_desc": {
+              "label": "תיאור מבצע"
+            },
+            "sale_code": {
+              "label": "קוד מבצע"
+            },
+            "banner_width": {
+              "label": "רוחב פריט"
+            }
+          }
+        }
+      }
+    },
+    "brand-logo": {
+      "name": "לוגו מותג",
+      "settings": {
+        "brand_setting": {
+          "label": "לוגו מותג",
+          "framed": "ממוסגר",
+          "logo_opacity": "שקיפות לוגו",
+          "open_link_newtab": "פתח קישור בכרטיסייה חדשה",
+          "img_width": {
+            "label": "רוחב תמונה",
+            "info": "מומלץ 200 x 200px בפורמט .png",
+            "info_block": "מומלץ 320 x 320 בפורמט .png"
+          }
+        },
+        "block": {
+          "brand": "פריט מותג",
+          "image": "תמונה",
+          "link": "קישור"
+        }
+      },
+      "presets": {
+        "name": "לוגו מותג"
+      }
+    },
+    "testimonials": {
+      "name": "המלצות",
+      "settings": {
+        "testimonials_setting": {
+          "show_rate": "הצג דירוג",
+          "show_author_image": "הצג תמונת מחבר",
+          "show_author_name": "הצג שם מחבר",
+          "show_author_info": "הצג פרטי מחבר",
+          "show_date_published": "הצג תאריך פרסום",
+          "img_width_info": "פועל רק כאשר נבחר שמאל או ימין בהגדרת מיקום תמונה",
+          "framed": "ממוסגר",
+          "img_position": {
+            "label": "מיקום תמונה",
+            "top": {
+              "label": "עליון"
+            },
+            "right": {
+              "label": "ימין"
+            },
+            "bottom": {
+              "label": "תחתון"
+            },
+            "left": {
+              "label": "שמאל"
+            }
+          },
+          "img_style": {
+            "label": "סגנון תמונה",
+            "options__1": {
+              "label": "ריבוע (1:1)"
+            },
+            "options__2": {
+              "label": "מעוגל"
+            }
+          }
+        },
+        "header": {
+          "heading": "כותרת מדור",
+          "heading_setting": "הגדרת המלצות"
+        },
+        "block": {
+          "add_testimonial": "פריט המלצות",
+          "rating": "כוכב דירוג",
+          "author_image": "תמונה",
+          "author_name": "שם",
+          "author_text": "ציטוט",
+          "author_address": "פרטי מחבר",
+          "author_content": "תוכן מחבר",
+          "author_published": "פורסם",
+          "show_author_image": "הצג תמונת מחבר",
+          "show_rating": "הצג דירוג",
+          "logo": "לוגו"
+        }
+      },
+      "presets": {
+        "name": "המלצות"
+      }
+    },
+    "divider": {
+      "name": "מפריד",
+      "settings": {
+        "height": {
+          "label": "גובה"
+        },
+        "color": {
+          "label": "צבע"
+        }
+      }
+    },
+    "faq": {
+      "name": "שאלות נפוצות",
+      "settings": {
+        "block": {
+          "add_faq": "תוכן",
+          "title_question": "שאלה",
+          "content_quenstion": "תשובה"
+        }
+      },
+      "presets": {
+        "name": "שאלות נפוצות"
+      }
+    },
+    "scrolling_text": {
+      "name": "טקסט נע",
+      "settings": {
+        "scrolling": {
+          "label": "גלילה",
+          "info": "גלילה פועלת רק כאשר מספר פריטי הגלילה גדול מ-1."
+        },
+        "direction": {
+          "label": "כיוון",
+          "left": {
+            "label": "שמאל"
+          },
+          "right": {
+            "label": "ימין"
+          }
+        },
+        "icon_between_item": {
+          "label": "סמל בין פריטים",
+          "unset": {
+            "label": "לא מוגדר"
+          },
+          "dot": {
+            "label": "נקודה"
+          },
+          "star": {
+            "label": "התחלה"
+          },
+          "wireless": {
+            "label": "אלחוטי"
+          },
+          "flower": {
+            "label": "פרח"
+          },
+          "petal": {
+            "label": "עלה כותרת"
+          },
+          "hight_light": {
+            "label": "הדגשה"
+          },
+          "image": {
+            "label": "תמונה"
+          }
+        },
+        "speed": {
+          "label": "מהירות"
+        },
+        "space_between_text": {
+          "label": "רווח בין טקסטים"
+        },
+        "use_heading_font": {
+          "label": "השתמש בגופן כותרת"
+        }
+      }
+    },
+    "icon_box": {
+      "name": "תיבת סמלים",
+      "settings": {
+        "type": {
+          "label": "סוג",
+          "default": {
+            "label": "ברירת מחדל"
+          },
+          "frame": {
+            "label": "מסגרת"
+          },
+          "border_between": {
+            "label": "גבול בין פריטים"
+          },
+          "background_color": {
+            "label": "צבע רקע",
+            "enable": "הפעל צבע רקע"
+          }
+        },
+        "icon_setting": {
+          "label": "הגדרת סמל"
+        },
+        "icon_position": {
+          "label": "מיקום סמל",
+          "top": {
+            "label": "עליון"
+          },
+          "right": {
+            "label": "ימין"
+          },
+          "bottom": {
+            "label": "תחתון"
+          },
+          "left": {
+            "label": "שמאל"
+          }
+        },
+        "icon_size": {
+          "label": "גודל סמל"
+        }
+      }
+    },
+    "rich_text": {
+      "name": "טקסט עשיר",
+      "expand_content": {
+        "label": "הרחב תוכן",
+        "enable_expand_content": {
+          "label": "הפעל הרחבת תוכן"
+        }
+      }
+    },
+    "image_with_text_overlay": {
+      "name": "תמונה עם שכבת טקסט",
+      "settings": {
+        "show_product_carousel": {
+          "products": "קרוסלת מוצרים"
+        }
+      },
+      "blocks": {
+        "timer": {
+          "name": "טיימר",
+          "settings": {
+            "end_time": {
+              "label": "שעת סיום",
+              "info": "e.g. mm-dd-yyyy hh:mm:ss"
+            },
+            "expired_message": {
+              "label": "הודעת תפוגה",
+              "info": "הודעה זו תוצג כאשר הזמן יפוג."
+            },
+            "style": {
+              "label": "סגנון",
+              "normal": "רגיל",
+              "highlight": "הדגשה"
+            }
+          }
+        }
+      }
+    },
+    "video_with_text_overlay": {
+      "name": "סרטון עם שכבת טקסט"
+    },
+    "google_map": {
+      "name": "מפת Google",
+      "map_height": {
+        "label": "גובה מפה"
+      },
+      "map_iframe": {
+        "label": "iframe של מפת Google",
+        "info": "יש לעקוב אחר קישור זה כדי לדעת כיצד [להטמיע מפה](https://developers.google.com/maps/documentation/embed/embedding-map)"
+      }
+    },
+    "html_custom": {
+      "name": "HTML מותאם אישית",
+      "html": {
+        "label": "HTML",
+        "info": "עליך להכיר שפות עיצוב אתרים כגון HTML ו-CSS."
+      }
+    },
+    "custom_liquid": {
+      "name": "Liquid מותאם אישית",
+      "label": "קוד Liquid",
+      "info": "הוסף קטעי אפליקציה או קוד אחר כדי ליצור התאמות מתקדמות. [למידע נוסף](https://shopify.dev/docs/api/liquid)"
+    },
+    "collection_overview": {
+      "name": "סקירת אוסף",
+      "settings": {
+        "show_image_with_heading": {
+          "label": "הצג תמונה עם כותרת"
+        },
+        "image_width_heading": {
+          "label": "רוחב תמונה בכותרת"
+        }
+      },
+      "block_settings": {
+        "label": "הגדרת בלוק",
+        "vertical_align": {
+          "label": "יישור אנכי",
+          "top": {
+            "label": "עליון"
+          },
+          "middle": {
+            "label": "אמצע"
+          },
+          "bottom": {
+            "label": "תחתון"
+          }
+        },
+        "setting_image": {
+          "label": "הגדרת יחס"
+        },
+        "content_item": {
+          "label": "פריט תוכן"
+        },
+        "position": {
+          "label": "מיקום תמונה",
+          "right": "right",
+          "left": "left"
+        },
+        "width_img": {
+          "label": "רוחב תמונה"
+        },
+        "width_heading": {
+          "label": "רוחב כותרת"
+        }
+      }
+    },
+    "multi_content": {
+      "name": "תוכן מרובה",
+      "content_background_color": {
+        "label": "צבע רקע התוכן"
+      },
+      "block_settings": {
+        "show_below_content_video": {
+          "label": "הצג תוכן מתחת לסרטון"
+        },
+        "header": {
+          "Content_1": "תוכן 1",
+          "Content_2": "תוכן 2"
+        },
+        "label": "הגדרת בלוק",
+        "vertical_align": {
+          "label": "יישור אנכי",
+          "top": {
+            "label": "למעלה"
+          },
+          "middle": {
+            "label": "באמצע"
+          },
+          "bottom": {
+            "label": "למטה"
+          }
+        },
+        "equal_height_adjustment": {
+          "label": "התאמת גובה שווה"
+        },
+        "image_with_text_below": {
+          "label": "תמונה עם טקסט מתחת"
+        },
+        "text": {
+          "label": "טקסט"
+        }
+      }
+    },
+    "custom-colors": {
+      "name": "צבעים מותאמים אישית",
+      "settings": {
+        "paragraph": {
+          "content__1": "מקטע זה מאפשר ליצור צבעים מותאמים אישית או להוסיף תמונות להמחשת הצבעים.",
+          "content__2": "עליך לעבור להגדרת דוגמיות הצבע בהגדרות ערכת הנושא > דוגמיות צבע > סוג פריט דוגמית. שים לב שאנו נותנים עדיפות להצגת תמונות צבע לפני קודי צבע."
+        }
+      },
+      "blocks": {
+        "color": {
+          "name": "צבע",
+          "custom_color_name": {
+            "label": "שם הצבע"
+          },
+          "custom_color_code": {
+            "label": "קוד צבע"
+          },
+          "custom_color_image": {
+            "label": "תמונת צבע"
+          }
+        }
+      }
+    },
+    "outfit-idea": {
+      "name": "רעיון ללבוש",
+      "settings": {
+        "select_product": "בחר מוצר",
+        "block": {
+          "add_idea": "הוסף רעיון",
+          "image": "בחר תמונה"
+        }
+      }
+    },
+    "shop-by-color": {
+      "name": "קנייה לפי צבע",
+      "settings": {
+        "color_list": {
+          "label": "הגדרת בלוק",
+          "swatch_size": {
+            "label": "גודל דוגמית"
+          }
+        }
+      },
+      "blocks": {
+        "color_item": {
+          "name": "פריט צבע",
+          "settings": {
+            "label": {
+              "label": "תווית"
+            },
+            "caption": {
+              "label": "כיתוב"
+            },
+            "color": {
+              "label": "צבע"
+            },
+            "link": {
+              "label": "קישור"
+            }
+          }
+        }
+      }
+    },
+    "products-grid": {
+      "name": "רשת מוצרים",
+      "settings": {
+        "products": {
+          "header": "מוצרים",
+          "collection": "קולקשן",
+          "rows_on_desktop": "שורות במחשב",
+          "action_with_additional_products": {
+            "label": "פעולה עם מוצרים נוספים",
+            "load_more": "טען עוד",
+            "view_all": "הצג הכל"
+          },
+          "button_label": "תווית כפתור",
+          "use_outline_button_style": "השתמש בסגנון כפתור מתאר"
+        }
+      }
+    },
+    "products-carousel": {
+      "name": "קרוסלת מוצרים",
+      "settings": {
+        "products": {
+          "header": "מוצרים",
+          "collection": "קולקשן"
+        }
+      }
+    },
+    "products-set": {
+      "name": "סט מוצרים"
+    },
+    "related-products": {
+      "name": "מוצר קשור",
+      "settings": {
+        "products": {
+          "header": "מוצרים"
+        }
+      }
+    },
+    "products-recently-viewed": {
+      "name": "מוצרים שנצפו לאחרונה",
+      "settings": {
+        "products": {
+          "header": "מוצרים"
+        }
+      }
+    },
+    "products-deal": {
+      "name": "מבצע מוצרים",
+      "settings": {
+        "products": {
+          "header": "מוצרים",
+          "collection": "קולקשן"
+        },
+        "deal": {
+          "header": "מבצע",
+          "messages": "הודעה",
+          "end_time": {
+            "label": "שעת סיום",
+            "info": "למשל mm-dd-yyyy hh:mm:ss"
+          },
+          "timer_style": {
+            "label": "סגנון טיימר",
+            "default": {
+              "label": "ברירת מחדל"
+            },
+            "highlight": {
+              "label": "הדגשה"
+            }
+          }
+        }
+      }
+    },
+    "products-list": {
+      "name": "רשימת מוצרים",
+      "settings": {
+        "products": {
+          "header": "מוצרים",
+          "columns_per_row": "עמודות לשורה",
+          "items_per_row": "פריטים לשורה"
+        }
+      },
+      "blocks": {
+        "name": "קולקשן",
+        "collection": "קולקשן",
+        "collection_title": {
+          "label": "כותרת הקולקשן",
+          "info": "השאר ריק כדי להשתמש בכותרת הקולקשן"
+        }
+      }
+    },
+    "banner-packery": {
+      "name": "באנר פקרי"
+    },
+    "product-single-layout": {
+      "blocks": {
+        "title": {
+          "name": "כותרת המוצר"
+        },
+        "price": {
+          "name": "מחיר",
+          "settings": {
+            "show_badge": "הצג תג"
+          }
+        },
+        "rate": {
+          "name": "דירוג המוצר",
+          "settings": {
+            "paragraph": "כדי להציג דירוג, הוסף אפליקציית דירוג מוצרים. [למידע נוסף](https://help.shopify.com/en/manual/online-store/themes/theme-structure/page-types#product-rating-block)"
+          }
+        },
+        "variant_picker": {
+          "name": "בורר וריאנטים"
+        },
+        "buy_buttons": {
+          "name": "כפתורי קנייה",
+          "settings": {
+            "show_dynamic_checkout_buttons": {
+              "label": "הצג כפתורי תשלום דינמיים",
+              "info": "באמצעות אמצעי התשלום הזמינים בחנות שלך, הלקוחות רואים את האפשרויות המועדפות עליהם, כמו PayPal או Apple Pay. [למידע נוסף](https://help.shopify.com/en/manual/online-store/dynamic-checkout)"
+            }
+          }
+        },
+        "description": {
+          "name": "תיאור"
+        },
+        "custom_liquid": {
+          "name": "Liquid מותאם אישית",
+          "settings": {
+            "custom_liquid": {
+              "label": "Liquid מותאם אישית",
+              "info": "הוסף קטעי אפליקציה או קוד Liquid אחר כדי ליצור התאמות אישית מתקדמות."
+            }
+          }
+        },
+        "product_meta": {
+          "name": "מטא המוצר",
+          "settings": {
+            "show_available": "הצג זמינות",
+            "show_sku": "הצג SKU",
+            "show_collections": "הצג קולקשנים",
+            "show_tags": "הצג תגיות",
+            "show_vendor": "הצג ספק",
+            "show_type": "הצג סוג"
+          }
+        },
+        "countdown": {
+          "name": "ספירה לאחור",
+          "settings": {
+            "countdown_message": "הודעת ספירה לאחור",
+            "timer_style": {
+              "label": "סגנון טיימר",
+              "default": "ברירת מחדל",
+              "highlight": "הדגשה"
+            }
+          }
+        },
+        "text": {
+          "name": "טקסט",
+          "settings": {
+            "text": "טקסט"
+          }
+        }
+      }
+    },
+    "quickview": {
+      "name": "תצוגה מהירה",
+      "settings": {
+        "paragraph": "מקטע זה מאפשר להתאים אישית את חלון התצוגה המהירה."
+      }
+    },
+    "featured-product": {
+      "name": "מוצר מומלץ",
+      "settings": {
+        "type": {
+          "label": "סוג",
+          "default": {
+            "label": "ברירת מחדל"
+          },
+          "frame": {
+            "label": "מסגרת"
+          }
+        },
+        "product": "מוצר",
+        "center": "מידע במרכז ",
+        "media": {
+          "header": "מדיה",
+          "desktop_media_width": "רוחב מדיה במחשב",
+          "media_width": "רוחב מדיה",
+          "desktop_main_image_position": {
+            "label": "מיקום התמונה הראשית במחשב",
+            "left": "שמאל",
+            "right": "ימין"
+          },
+          "desktop_thumbnails_position": {
+            "label": "מיקום התמונות הממוזערות במחשב",
+            "left": "שמאל",
+            "bottom": "למטה",
+            "hide": "הסתר"
+          },
+          "enable_video_autoplay": {
+            "label": "הפעל ניגון אוטומטי של סרטון",
+            "info": "סרטונים מושתקים אוטומטית כדי לאפשר ניגון אוטומטי."
+          },
+          "enable_video_looping": "הפעל לולאת סרטון"
+        }
+      },
+      "blocks": {
+        "icon_with_text": {
+          "settings": {
+            "layout_type": {
+              "option__1": "אנכי",
+              "option__2": "אופקי"
+            }
+          }
+        },
+        "icon_size": {
+          "label": "גודל אייקון"
+        },
+        "icon_with_text_1": {
+          "header": "אייקון עם טקסט 1"
+        },
+        "icon_with_text_2": {
+          "header": "אייקון עם טקסט 2"
+        },
+        "icon_with_text_3": {
+          "header": "אייקון עם טקסט 3"
+        },
+        "content": "תוכן",
+        "info": "אם בחרת גם תמונה וגם אייקון svg, ייעשה שימוש באייקון ה-svg."
+      }
+    },
+    "collection-list": {
+      "name": "רשימת קולקשנים",
+      "settings": {
+        "collection": {
+          "header": "הגדרות קולקשן",
+          "collection_information_position": {
+            "label": "מיקום",
+            "overlay_image": "שכבה על התמונה",
+            "below_image": "מתחת לתמונה",
+            "content_below_image": "הגדרות מידע הקולקשן מתחת לתמונה"
+          },
+          "show_description": {
+            "label": "הצג תיאור",
+            "info": "עובד רק כאשר בחרת מודרני בהגדרת העיצוב."
+          },
+          "column_reverse_content": {
+            "label": "תיאור הפוך"
+          },
+          "rounded_image": "תמונה מעוגלת",
+          "image_custom_width": {
+            "label": "רוחב תמונה מותאם אישית",
+            "info": "עובד רק כאשר בחרת מתחת לתמונה בהגדרת מיקום מידע הקולקשן."
+          },
+          "image_width": "רוחב תמונה",
+          "show_product_count": "הצג מספר מוצרים",
+          "show_icon": "הצג אייקון קולקשן",
+          "info_show_icon": "מוצג רק כאשר בוחרים עיצוב מודרני והמיקום הוא שכבה על התמונה"
+        },
+        "collection_information": {
+          "header": "מידע הקולקשן",
+          "collection_name": "=== שם הקולקשן ===",
+          "collection_description": "=== תיאור הקולקשן ==="
+        },
+        "product_count": {
+          "header": "=== מספר מוצרים ==="
+        }
+      },
+      "blocks": {
+        "name": "קולקשן",
+        "collection": "קולקשן",
+        "collection_image": {
+          "label": "תמונה",
+          "info": "השאר ריק כדי להשתמש בתמונת הקולקשן"
+        },
+        "collection_title": {
+          "label": "כותרת הקולקשן",
+          "info": "השאר ריק כדי להשתמש בכותרת הקולקשן"
+        }
+      }
+    },
+    "collection-packery": {
+      "name": "פקרי קולקשנים",
+      "settings": {
+        "collection": {
+          "header": "הגדרות קולקשן",
+          "show_product_count": "הצג מספר מוצרים"
+        },
+        "collection_information": {
+          "header": "מידע הקולקשן",
+          "collection_name": "שם הקולקשן"
+        }
+      },
+      "blocks": {
+        "name": "קולקשן",
+        "collection": "קולקשן",
+        "collection_image": {
+          "label": "תמונה",
+          "info": "השאר ריק כדי להשתמש בתמונת הקולקשן"
+        },
+        "collection_title": {
+          "label": "כותרת הקולקשן",
+          "info": "השאר ריק כדי להשתמש בכותרת הקולקשן"
+        }
+      }
+    },
+    "collection-tab": {
+      "name": "לשונית קולקשן",
+      "settings": {
+        "collection": {
+          "header": "לשונית קולקשן",
+          "tab_header_style": {
+            "label": "סגנון כותרת הלשונית",
+            "horizontal": "אופקי",
+            "select": "בחירה"
+          },
+          "horizontal_tab_style": {
+            "label": "סגנון לשונית אופקית",
+            "underline": "קו תחתון",
+            "fill": "מילוי"
+          },
+          "tab_header_postion": {
+            "label": "מיקום כותרת הלשונית",
+            "default": "ברירת מחדל",
+            "horizontal_header": "כותרת אופקית"
+          }
+        },
+        "grid_settings": {
+          "header": "הגדרות רשת",
+          "rows": "שורות",
+          "show_load_more_button": "הצג כפתור טען עוד",
+          "button_label": "תווית כפתור",
+          "button_type": {
+            "label": "סוג כפתור",
+            "primary": "ראשי",
+            "outline": "מתאר",
+            "link": "קישור"
+          }
+        }
+      },
+      "blocks": {
+        "name": "קולקשן",
+        "collection": "קולקשן",
+        "collection_image": {
+          "label": "תמונה",
+          "info": "השאר ריק כדי להשתמש בתמונת הקולקשן"
+        },
+        "collection_title": {
+          "label": "כותרת הקולקשן",
+          "info": "השאר ריק כדי להשתמש בכותרת הקולקשן"
+        }
+      }
+    },
+    "lookbook-product": {
+      "name": "מוצר לוקבוק",
+      "settings": {
+        "lookbook_image": {
+          "header": "תמונת לוקבוק",
+          "content": "תוכן לוקבוק",
+          "image": "תמונה",
+          "position": {
+            "label": "מיקום",
+            "left": "שמאל",
+            "right": "ימין"
+          },
+          "hotspot_style": {
+            "label": "סגנון נקודה חמה",
+            "plus": "פלוס",
+            "dot": "נקודה"
+          }
+        }
+      },
+      "blocks": {
+        "name": "הוסף מוצר",
+        "product": "מוצר",
+        "position": {
+          "header": "מיקום",
+          "offset_top": "היסט עליון",
+          "offset_left": "היסט שמאלי"
+        }
+      }
+    },
+    "lookbook-image": {
+      "name": "תמונת לוקבוק",
+      "settings": {
+        "lookbook_image": {
+          "header": "תמונת לוקבוק",
+          "position": {
+            "label": "מיקום",
+            "left": "שמאל",
+            "right": "ימין"
+          },
+          "hotspot_style": {
+            "label": "סגנון נקודה חמה",
+            "plus": "פלוס",
+            "dot": "נקודה"
+          },
+          "action_when_click_on_hotspot": {
+            "label": "פעולה בלחיצה על נקודה חמה",
+            "open": "פתח חלון קופץ",
+            "go_to_page": "עבור לדף פרטי המוצר"
+          }
+        }
+      },
+      "blocks": {
+        "name": "פריט לוקבוק",
+        "lookbook_image": "תמונת לוקבוק",
+        "product__1": {
+          "name": "מוצר 1",
+          "product": "מוצר",
+          "offset_top": "היסט עליון",
+          "offset_left": "היסט שמאלי"
+        },
+        "product__2": {
+          "name": "מוצר 2",
+          "product": "מוצר",
+          "offset_top": "היסט עליון",
+          "offset_left": "היסט שמאלי"
+        },
+        "product__3": {
+          "name": "מוצר 3",
+          "product": "מוצר",
+          "offset_top": "היסט עליון",
+          "offset_left": "היסט שמאלי"
+        },
+        "product__4": {
+          "name": "מוצר 4",
+          "product": "מוצר",
+          "offset_top": "היסט עליון",
+          "offset_left": "היסט שמאלי"
+        },
+        "product__5": {
+          "name": "מוצר 5",
+          "product": "מוצר",
+          "offset_top": "היסט עליון",
+          "offset_left": "היסט שמאלי"
+        }
+      }
+    },
+    "shopable-video": {
+      "name": "סרטון קניות",
+      "settings": {
+        "video_settings": {
+          "header": "הגדרות סרטון",
+          "autoplay": "ניגון אוטומטי"
+        }
+      },
+      "blocks": {
+        "name": "סרטון",
+        "product": "מוצר",
+        "poster_image": "תמונת פוסטר",
+        "video_url": {
+          "label": "כתובת סרטון",
+          "info": "מקבל קישורי YouTube או Vimeo"
+        },
+        "video_local": {
+          "label": "סרטון מקומי"
+        }
+      }
+    },
+    "shopable-video-sticky": {
+      "name": "סרטון קניות דביק",
+      "action_close": {
+        "name": "פעולת סגירה",
+        "info": "בלחיצה על כפתור הסגירה, החלון לא יוצג שוב במשך 24 שעות"
+      },
+      "blocks": {
+        "settings": {
+          "offset_bottom": "היסט תחתון",
+          "offset_left": "היסט שמאלי"
+        }
+      }
+    },
+    "instagram": {
+      "name": "Instagram",
+      "settings": {
+        "instagram_settings": {
+          "header": "הגדרות Instagram",
+          "instagram_image_source": {
+            "label": "מקור תמונות Instagram",
+            "manual_upload": "העלאה ידנית",
+            "generate_via_instagram_access_token": "יצירה באמצעות טוקן גישה לאינסטגרם",
+            "info": "אם בחרת העלאה ידנית, הוסף בלוק והעלה את התמונה"
+          },
+          "instagram_access_token": "אסימון גישה של Instagram"
+        }
+      },
+      "blocks": {
+        "name": "העלאת מדיית Instagram",
+        "image": "תמונה",
+        "local_video": "סרטון מקומי",
+        "link": "קישור"
+      }
+    },
+    "instagram-shop": {
+      "name": "חנות Instagram",
+      "settings": {
+        "instagram_settings": {
+          "header": "הגדרות Instagram",
+          "instagram_image_source": {
+            "label": "מקור תמונות Instagram",
+            "manual_upload": "העלאה ידנית",
+            "generate_via_instagram_access_token": "יצירה באמצעות טוקן גישה לאינסטגרם",
+            "info": "אם בחרת העלאה ידנית, הוסף בלוק והעלה את התמונה"
+          },
+          "instagram_access_token": "אסימון גישה של Instagram"
+        }
+      },
+      "blocks": {
+        "name": "חנות Instagram",
+        "image": "תמונה",
+        "local_video": "סרטון מקומי",
+        "link": "קישור Instagram",
+        "more_info": "מידע נוסף",
+        "instagram_post_name": "שם פוסט Instagram",
+        "product__1": {
+          "name": "מוצר 1",
+          "product": "מוצר",
+          "offset_top": "היסט עליון",
+          "offset_left": "היסט שמאלי"
+        },
+        "product__2": {
+          "name": "מוצר 2",
+          "product": "מוצר",
+          "offset_top": "היסט עליון",
+          "offset_left": "היסט שמאלי"
+        },
+        "product__3": {
+          "name": "מוצר 3",
+          "product": "מוצר",
+          "offset_top": "היסט עליון",
+          "offset_left": "היסט שמאלי"
+        },
+        "product__4": {
+          "name": "מוצר 4",
+          "product": "מוצר",
+          "offset_top": "היסט עליון",
+          "offset_left": "היסט שמאלי"
+        },
+        "product__5": {
+          "name": "מוצר 5",
+          "product": "מוצר",
+          "offset_top": "היסט עליון",
+          "offset_left": "היסט שמאלי"
+        }
+      }
+    },
+    "main-product": {
+      "name": "מידע המוצר",
+      "blocks": {
+        "title": {
+          "name": "כותרת המוצר"
+        },
+        "badges": {
+          "name": "תגי המוצר"
+        },
+        "review_and_sold": {
+          "name": "ביקורות ונמכרו",
+          "settings": {
+            "show_review": "הצג ביקורות",
+            "fake_sold_products": {
+              "header": "מוצרים שנמכרו (מדומה)",
+              "show_sold_products": "הצג מוצרים שנמכרו",
+              "sold": {
+                "label": "נמכרו",
+                "info": "דוגמה: 8,10,12,15,17,22"
+              },
+              "hours": {
+                "label": "שעות",
+                "info": "דוגמה: 10,12,15,16,18,20,24"
+              }
+            }
+          }
+        },
+        "price": {
+          "name": "מחיר"
+        },
+        "buy_buttons": {
+          "name": "כפתורי קנייה",
+          "settings": {
+            "show_dynamic_checkout": {
+              "label": "הצג כפתורי תשלום דינמיים",
+              "info": "באמצעות אמצעי התשלום הזמינים בחנות שלך, הלקוחות רואים את האפשרות המועדפת עליהם, כמו PayPal או Apple Pay. [למידע נוסף](https://help.shopify.com/manual/using-themes/change-the-layout/dynamic-checkout)"
+            },
+            "show_gift_card_recipient": {
+              "label": "הצג טופס פרטי נמען לכרטיסי מתנה",
+              "info": "מאפשר לקונים לשלוח כרטיסי מתנה בתאריך מתוזמן יחד עם הודעה אישית. [למידע נוסף](https://help.shopify.com/manual/online-store/themes/customizing-themes/add-gift-card-recipient-fields)"
+            },
+            "show_wishlist": "הצג רשימת משאלות",
+            "show_compare": "הצג השוואה"
+          }
+        },
+        "live_view": {
+          "name": "צפייה חיה",
+          "settings": {
+            "min_number": "מספר מינימלי",
+            "max_number": "מספר מקסימלי",
+            "interval_time": "מרווח זמן",
+            "content": "תוכן"
+          }
+        },
+        "variant_picker": {
+          "name": "בורר וריאנטים",
+          "settings": {
+            "learn_how": "[למד כיצד להשתמש במקטע זה](https://support.nextsky.co/glozin/get-started/custom-data/create-required-metafields/#7-custom-size-chart)",
+            "picker_type": {
+              "label": "סוג",
+              "options__1": {
+                "label": "תפריט נפתח"
+              },
+              "options__2": {
+                "label": "גלולות"
+              }
+            },
+            "show_size_guide": {
+              "label": "סוג",
+              "options__1": {
+                "label": "ללא"
+              },
+              "options__2": {
+                "label": "עמוד"
+              },
+              "options__3": {
+                "label": "תמונה"
+              }
+            },
+            "size_guide": {
+              "heading": "טבלת מידות",
+              "info": "הזן את מזהה העמוד, למשל size-guide.",
+              "settings": {
+                "size_guide_label": "תווית טבלת מידות",
+                "size_guide_page": "עמוד טבלת מידות",
+                "custom_size_guide": {
+                  "label": "טבלת מידות מותאמת אישית",
+                  "info__page": "כדי להשתמש בעמוד טבלת מידות מותאם אישית למוצר או לקולקשן, צור מטא-שדה עם מרחב שם ומפתח: \"custom.size_chart\" (סוג עמוד).",
+                  "info__image": "כדי להשתמש בתמונות טבלת מידות למוצר או לקולקשן, צור מטא-שדה עם מרחב שם ומפתח: \"custom.size_guide_img\" (קובץ או רשימת קבצים)."
+                }
+              }
+            }
+          }
+        },
+        "delivery_return": {
+          "name": "משלוח והחזרה",
+          "settings": {
+            "design_type": {
+              "label": "עיצוב",
+              "option__1": "אנכי",
+              "option__2": "אופקי"
+            },
+            "delivery_content": {
+              "header": "תוכן משלוח",
+              "icon": {
+                "label": "אייקון",
+                "options__1": "משלוח"
+              },
+              "content": "תוכן"
+            },
+            "return_content": {
+              "header": "תוכן החזרה",
+              "icon": {
+                "label": "אייקון",
+                "options__1": "החזרת הזמנה"
+              },
+              "content": "תוכן"
+            },
+            "discount_content": {
+              "header": "תוכן הנחה",
+              "icon": {
+                "label": "אייקון",
+                "options__1": "הנחה"
+              },
+              "content": "תוכן"
+            }
+          }
+        },
+        "model_size": {
+          "name": "מידת דוגמן"
+        },
+        "trust_badge": {
+          "name": "תג אמון",
+          "settings": {
+            "show_icon": "הצג אייקון",
+            "message": "הודעה",
+            "trust_badge_image": "תמונת תג אמון",
+            "trust_badge_image_info": "Optional. Replaces the payment icons enabled on your store.",
+            "image_width": "רוחב תמונה"
+          }
+        },
+        "collapsible_row": {
+          "name": "שורה מתקפלת",
+          "settings": {
+            "heading": "כותרת",
+            "content": "תוכן",
+            "use_product_description": "השתמש בתיאור המוצר",
+            "open": {
+              "label": "פתח תוכן"
+            }
+          }
+        },
+        "countdown_timer": {
+          "name": "טיימר ספירה לאחור",
+          "settings": {
+            "timer_style": {
+              "label": "סגנון",
+              "default": "ברירת מחדל",
+              "highlight": "הדגשה"
+            },
+            "content": "תוכן",
+            "info": "עקוב אחר הקישור כדי לדעת [כיצד להגדיר טיימר ספירה לאחור]()"
+          }
+        },
+        "notify_when_restock": {
+          "name": "הודע כשהמלאי מתחדש"
+        },
+        "product_addons": {
+          "name": "תוספות מוצר",
+          "settings": {
+            "show_compare_color": "הצג השוואת צבעים",
+            "show_ask_question": "הצג שאל שאלה",
+            "show_share": "הצג שיתוף"
+          }
+        },
+        "short_description": {
+          "name": "תיאור קצר",
+          "settings": {
+            "excerpt_length": "אורך תקציר (מספר שלם)"
+          }
+        },
+        "pickup_avaiability": {
+          "name": "זמינות איסוף"
+        },
+        "complementary_products": {
+          "name": "מוצרים משלימים",
+          "settings": {
+            "paragraph": {
+              "content": "כדי לבחור מוצרים משלימים, הוסף את אפליקציית Search & Discovery. [למידע נוסף](https://help.shopify.com/manual/online-store/search-and-discovery/product-recommendations)"
+            },
+            "heading": {
+              "label": "כותרת"
+            },
+            "product_list_limit": {
+              "label": "מספר מרבי של מוצרים להצגה"
+            },
+            "products_per_page": {
+              "label": "מספר מוצרים לעמוד"
+            },
+            "show_navigation": "הצג ניווט",
+            "show_pagination": "הצג עימוד",
+            "product_card": {
+              "header": "כרטיס מוצר",
+              "enable_quick_add": "הפעל כפתור הוספה מהירה"
+            }
+          }
+        },
+        "product_custom_field": {
+          "name": "שדה מותאם אישית למוצר",
+          "settings": {
+            "heading": "כותרת",
+            "description": "תיאור",
+            "field_type": {
+              "label": "סוג שדה",
+              "text": "טקסט שדה",
+              "enable_field_text": "הפעל טקסט שדה",
+              "field_image": "תמונת שדה",
+              "enable_field_image": "הפעל תמונת שדה",
+              "upload_image": "העלה תמונה"
+            },
+            "field_label": "תווית שדה"
+          }
+        },
+        "stock_countdown": {
+          "name": "ספירת מלאי",
+          "settings": {
+            "message": {
+              "label": "הודעה",
+              "info": "השתמש בקוד הקצר [count] כדי להציג את כמות המוצרים הנותרת במלאי. ניתן להסיר או למקם קוד קצר זה בכל מקום"
+            },
+            "stock_items": {
+              "label": "פריטי מלאי",
+              "info": "הצג כאשר נותרו פחות מ-(X) פריטים במלאי"
+            }
+          }
+        },
+        "product_grouped": {
+          "name": "מוצר מקובץ",
+          "settings": {
+            "info": "עקוב אחר הקישור כדי לדעת [כיצד להגדיר מוצר מקובץ](https://help.shopify.com/manual/online-store/themes/customizing-themes/add-gift-card-recipient-fields)",
+            "heading": "כותרת"
+          }
+        },
+        "more_colors": {
+          "name": "צבעים נוספים",
+          "settings": {
+            "info": "עקוב אחר הקישור כדי לדעת [כיצד להגדיר צבעים נוספים](https://help.shopify.com/manual/online-store/themes/customizing-themes/add-gift-card-recipient-fields)",
+            "heading": "כותרת",
+            "image_width": "רוחב תמונה"
+          }
+        },
+        "custom_liquid": {
+          "name": "Liquid מותאם אישית",
+          "settings": {
+            "custom_liquid": {
+              "label": "Liquid מותאם אישית",
+              "info": "הוסף קטעי אפליקציה או קוד Liquid אחר כדי ליצור התאמות אישית מתקדמות."
+            }
+          }
+        },
+        "text": {
+          "name": "טקסט",
+          "settings": {
+            "heading": "כותרת",
+            "content": "תוכן"
+          }
+        },
+        "product_meta": {
+          "name": "מטא המוצר",
+          "settings": {
+            "show_barcode": "הצג ברקוד",
+            "barcode_info": "עקוב אחר הקישור כדי לדעת [כיצד להשתמש בברקוד](https://help.shopify.com/en/manual/shipping/understanding-shipping/barcodes)",
+            "show_available": "הצג זמינות",
+            "show_sku": "הצג SKU",
+            "show_collections": "הצג קולקשנים",
+            "show_vendor": "הצג ספק",
+            "show_tags": "הצג תגיות",
+            "show_type": "הצג סוג"
+          }
+        }
+      },
+      "settings": {
+        "all": {
+          "enable_sticky_content_on_desktop": "הפעל תוכן דביק במחשב",
+          "enable_skeleton_loading": "הפעל טעינת שלד"
+        },
+        "media": {
+          "header": "מדיה",
+          "paragraph": "למד עוד על סוגי מדיה",
+          "desktop_media_width": "רוחב מדיה במחשב",
+          "desktop_layout": {
+            "label": "פריסה במחשב",
+            "thumbnail_left": "תמונה ממוזערת משמאל",
+            "thumbnail_bottom": "תמונה ממוזערת למטה",
+            "hidden_thumbnail": "תמונה ממוזערת מוסתרת",
+            "grid_1_column": "רשת עמודה אחת",
+            "grid_2_column": "רשת שתי עמודות",
+            "stack": "ערימה"
+          },
+          "image_zoom": {
+            "label": "הגדלת תמונה",
+            "no_zoom": "ללא הגדלה",
+            "open_lightbox": "פתח לייטבוקס",
+            "inner_zoom_circle": "הגדלה פנימית עגולה",
+            "inner_zoom_square": "הגדלה פנימית מרובעת",
+            "external_zoom": "הגדלה חיצונית"
+          },
+          "enable_video_looping": "הפעל לולאת סרטון",
+          "enable_video_autoplay": {
+            "label": "הפעל ניגון אוטומטי של סרטון",
+            "info": "סרטונים מושתקים אוטומטית כדי לאפשר ניגון אוטומטי"
+          }
+        },
+        "color_swatches": {
+          "header": "דוגמיות צבע",
+          "user_variants_image_group": {
+            "label": "השתמש בקבוצת תמונות וריאנטים",
+            "info": "עקוב אחר המסמך כדי להגדיר קבוצת תמונות וריאנטים [קרא עוד](https://blueskytechco.gitbook.io/glimo-shopify/product-page-settings/variant-image-group)"
+          }
+        },
+        "frequently_bought_together": {
+          "header": "נרכשים יחד לעיתים קרובות",
+          "enable": "הפעל נרכשים יחד לעיתים קרובות"
+        },
+        "sticky_add_to_cart": {
+          "header": "הוספה לסל דביקה",
+          "enable_on_desktop": "הפעל במחשב",
+          "enable_on_mobile": "הפעל בנייד"
+        },
+        "mobile_options": {
+          "label": "אפשרויות נייד",
+          "show_thumbnails": "הצג תמונות ממוזערות",
+          "hidden_thumbnail": "תמונות ממוזערות מוסתרות",
+          "info": "עובד רק כאשר בוחרים תמונה ממוזערת משמאל או תמונה ממוזערת למטה בהגדרות הפריסה במחשב"
+        }
+      }
+    },
+    "main-blog": {
+      "name": "פוסטים בבלוג",
+      "settings": {
+        "header": {
+          "sidebar": "סרגל צד",
+          "blog": "בלוג",
+          "posts": "הגדרות פוסטים"
+        },
+        "sidebar": {
+          "enable": "הפעל סרגל צד",
+          "sidebar_position": {
+            "label": "מיקום סרגל הצד במחשב",
+            "left": "שמאל",
+            "right": "ימין"
+          }
+        },
+        "blog": {
+          "layout": {
+            "label": "פריסה",
+            "list": "רשימה",
+            "grid": "רשת"
+          },
+          "items_per_row_on_desktop": {
+            "info": "עובד רק כאשר נבחר רשת בהגדרת הפריסה"
+          }
+        },
+        "blog_setting": {
+          "show_author": "הצג מחבר הפוסט",
+          "show_date": "הצג תאריך פרסום",
+          "show_comment_count": "הצג מספר תגובות",
+          "show_excerpts": "הצג תקציר פוסט",
+          "show_readmore": "הצג כפתור קרא עוד",
+          "readmore": {
+            "label": "סגנון כפתור קרא עוד",
+            "primary": "ראשי",
+            "secondary": "משני",
+            "link": "קישור"
+          }
+        }
+      },
+      "blocks": {
+        "Categories": {
+          "name": "קטגוריות",
+          "settings": {
+            "title": {
+              "label": "כותרת"
+            },
+            "menu": {
+              "label": "בחר תפריט",
+              "info": "מציג פריטי תפריט מהרמה הראשונה בלבד."
+            }
+          }
+        },
+        "tags": {
+          "name": "תגיות בלוג",
+          "settings": {
+            "title": {
+              "label": "כותרת"
+            }
+          }
+        },
+        "recent_post": {
+          "name": "פוסט אחרון",
+          "settings": {
+            "title": {
+              "label": "כותרת"
+            },
+            "maximum": {
+              "label": "פריטים להצגה"
+            }
+          }
+        },
+        "image_banner": {
+          "name": "תמונת באנר",
+          "settings": {
+            "image": {
+              "label": "העלה תמונה"
+            },
+            "url": {
+              "label": "קישור"
+            },
+            "open_link": {
+              "label": "פתח בלשונית חדשה"
+            }
+          }
+        }
+      }
+    },
+    "contact": {
+      "name": "צור קשר",
+      "settings": {
+        "iframe": {
+          "label": "Iframe"
+        },
+        "agree": {
+          "label": "אני מסכים/ה ל"
+        }
+      },
+      "block": {
+        "contact": {
+          "settings": {
+            "show_privacy": {
+              "label": "הצג פרטיות"
+            },
+            "name": {
+              "label": "שם"
+            },
+            "email": {
+              "label": "אימייל"
+            },
+            "your_comment": {
+              "label": "הודעה"
+            },
+            "button_label": {
+              "label": "תווית כפתור"
+            }
+          }
+        },
+        "text_block": {
+          "label": "בלוק טקסט",
+          "settings": {
+            "content": {
+              "label": "תוכן"
+            }
+          }
+        }
+      }
+    },
+    "page_404": {
+      "name": "עמוד 404",
+      "blocks": {
+        "button": {
+          "settings": {
+            "first_button_label": {
+              "label": "תווית כפתור"
+            },
+            "first_button_link": {
+              "label": "קישור כפתור"
+            }
+          }
+        }
+      }
+    },
+    "flex_section": {
+      "name": "מקטע גמיש",
+      "settings": {
+        "appearance": "מראה",
+        "vertical_on_mobile": "אנכי בנייד",
+        "background_media": "מדיית רקע",
+        "video_local": "סרטון מקומי",
+        "corner_radius": "רדיוס פינות",
+        "border_thickness": "עובי גבול",
+        "border_opacity": "שקיפות גבול",
+        "background_overlay": "שכבת רקע",
+        "overlay_color": "צבע שכבה",
+        "gradient": "מעבר צבע",
+        "overlay_style": "סגנון שכבה",
+        "gradient_direction": "כיוון מעבר הצבע",
+        "up": "למעלה",
+        "down": "למטה"
+      }
+    },
+    "scrolling-text-and-images": {
+      "name": "טקסט ותמונות נגללים",
+      "settings": {
+        "scrolling-settings": "הגדרות גלילה",
+        "image-roundness": "עיגול תמונה",
+        "enable-reflection": "הפעל השתקפות",
+        "swap-direction": "החלף כיוון",
+        "opacity": "שקיפות",
+        "gap": "מרווח",
+        "reflection-settings": "הגדרות השתקפות"
+      }
+    }
+  },
+  "blocks": {
+    "general": {
+      "block_settings": "הגדרות בלוק",
+      "collapsible_row": {
+        "name": "שורה מתקפלת"
+      },
+      "countdown": {
+        "name": "טיימר ספירה לאחור"
+      },
+      "custom_liquid": {
+        "name": "ליקוויד מותאם אישית"
+      },
+      "highlight_text": "טקסט מודגש",
+      "text": {
+        "name": "טקסט"
+      }
+    },
+    "names": {
+      "accordion": "אקורדיון",
+      "accordion_row": "שורת אקורדיון",
+      "collection": "קולקציה",
+      "counter": "מונה",
+      "counter_item": "פריט מונה",
+      "divider": "מפריד",
+      "form_subscribe": "טופס הרשמה",
+      "group": "קבוצה",
+      "group_content": "תוכן קבוצה",
+      "icon": "אייקון",
+      "icon_with_text": "אייקון עם טקסט",
+      "image_with_text_overlay": "תמונה עם שכבת טקסט",
+      "media_banner": "באנר מדיה",
+      "media_with_text": "תוכן מדיה",
+      "menu": "תפריט",
+      "popup_link": "קישור פופאפ",
+      "product": "מוצר",
+      "spacer": "מרווח",
+      "text": "טקסט"
+    },
+    "product": {
+      "badge": {
+        "name": "תגים"
+      },
+      "buy_buttons": {
+        "name": "כפתורי קנייה"
+      },
+      "complementary_products": {
+        "name": "מוצרים משלימים"
+      },
+      "delivery_return": {
+        "name": "משלוח והחזרה"
+      },
+      "live_view": {
+        "name": "צפייה חיה"
+      },
+      "model_size": {
+        "name": "מידת הדוגמן"
+      },
+      "more_colors": {
+        "name": "צבעים נוספים"
+      },
+      "pickup_availability": {
+        "name": "זמינות לאיסוף עצמי"
+      },
+      "price": {
+        "name": "מחיר"
+      },
+      "product_addons": {
+        "name": "תוספות מוצר"
+      },
+      "product_custom_field": {
+        "name": "שדה מותאם אישית למוצר"
+      },
+      "product_grouped": {
+        "name": "מוצר מקובץ"
+      },
+      "product_meta": {
+        "name": "מטא מוצר"
+      },
+      "rate": {
+        "name": "דירוג מוצר"
+      },
+      "review": "ביקורת",
+      "review_and_sold": {
+        "name": "ביקורת ונמכר"
+      },
+      "short_description": {
+        "name": "תיאור קצר"
+      },
+      "stock_countdown": {
+        "name": "ספירת מלאי לאחור"
+      },
+      "title": {
+        "name": "כותרת מוצר"
+      },
+      "trust_badge": {
+        "name": "תג אמון"
+      },
+      "variant_picker": {
+        "name": "בורר וריאנטים"
+      }
+    }
+  },
+  "settings": {
+    "background": "רקע",
+    "background_color": "צבע רקע",
+    "background_rounded": "רקע מעוגל",
+    "below_image": "מתחת לתמונה",
+    "block_padding": "ריפוד בלוק",
+    "block_position": "מיקום בלוק",
+    "bottom": "תחתון",
+    "button_dashed": "מקווקו",
+    "button_label": "תווית כפתור",
+    "button_link": "קישור כפתור",
+    "carousel": "קרוסלה",
+    "collection_deal": "מבצע קולקציה",
+    "collections": "קולקציות",
+    "collections_type": "סוג קולקציות",
+    "color": "צבע",
+    "content_type": "סוג תוכן",
+    "custom_mobile_size": "גודל מובייל מותאם אישית",
+    "email_placeholder": "מציין מיקום לאימייל",
+    "enable_collection_deal": "הפעל מבצע קולקציה",
+    "enable_load_more_button": "הפעל טען עוד",
+    "end_number": "מספר סיום",
+    "ending_number": "מספר סופי",
+    "equal_height_adjustment": "התאמת גובה שווה",
+    "grid": "רשת",
+    "icon_1": "אייקון מס' 1",
+    "icon_2": "אייקון מס' 2",
+    "icon_3": "אייקון מס' 3",
+    "icon_4": "אייקון מס' 4",
+    "inherit_color_scheme": "ירש ערכת צבעים",
+    "large": "גדול",
+    "left": "שמאל",
+    "medium": "בינוני",
+    "media_type": {
+      "image": "תמונה",
+      "label": "סוג מדיה",
+      "video": "וידאו"
+    },
+    "open_default": "פתח כברירת מחדל",
+    "open_in_new_tab": "פתח בכרטיסייה חדשה",
+    "overlay_image": "תמונת שכבה",
+    "overlay_image_settings": "הגדרות תמונת שכבה",
+    "percent": "אחוז",
+    "pixel": "פיקסל",
+    "popup_max_width": "רוחב פופאפ מרבי",
+    "position": "מיקום",
+    "price_font_weight": "משקל גופן מחיר",
+    "product_font_weight": "משקל גופן כותרת",
+    "right": "ימין",
+    "size": "גודל",
+    "small": "קטן",
+    "space_between_header": "רווח עם הכותרת",
+    "spacing": "ריווח",
+    "start_number": "מספר התחלתי",
+    "sticky_block": "בלוק דביק",
+    "top": "עליון",
+    "unit": "יחידה",
+    "video_ratio": "יחס וידאו"
+  },
+  "names": {
+    "banner": "באנר",
+    "banner_item": "פריט באנר",
+    "collection": "קולקציה",
+    "featured_collection": "קולקציה מובלטת",
+    "slide_item": "פריט שקופית"
+  },
+  "categories": {
+    "banners": "1. באנרים",
+    "basic": "בסיסי",
+    "blog": "2. בלוג",
+    "collection": "3. קולקציות",
+    "custom": "5. התאמה אישית",
+    "form": "6. טפסים",
+    "layout": "פריסה",
+    "link": "קישור",
+    "marketing": "7. שיווק והמרה",
+    "popup": "פופאפ",
+    "product": "8. מוצרים",
+    "shopable": "9. קנייה",
+    "storytelling": "10. סטוריטלינג",
+    "support": "4. לקוחות ותמיכה"
+  },
+  "info": {
+    "rounded_lg": "מובייל יוצג אוטומטית בהתאם להגדרות הערכה"
+  }
+}

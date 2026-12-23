@@ -1,0 +1,162 @@
+{%- liquid
+  assign schema_url = canonical_url | default: request.origin
+  assign home_url = request.origin | append: routes.root_url
+-%}
+{%- capture json_script_end -%}{{ '<' }}\/{%- endcapture -%}
+
+{%- capture page_schema -%}
+  {%- case request.page_type -%}
+    {%- when 'index' -%}
+      {%- liquid
+        assign organization_logo = settings.logo | default: shop.brand.logo
+        if organization_logo != blank
+          assign organization_logo_url = organization_logo | image_url: width: 600 | replace: 'http://', 'https://'
+          assign logo_prefix = organization_logo_url | slice: 0, 2
+          if logo_prefix == '//'
+            assign organization_logo_url = organization_logo_url | prepend: 'https:'
+          else
+            assign logo_prefix = organization_logo_url | slice: 0, 1
+            if logo_prefix == '/'
+              assign organization_logo_url = organization_logo_url | prepend: request.origin
+            endif
+          endif
+        endif
+        assign social_platforms = 'facebook,instagram,twitter,youtube,tiktok,pinterest,vimeo,linkedin,whatsapp,tumblr,snapchat' | split: ','
+      -%}
+      {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "@id": {{ request.origin | append: '/#organization' | json }},
+        "name": {{ shop.name | json }},
+        "url": {{ home_url | json }}
+        {%- if organization_logo != blank -%},
+          "logo": {{ organization_logo_url | json }}
+        {%- endif -%}
+        {%- capture social_profiles -%}
+          {%- assign social_separator = '' -%}
+          {%- for platform in social_platforms -%}
+            {%- assign profile_url = settings[platform] | default: shop.brand.metafields.social_links[platform].value | strip -%}
+            {%- assign profile_prefix = profile_url | slice: 0, 8 -%}
+            {%- assign profile_http_prefix = profile_url | slice: 0, 7 -%}
+            {%- if profile_prefix == 'https://' or profile_http_prefix == 'http://' -%}
+              {{- social_separator -}}{{- profile_url | json -}}
+              {%- assign social_separator = ',' -%}
+            {%- endif -%}
+          {%- endfor -%}
+        {%- endcapture -%}
+        {%- if social_profiles != blank -%},
+          "sameAs": [{{ social_profiles }}]
+        {%- endif %}
+      }
+    {%- when 'product' -%}
+      {%- if product != blank -%}{{ product | structured_data }}{%- endif -%}
+    {%- when 'article' -%}
+      {%- if article != blank -%}{{ article | structured_data }}{%- endif -%}
+    {%- when 'collection' -%}
+      {%- if collection != blank -%}
+        {
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "@id": {{ schema_url | append: '#collection' | json }},
+          "url": {{ schema_url | json }},
+          "name": {{ collection.title | json }},
+          "inLanguage": {{ request.locale.iso_code | json }},
+          "breadcrumb": { "@id": {{ schema_url | append: '#breadcrumb' | json }} }
+          {%- if collection.description != blank -%},
+            "description": {{ collection.description | strip_html | json }}
+          {%- endif %}
+        }
+      {%- endif -%}
+  {%- endcase -%}
+{%- endcapture -%}
+{%- if page_schema != blank -%}
+  <script type="application/ld+json" id="ThemePageSchema">
+    {{- page_schema | strip | replace: '</', json_script_end -}}
+  </script>
+{%- endif -%}
+{%- if request.page_type == 'index' -%}
+  {%- capture website_schema -%}
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": {{ request.origin | append: '/#website' | json }},
+      "name": {{ shop.name | json }},
+      "url": {{ home_url | json }},
+      "inLanguage": {{ request.locale.iso_code | json }},
+      "publisher": { "@id": {{ request.origin | append: '/#organization' | json }} }
+    }
+  {%- endcapture -%}
+  <script type="application/ld+json" id="ThemeWebSiteSchema">
+    {{- website_schema | strip | replace: '</', json_script_end -}}
+  </script>
+{%- endif -%}
+
+{%- liquid
+  assign breadcrumb_title = ''
+  assign breadcrumb_parent_title = ''
+  assign breadcrumb_parent_url = ''
+  case request.page_type
+    when 'product'
+      assign breadcrumb_title = product.title
+      if collection != blank and collection.url != blank
+        assign breadcrumb_parent_title = collection.title
+        assign breadcrumb_parent_url = request.origin | append: collection.url
+      endif
+    when 'article'
+      assign breadcrumb_title = article.title
+      if blog != blank and blog.url != blank
+        assign breadcrumb_parent_title = blog.title
+        assign breadcrumb_parent_url = request.origin | append: blog.url
+      endif
+    when 'collection'
+      assign breadcrumb_title = collection.title
+      if current_tags != blank
+        assign breadcrumb_parent_title = collection.title
+        assign breadcrumb_parent_url = request.origin | append: collection.url
+        assign breadcrumb_title = current_tags | join: ' + '
+      endif
+    when 'blog'
+      assign breadcrumb_title = blog.title
+      if current_tags != blank
+        assign breadcrumb_parent_title = blog.title
+        assign breadcrumb_parent_url = request.origin | append: blog.url
+        assign breadcrumb_title = current_tags | join: ' + '
+      endif
+    when 'page'
+      assign breadcrumb_title = page.title
+  endcase
+-%}
+{%- if breadcrumb_title != blank -%}
+  {%- capture breadcrumb_schema -%}
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "@id": {{ schema_url | append: '#breadcrumb' | json }},
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": {{ 'general.breadcrumb.home' | t | json }},
+          "item": {{ home_url | json }}
+        },
+        {%- if breadcrumb_parent_title != blank -%}
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": {{ breadcrumb_parent_title | json }},
+            "item": {{ breadcrumb_parent_url | json }}
+          },
+        {%- endif -%}
+        {
+          "@type": "ListItem",
+          "position": {% if breadcrumb_parent_title != blank %}3{% else %}2{% endif %},
+          "name": {{ breadcrumb_title | json }},
+          "item": {{ schema_url | json }}
+        }
+      ]
+    }
+  {%- endcapture -%}
+  <script type="application/ld+json" id="ThemeBreadcrumbSchema">
+    {{- breadcrumb_schema | strip | replace: '</', json_script_end -}}
+  </script>
+{%- endif -%}

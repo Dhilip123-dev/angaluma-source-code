@@ -1,0 +1,107 @@
+{%- liquid
+  assign font_family_body = '"Instrument Sans", sans-serif'
+  assign font_family_heading = '"Instrument Sans", sans-serif'
+  assign theme_st = settings
+  assign font_type_body = theme_st.font_type_body
+  assign font_body_shopify = theme_st.font_body_system
+  assign font_body_google = theme_st.font_body_google | strip
+  assign font_type_heading = theme_st.font_type_heading
+  assign font_heading_shopify = theme_st.font_heading_system
+  assign font_heading_google = theme_st.font_heading_google | strip
+
+  if font_type_body == 'google'
+    if font_body_google == blank
+      assign font_type_body = 'default_font'
+    endif
+  elsif font_type_body != 'shopify' or font_body_shopify == blank
+    assign font_type_body = 'default_font'
+  endif
+  if font_type_heading == 'google'
+    if font_heading_google == blank
+      assign font_type_heading = 'default_font'
+    endif
+  elsif font_type_heading != 'shopify' or font_heading_shopify == blank
+    assign font_type_heading = 'default_font'
+  endif
+-%}
+
+{%- if font_type_body == 'default_font' or font_type_heading == 'default_font' -%}
+  {{ 'InstrumentSans-Regular.woff2' | asset_url | preload_tag: as: 'font', type: 'font/woff2', crossorigin: 'anonymous' }}
+  {% style %}
+    @font-face {
+      font-family: "Instrument Sans";
+      src: url({{ 'InstrumentSans-Regular.woff2' | asset_url }}) format("woff2");
+      font-weight: 400;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Instrument Sans";
+      src: url({{ 'InstrumentSans-Medium.woff2' | asset_url }}) format("woff2");
+      font-weight: 500;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Instrument Sans";
+      src: url({{ 'InstrumentSans-SemiBold.woff2' | asset_url }}) format("woff2");
+      font-weight: 600;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "Instrument Sans";
+      src: url({{ 'InstrumentSans-Bold.ttf' | asset_url }}) format("truetype");
+      font-weight: 700;
+      font-style: normal;
+      font-display: swap;
+    }
+  {% endstyle %}
+{%- endif -%}
+
+{%- if font_type_body == 'google' -%}
+  {%- assign font_family_body = font_body_google | append: ', sans-serif' -%}
+  {{ theme_st.font_body_google_embed }}
+{%- elsif font_type_body == 'shopify' -%}
+  {% # theme-check-disable AssetPreload %}
+  <link rel="preload" as="font" href="{{ font_body_shopify | font_url }}" type="font/woff2" crossorigin>
+  {% # theme-check-enable AssetPreload %}
+  {%- capture font_family_body -%}{{ font_body_shopify.family }}, {{ font_body_shopify.fallback_families | default: 'sans-serif' }}{%- endcapture -%}
+  {%- style -%}
+    {%- for variant in font_body_shopify.variants -%}{{ variant | font_face: font_display: 'swap' }}{%- endfor -%}
+  {%- endstyle -%}
+{%- endif -%}
+
+{%- if font_type_heading == 'google' -%}
+  {%- assign font_family_heading = font_heading_google | append: ', sans-serif' -%}
+  {{ theme_st.font_body_heading_embed }}
+{%- elsif font_type_heading == 'shopify' -%}
+  {% # theme-check-disable AssetPreload %}
+  <link rel="preload" as="font" href="{{ font_heading_shopify | font_url }}" type="font/woff2" crossorigin>
+  {% # theme-check-enable AssetPreload %}
+  {%- capture font_family_heading -%}{{ font_heading_shopify.family }}, {{ font_heading_shopify.fallback_families | default: 'sans-serif' }}{%- endcapture -%}
+  {%- style -%}
+    {%- for variant in font_heading_shopify.variants -%}{{ variant | font_face: font_display: 'swap' }}{%- endfor -%}
+  {%- endstyle -%}
+{%- endif -%}
+
+{%- liquid
+  assign font_menu_family = font_family_body
+  if theme_st.menu_font == 'heading_font'
+    assign font_menu_family = font_family_heading
+  endif
+  assign font_button_family = font_family_heading
+  if theme_st.button_font == 'body_font'
+    assign font_button_family = font_family_body
+  endif
+-%}
+{% style %}
+  :root {
+    --body-font: {{ font_family_body }};
+    --body-font-style: {% if font_type_body == 'shopify' %}{{ font_body_shopify.style | default: 'normal' }}{% else %}normal{% endif %};
+    --heading-font: {{ font_family_heading }};
+    --heading-font-style: {% if font_type_heading == 'shopify' %}{{ font_heading_shopify.style | default: 'normal' }}{% else %}normal{% endif %};
+    --menu-font: {{ font_menu_family }};
+    --btn-font: {{ font_button_family }};
+  }
+{% endstyle %}

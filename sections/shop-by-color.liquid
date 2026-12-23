@@ -1,0 +1,436 @@
+{%- liquid
+  assign section_st = section.settings
+  assign section_width = section_st.section_width
+  assign color_scheme = section_st.color_scheme
+  if section_st.reset_spacing
+    assign reset_spacing = ' remove_spacing'
+  endif
+  assign header_size = ''
+  if section_st.header_size == 'small'
+    assign header_size = 'h3'
+  elsif section_st.header_size == 'large'
+    assign header_size = 'h1-size'
+  endif
+  assign scroll_animation = settings.scroll_animation
+  assign animate_delay = 0
+  assign column_gap = section_st.column_gap
+  assign column_gap_mobile = column_gap
+  if column_gap >= 15
+    assign column_gap_mobile = 15
+  endif
+  assign items_per_row = section_st.items_per_row
+  assign items_per_row_tablet = items_per_row
+  if items_per_row_tablet > 2
+    assign items_per_row_tablet = 2
+  endif
+  assign items_per_row_desktop_small = items_per_row
+  if items_per_row_desktop_small > 2
+    assign items_per_row_desktop_small = 2
+  endif
+  assign swatch_size = section_st.swatch_size
+  assign swatch_size_min = swatch_size
+  if swatch_size_min > 18
+    assign swatch_size_min = 18
+  endif
+-%}
+{%- capture style -%}
+    --section-pt: {{ section_st.padding_top }}; --section-pb: {{ section_st.padding_bottom }};
+  {%- endcapture -%}
+{%- capture list_style -%}
+    --col-number: {{ section_st.items_per_row_mobile }}; --col-tablet: {{ items_per_row_tablet }};
+    --col-desktop-small: {{ items_per_row_desktop_small }}; --col-desktop: {{ items_per_row }};
+    --col-gap: {{ column_gap_mobile }}px; --col-gap-desktop: {{ column_gap }}px;
+    --swatch-size: {{ section_st.swatch_size }}px;
+  {%- endcapture -%}
+<div
+  class="section{% if section_st.padding_top < 30 %} pt-min{% endif %}{% if section_st.padding_bottom < 30 %} pb-min{% endif %} sec__shop-by-color color-{{ color_scheme }} gradient{{ reset_spacing }}"
+  style="{{ style | strip | strip_newlines }}"
+>
+  <div class="{{ section_width }}">
+    {%- if section_st.heading != blank or section_st.description != blank -%}
+      <div class="section__header mb-33 mb-sm-20 text-{{ section_st.header_alignment }}{% if section_st.section_width == 'full_width' %} px-20{% endif %}">
+        {%- if section_st.heading != blank -%}
+          <motion-element
+            data-motion="{{ scroll_animation }}"
+            data-motion-delay="{{ animate_delay }}"
+            {% if scroll_animation == 'none' %}
+              hold
+            {% endif %}
+            class="block"
+          >
+            <h2 class="section__header-heading heading-letter-spacing {{ header_size }} mt-0{% if section_st.description != blank %} mb-10{% else %} mb-0{% endif %}">
+              {{ section_st.heading }}
+            </h2>
+          </motion-element>
+        {% endif %}
+        {%- if section_st.description != blank -%}
+          {%- assign animate_delay = animate_delay | plus: 50 -%}
+          <motion-element
+            data-motion="{{ scroll_animation }}"
+            data-motion-delay="{{ animate_delay }}"
+            {% if scroll_animation == 'none' %}
+              hold
+            {% endif %}
+            class="section__header-des block rich__text-m0"
+          >
+            {{ section_st.description }}
+          </motion-element>
+        {% endif %}
+      </div>
+    {% endif %}
+    {% if scroll_animation != 'none' %}
+      <motion-items-effect data-motion="{{ scroll_animation }}">
+    {% endif %}
+    <ul
+      class="sec__shop-by-color-list list-unstyled grid grid-cols gap"
+      style="{{ list_style | strip | strip_newlines }}"
+    >
+      {%- for block in section.blocks -%}
+        {%- assign block_st = block.settings -%}
+        <li class="motion-item" {{ block.shopify_attributes }}>
+          <a
+            class="sec__shop-by-color-link border gradient transition-btn px-15 py-10 rounded w-full h-full flex align-center gap-10 heading-color no-underline"
+            style="--swatch-color: {{ block_st.color }}; --rounded-radius: 100px;"
+            {% if block_st.link == blank %}
+              role="link"
+              aria-disabled="true"
+            {% else %}
+              href="{{ block_st.link }}"
+            {% endif %}
+          >
+            <span
+              class="sec__shop-by-color-swatch relative block shrink-0 w-custom h-custom rounded-50"
+              aria-hidden="true"
+              style="--custom-width: clamp({{ swatch_size_min }}px, calc({{ swatch_size_min }}px + ({{ swatch_size }} - {{ swatch_size_min }}) * var(--responsive-rate)), {{ swatch_size }}px); --custom-height: var(--custom-width);"
+            ></span>
+            <span
+              class="sec__shop-by-color-label fs-responsive heading-color flex-1 text-left medium-weight lh-small"
+              style="--fs-min: 12px; --fs-max: 16px;"
+            >
+              {{- block_st.label | escape -}}
+            </span>
+            {%- if block_st.caption != blank -%}
+              <span class="sec__shop-by-color-caption fs-12 lh-small">
+                {{- block_st.caption | escape -}}
+              </span>
+            {%- endif -%}
+          </a>
+        </li>
+      {%- endfor -%}
+    </ul>
+    {% if scroll_animation != 'none' %}
+      </motion-items-effect>
+    {% endif %}
+  </div>
+</div>
+
+{% stylesheet %}
+  .sec__shop-by-color-link:hover {
+    border-color: var(--swatch-color);
+    transform: translateY(-1px);
+  }
+
+  .sec__shop-by-color-swatch {
+    background-color: var(--swatch-color);
+  }
+
+  .sec__shop-by-color-swatch::after {
+    content: '';
+    position: absolute;
+    inset-inline-start: 22%;
+    top: 14%;
+    width: 34%;
+    height: 24%;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.62);
+    filter: blur(1px);
+  }
+
+  .sec__shop-by-color-caption {
+    color: rgba(var(--color-text-rgb), 0.6);
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "t:sections.shop-by-color.name",
+  "tag": "section",
+  "disabled_on": {
+    "groups": ["header", "footer", "custom.overlay"]
+  },
+  "settings": [
+    {
+      "type": "select",
+      "id": "section_width",
+      "label": "t:sections.all.section_width.label",
+      "default": "fluid_container",
+      "options": [
+        {
+          "value": "container",
+          "label": "t:sections.all.section_width.container.label"
+        },
+        {
+          "value": "fluid_container",
+          "label": "t:sections.all.section_width.fluid_container.label"
+        },
+        {
+          "value": "stretch_width",
+          "label": "t:sections.all.section_width.stretch_width.label"
+        },
+        {
+          "value": "full_width",
+          "label": "t:sections.all.section_width.full_width.label"
+        }
+      ]
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "t:sections.all.color_scheme.label",
+      "default": "scheme-1"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.section_header.label"
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "t:sections.all.section_header.heading.label",
+      "default": "Shop by color"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "description",
+      "label": "t:sections.all.section_header.description.label",
+      "default": "Unmatched design—superior performance and customer satisfaction in one."
+    },
+    {
+      "type": "select",
+      "id": "header_size",
+      "label": "t:sections.all.section_header.header_size.label",
+      "default": "medium",
+      "options": [
+        {
+          "value": "small",
+          "label": "t:sections.all.section_header.header_size.small.label"
+        },
+        {
+          "value": "medium",
+          "label": "t:sections.all.section_header.header_size.medium.label"
+        },
+        {
+          "value": "large",
+          "label": "t:sections.all.section_header.header_size.large.label"
+        }
+      ]
+    },
+    {
+      "type": "select",
+      "id": "header_alignment",
+      "label": "t:sections.all.section_header.alignment.label",
+      "default": "center",
+      "options": [
+        {
+          "value": "left",
+          "label": "t:sections.all.section_header.alignment.left.label"
+        },
+        {
+          "value": "center",
+          "label": "t:sections.all.section_header.alignment.center.label"
+        },
+        {
+          "value": "right",
+          "label": "t:sections.all.section_header.alignment.right.label"
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": "t:sections.shop-by-color.settings.color_list.label"
+    },
+    {
+      "type": "range",
+      "id": "items_per_row",
+      "label": "t:sections.all.items.items_per_row.label",
+      "min": 2,
+      "max": 6,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "type": "range",
+      "id": "column_gap",
+      "label": "t:sections.all.items.column_gap.label",
+      "min": 0,
+      "max": 50,
+      "step": 5,
+      "default": 15,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "swatch_size",
+      "label": "t:sections.shop-by-color.settings.color_list.swatch_size.label",
+      "min": 16,
+      "max": 100,
+      "step": 1,
+      "default": 40,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.mobile_options.label"
+    },
+    {
+      "type": "select",
+      "id": "items_per_row_mobile",
+      "label": "t:sections.all.items.items_per_row.label",
+      "default": "2",
+      "options": [
+        {
+          "value": "1",
+          "label": "1"
+        },
+        {
+          "value": "2",
+          "label": "2"
+        }
+      ]
+    },
+    {
+      "type": "header",
+      "content": "t:sections.all.section_padding.label"
+    },
+    {
+      "type": "range",
+      "id": "padding_top",
+      "label": "t:sections.all.section_padding.top.label",
+      "default": 40,
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px"
+    },
+    {
+      "type": "range",
+      "id": "padding_bottom",
+      "label": "t:sections.all.section_padding.bottom.label",
+      "default": 40,
+      "min": 0,
+      "max": 100,
+      "step": 1,
+      "unit": "px"
+    },
+    {
+      "type": "checkbox",
+      "id": "reset_spacing",
+      "label": "t:sections.all.section_padding.reset_spacing.label",
+      "default": false
+    }
+  ],
+  "blocks": [
+    {
+      "type": "color_item",
+      "name": "t:sections.shop-by-color.blocks.color_item.name",
+      "limit": 12,
+      "settings": [
+        {
+          "type": "text",
+          "id": "label",
+          "label": "t:sections.shop-by-color.blocks.color_item.settings.label.label",
+          "default": "Color"
+        },
+        {
+          "type": "text",
+          "id": "caption",
+          "label": "t:sections.shop-by-color.blocks.color_item.settings.caption.label"
+        },
+        {
+          "type": "color",
+          "id": "color",
+          "label": "t:sections.shop-by-color.blocks.color_item.settings.color.label",
+          "default": "#DDA1CC"
+        },
+        {
+          "type": "url",
+          "id": "link",
+          "label": "t:sections.shop-by-color.blocks.color_item.settings.link.label"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "t:sections.shop-by-color.name",
+      "category": "t:categories.collection",
+      "blocks": [
+        {
+          "type": "color_item",
+          "settings": {
+            "label": "Soft Mauve Pink",
+            "caption": "Cream",
+            "color": "#DDA1CC"
+          }
+        },
+        {
+          "type": "color_item",
+          "settings": {
+            "label": "Dusty Lavender",
+            "caption": "Cream",
+            "color": "#8379A3"
+          }
+        },
+        {
+          "type": "color_item",
+          "settings": {
+            "label": "Peachy Pink",
+            "caption": "Sheer",
+            "color": "#FAACBF"
+          }
+        },
+        {
+          "type": "color_item",
+          "settings": {
+            "label": "Powder Pink",
+            "caption": "Jelly",
+            "color": "#F7CFD8"
+          }
+        },
+        {
+          "type": "color_item",
+          "settings": {
+            "label": "Bright Lavender",
+            "caption": "Shimmer",
+            "color": "#CB9DF0"
+          }
+        },
+        {
+          "type": "color_item",
+          "settings": {
+            "label": "Apricot Cream",
+            "caption": "Cream",
+            "color": "#FFCD9D"
+          }
+        },
+        {
+          "type": "color_item",
+          "settings": {
+            "label": "Coral Red",
+            "caption": "Cream",
+            "color": "#F07272"
+          }
+        },
+        {
+          "type": "color_item",
+          "settings": {
+            "label": "Soft Sage",
+            "caption": "Matte",
+            "color": "#99C499"
+          }
+        }
+      ]
+    }
+  ]
+}
+{% endschema %}

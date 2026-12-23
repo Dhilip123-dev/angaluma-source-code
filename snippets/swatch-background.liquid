@@ -1,0 +1,10 @@
+{%- liquid
+  assign swatch_image_width = width | default: 100
+-%}
+{%- if swatch.image -%}
+  url('{{ swatch.image | image_url: width: swatch_image_width }}')
+{%- elsif swatch.color -%}
+  rgb({{ swatch.color.rgb }})
+{%- elsif image -%}
+  url('{{ image | image_url: width: swatch_image_width }}')
+{%- endif -%}

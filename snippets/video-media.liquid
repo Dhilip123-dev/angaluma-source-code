@@ -1,0 +1,94 @@
+{% comment %}
+  Video with a responsive poster that stays visible until playback starts.
+  Accepts: video or external_video, poster_image, poster (fallback URL), ratio,
+  autoplay, controls, eager (poster only), defer (existing theme loading),
+  interactive, class, video_class, poster_width, sizes.
+{% endcomment %}
+{% liquid
+  assign poster_image = poster_image | default: video.preview_image
+  assign media_ratio = ratio | default: video.aspect_ratio | default: poster_image.aspect_ratio | default: '16/9'
+  assign poster_width = poster_width | default: 1100
+  assign poster_type = 'banner'
+  if poster_width <= 600
+    assign poster_type = 'other'
+  endif
+  assign poster_priority = 'auto'
+  if eager
+    assign poster_priority = 'high'
+  endif
+  assign poster_url = poster
+  assign source_url = ''
+  for source in video.sources
+    if source.format == 'mp4'
+      assign source_url = source.url
+      break
+    endif
+  endfor
+  if poster_image != blank
+    assign poster_url = poster_image | image_url: width: poster_width
+  elsif poster_url == blank and external_video.type == 'youtube'
+    assign poster_url = 'https://img.youtube.com/vi/' | append: external_video.id | append: '/hqdefault.jpg'
+  endif
+%}
+<video-section
+  class="video-media block relative w-full h-full overflow-hidden {{ class }}"
+  data-video-media
+  data-video-autoplay="{% if autoplay %}true{% else %}false{% endif %}"
+  style="--aspect-ratio: {{ media_ratio }};"
+>
+  {% if video != blank %}
+    <video
+      class="absolute inset-0 w-full h-full object-fit-cover {{ video_class }}"
+      preload="{% if defer %}none{% else %}metadata{% endif %}"
+      playsinline
+      muted
+      loop
+      width="{{ video.preview_image.width }}"
+      height="{{ video.preview_image.height }}"
+      {% if poster_url != blank %}data-poster="{{ poster_url }}"{% endif %}
+      {% if defer %}data-src="{{ source_url }}"{% endif %}
+      {% if autoplay %}autoplay{% endif %}
+      {% if controls %}controls{% endif %}
+    >
+      {% unless defer %}
+        {% for source in video.sources %}
+          {% if source.format == 'mp4' %}
+            <source src="{{ source.url }}" type="{{ source.mime_type }}">
+          {% endif %}
+        {% endfor %}
+      {% endunless %}
+    </video>
+  {% elsif external_video != blank %}
+    {% if defer %}
+      <div class="lazy-video-link absolute inset-0 w-full h-full" data-video-id="{{ external_video.id }}" data-video-type="{{ external_video.type }}"></div>
+    {% elsif external_video.type == 'youtube' %}
+      <iframe
+        src="https://www.youtube.com/embed/{{ external_video.id }}?enablejsapi=1&controls=1&autoplay={% if autoplay %}1{% else %}0{% endif %}&mute={% if autoplay %}1{% else %}0{% endif %}&playsinline=1&loop=1&playlist={{ external_video.id }}"
+        class="js-youtube absolute inset-0 w-full h-full border-0"
+        title="{{ 'accessibility.play_video' | t | escape }}"
+        allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    {% else %}
+      <iframe
+        src="https://player.vimeo.com/video/{{ external_video.id }}?autoplay={% if autoplay %}1{% else %}0{% endif %}&muted={% if autoplay %}1{% else %}0{% endif %}&loop=1&controls=1"
+        class="js-vimeo absolute inset-0 w-full h-full border-0"
+        title="{{ 'accessibility.play_video' | t | escape }}"
+        allow="autoplay; encrypted-media; fullscreen; picture-in-picture"
+        allowfullscreen
+      ></iframe>
+    {% endif %}
+  {% endif %}
+  {% if poster_image != blank %}
+    {% render 'responsive-image', type: poster_type, image: poster_image, image_alt: '', no_animate: true, lazy_load: eager, fetchpriority: poster_priority, sizes: sizes, class: 'video-thumbnail absolute inset-0 w-full h-full object-fit-cover pointer-none' %}
+  {% elsif poster_url != blank %}
+    <img class="video-thumbnail absolute inset-0 w-full h-full object-fit-cover pointer-none" src="{{ poster_url }}" loading="{% if eager %}eager{% else %}lazy{% endif %}" fetchpriority="{{ poster_priority }}" width="640" height="360" alt="">
+  {% else %}
+    {% render 'placeholder-render', class: 'video-thumbnail absolute inset-0 w-full h-full pointer-none' %}
+  {% endif %}
+  {% if interactive != false %}
+    <button type="button" class="absolute end-15 bottom-15 z-2 inline-flex content-center w-44 h-44 p-0 border rounded-50 bg-white color-dark pointer pointer-events-auto" data-video-play aria-label="{{ 'accessibility.play_video' | t | escape }}">
+      {% render 'icon-play' %}
+    </button>
+  {% endif %}
+</video-section>

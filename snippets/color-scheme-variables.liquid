@@ -1,0 +1,32 @@
+{%- liquid
+  assign color_background = scheme.settings.background | default: '#FFFFFF'
+  assign color_primary = scheme.settings.primary_color | default: '#D0473E'
+  assign color_text = scheme.settings.text_color | default: '#444444'
+  assign color_heading = scheme.settings.heading_color | default: '#111111'
+  assign button_background = scheme.settings.btn_primary_background | default: '#111111'
+  assign button_hover_background = scheme.settings.btn_primary_hover_background | default: '#000000'
+-%}
+--color-background: {{ color_background }};
+--gradient-background: {{ scheme.settings.background_gradient | default: color_background }};
+--color-primary: {{ color_primary }};
+--color-primary-rgb: {{ color_primary | color_extract: 'red' }}, {{ color_primary | color_extract: 'green' }}, {{ color_primary | color_extract: 'blue' }};
+--color-text: {{ color_text }};
+--color-text-rgb: {{ color_text | color_extract: 'red' }}, {{ color_text | color_extract: 'green' }}, {{ color_text | color_extract: 'blue' }};
+--color-heading: {{ color_heading }};
+--color-heading-rgb: {{ color_heading | color_extract: 'red' }}, {{ color_heading | color_extract: 'green' }}, {{ color_heading | color_extract: 'blue' }};
+--color-link: {{ color_text }};
+--color-link-hover: {{ color_primary }};
+--color-border: {{ scheme.settings.border_color | default: '#EBEBEB' }};
+--btn-primary-color: {{ scheme.settings.btn_primary_color | default: '#FFFFFF' }};
+--btn-primary-hover-color: {{ scheme.settings.btn_primary_hover_color | default: '#FFFFFF' }};
+--btn-primary-bg-color: {{ button_background }};
+--btn-primary-bg-graident-color: {{ scheme.settings.btn_primary_gradient | default: button_background }};
+--btn-primary-hover-bg-color: {{ button_hover_background }};
+--btn-primary-hover-bg-color-graident: {{ scheme.settings.btn_primary_hover_background_gradient | default: button_hover_background }};
+--btn-outline-color: {{ scheme.settings.btn_outline_color | default: '#111111' }};
+--btn-outline-border-color: {{ scheme.settings.btn_outline_border_color | default: '#111111' }};
+--btn-link-color: {{ scheme.settings.button_link_color | default: '#111111' }};
+--btn-link-hover-color: {{ scheme.settings.button_link_hover_color | default: '#111111' }};
+--input-color: var(--color-text);
+--input-placeholder-color: rgba(var(--color-heading-rgb), 0.55);
+--input-bg: {{ color_background | color_modify: 'alpha', 0.6 }};

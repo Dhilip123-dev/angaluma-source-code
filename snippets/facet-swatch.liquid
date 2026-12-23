@@ -1,0 +1,29 @@
+{%- comment -%}
+  Renders the decorative swatch of a filter value. The caller prints the value name.
+  Accepts:
+  - value: {Object} filter_value
+  - legacy_color: {Boolean} fall back to the value name as a CSS color when there is no swatch data
+  - image_filter: {Boolean} large square thumbnail for filters with `presentation == 'image'`
+  - class: {String} extra classes
+{%- endcomment -%}
+{%- capture swatch_background -%}
+  {%- if image_filter and value.image -%}
+    {%- render 'swatch-background', image: value.image, width: 240 -%}
+  {%- else -%}
+    {%- render 'swatch-background', swatch: value.swatch, image: value.image -%}
+  {%- endif -%}
+{%- endcapture -%}
+{%- if swatch_background != blank -%}
+  <span
+    aria-hidden="true"
+    class="product__color-swatch shrink-0 relative block{% if image_filter %} facet-swatch--image{% else %} rounded-50{% endif %} {{ class }}"
+    style="--swatch--background: {{ swatch_background | escape }};"
+  ></span>
+{%- elsif legacy_color -%}
+  <span
+    aria-hidden="true"
+    class="product__color-swatches--js custom__color-swatches--{{ value.label | handleize }} {{ value.value | handleize }} clrbox product__color-swatch relative block rounded-50 {{ class }}"
+    data-color="{{ value.label | downcase | escape }}"
+    style="background-color:{{ value.value | downcase | escape }};"
+  ></span>
+{%- endif -%}
