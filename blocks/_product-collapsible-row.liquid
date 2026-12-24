@@ -4,11 +4,17 @@
   assign section_st = section.settings
   assign enable_skeleton_loading = section_st.enable_skeleton_loading
   assign row_icon = block_st.icon | default: 'none'
+  if block_st.border_width == blank
+    assign border_width = 1
+  else
+    assign border_width = block_st.border_width | plus: 0
+  endif
 %}
 <collapsible-block
   tabindex="0"
   {{ block.shopify_attributes }}
-  class="bls-toggle product-collapsible-row {% if block_st.open == true %} active {% endif %} relative border-bottom block{% if enable_skeleton_loading %} skeleton-loading{% endif %}"
+  style="--row-border-width: {{ border_width }}px;"
+  class="bls-toggle product-collapsible-row{% if border_width > 0 %} border-bottom{% else %} product-collapsible-row--no-border{% endif %}{% if block_st.open == true %} active{% endif %} relative block{% if enable_skeleton_loading %} skeleton-loading{% endif %}"
 >
   <h3 class="my-0 pointer relative collapsible-heading product-collapsible-row__heading">
     <span class="product-collapsible-row__title-wrap">
@@ -110,6 +116,17 @@
       "id": "open",
       "default": false,
       "label": "t:sections.main-product.blocks.collapsible_row.settings.open.label"
+    },
+    {
+      "type": "range",
+      "id": "border_width",
+      "label": "Border width",
+      "default": 1,
+      "min": 0,
+      "max": 10,
+      "step": 0.5,
+      "unit": "px",
+      "info": "Set to 0 to hide the border."
     }
   ],
   "presets": [

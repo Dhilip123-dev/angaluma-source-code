@@ -59,6 +59,18 @@
 }
 
 /* Product collapsible rows */
+.product-collapsible-row {
+  border-bottom: var(--row-border-width, 1px) solid var(--color-border);
+}
+.product-collapsible-row.product-collapsible-row--no-border {
+  border-bottom: 0;
+}
+.product-detail__information .product-collapsible-row:first-of-type .product-collapsible-row__heading {
+  border-top-width: var(--row-border-width, 1px);
+}
+.product-detail__information .product-collapsible-row.product-collapsible-row--no-border:first-of-type .product-collapsible-row__heading {
+  border-top: 0;
+}
 .product-collapsible-row .product-collapsible-row__heading {
   font-family: var(--body-font);
   font-size: 1.45rem;
