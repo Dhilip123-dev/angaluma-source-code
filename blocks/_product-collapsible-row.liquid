@@ -3,14 +3,64 @@
   assign product = closest.product
   assign section_st = section.settings
   assign enable_skeleton_loading = section_st.enable_skeleton_loading
+  assign row_icon = block_st.icon | default: 'none'
 %}
 <collapsible-block
   tabindex="0"
   {{ block.shopify_attributes }}
-  class="bls-toggle {% if block_st.open == true %} active {% endif %} relative border-bottom block{% if enable_skeleton_loading %} skeleton-loading{% endif %}"
+  class="bls-toggle product-collapsible-row {% if block_st.open == true %} active {% endif %} relative border-bottom block{% if enable_skeleton_loading %} skeleton-loading{% endif %}"
 >
-  <h3 class="h6 my-0 pointer py-17 relative collapsible-heading heading-letter-spacing">
-    {{- block_st.heading }}
+  <h3 class="my-0 pointer relative collapsible-heading product-collapsible-row__heading">
+    <span class="product-collapsible-row__title-wrap">
+      {%- if row_icon != 'none' -%}
+        <span class="product-collapsible-row__icon" aria-hidden="true">
+          {%- case row_icon -%}
+            {%- when 'info' -%}
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M12 10.5v5.5"/>
+                <circle cx="12" cy="7.5" r="0.6" fill="currentColor" stroke="none"/>
+              </svg>
+            {%- when 'truck' -%}
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 7h11v9H2z"/>
+                <path d="M13 10h4l3 3v3h-7z"/>
+                <circle cx="6.5" cy="17.5" r="1.8"/>
+                <circle cx="16.5" cy="17.5" r="1.8"/>
+              </svg>
+            {%- when 'globe' -%}
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="M3.6 9h16.8M3.6 15h16.8"/>
+                <path d="M12 3a13.5 13.5 0 0 1 0 18M12 3a13.5 13.5 0 0 0 0 18"/>
+              </svg>
+            {%- when 'return' -%}
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+                <path d="M3 3v5h5"/>
+                <path d="M9.5 12h5"/>
+              </svg>
+            {%- when 'disclaimer' -%}
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"/>
+                <path d="M12 8v4"/>
+                <circle cx="12" cy="15.5" r="0.6" fill="currentColor" stroke="none"/>
+              </svg>
+            {%- when 'package' -%}
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z"/>
+                <path d="M12 12 4 7.5M12 12l8-4.5M12 12v9"/>
+              </svg>
+            {%- when 'shield' -%}
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3 4.5 6.2v5.6c0 4.6 3.2 8.2 7.5 9.2 4.3-1 7.5-4.6 7.5-9.2V6.2L12 3Z"/>
+                <path d="m9.2 12 2 2 3.8-4"/>
+              </svg>
+          {%- endcase -%}
+        </span>
+      {%- endif -%}
+      <span class="product-collapsible-row__label">{{- block_st.heading -}}</span>
+    </span>
     <span class="open-children-toggle absolute inset-0 flex flex-end pointer">
       <span class="icon_plus-animation"> </span>
     </span>
@@ -21,7 +71,7 @@
       style="display: none;"
     {% endif %}
   >
-    <div class="collapsible-content_inner mb-12 rich__text-mt-0{% if block_st.use_product_description == true %} product_description{% endif %}">
+    <div class="collapsible-content_inner product-collapsible-row__content mb-14 rich__text-mt-0{% if block_st.use_product_description == true %} product_description{% endif %}">
       {% if block_st.use_product_description == true %}
         {%- if product != blank -%}
           {{ product.description }}
@@ -39,6 +89,22 @@
   "name": "t:blocks.general.collapsible_row.name",
   "tag": null,
   "settings": [
+    {
+      "type": "select",
+      "id": "icon",
+      "label": "Icon",
+      "default": "none",
+      "options": [
+        { "value": "none", "label": "None" },
+        { "value": "info", "label": "Info" },
+        { "value": "truck", "label": "Shipping truck" },
+        { "value": "globe", "label": "International / Globe" },
+        { "value": "return", "label": "Return & Exchange" },
+        { "value": "disclaimer", "label": "Disclaimer" },
+        { "value": "package", "label": "Package" },
+        { "value": "shield", "label": "Shield / Quality" }
+      ]
+    },
     {
       "type": "text",
       "id": "heading",

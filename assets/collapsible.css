@@ -57,3 +57,42 @@
 .active .open-children-toggle  .icon_plus-animation::after {
   transform: rotate(180deg);
 }
+
+/* Product collapsible rows */
+.product-collapsible-row .product-collapsible-row__heading {
+  font-family: var(--body-font);
+  font-size: 1.45rem;
+  font-weight: 400;
+  line-height: 1.4;
+  letter-spacing: 0;
+  color: var(--color-heading, #29231f);
+  padding-block: 14px;
+  padding-inline-end: 36px;
+}
+.product-collapsible-row__title-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+.product-collapsible-row__icon {
+  flex: 0 0 18px;
+  width: 18px;
+  height: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text, #514943);
+}
+.product-collapsible-row__content {
+  font-size: 1.4rem;
+  line-height: 1.65;
+  color: var(--color-text, #514943);
+}
+.product-collapsible-row .icon_plus-animation::before,
+.product-collapsible-row .icon_plus-animation::after {
+  width: 11px;
+}
+.product-collapsible-row.active .open-children-toggle .icon_plus-animation::after {
+  opacity: 0;
+  transform: rotate(180deg);
+}

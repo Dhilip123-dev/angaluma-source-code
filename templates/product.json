@@ -168,9 +168,22 @@
           },
           "blocks": {}
         },
+        "shipping_information_default": {
+          "type": "_product-shipping-info",
+          "settings": {
+            "show_delivery_estimation": true,
+            "delivery_text": "Estimated Delivery within INDIA between",
+            "deliver_in": "4",
+            "date_format": "%A %d %B",
+            "show_shipping_text": true,
+            "shipping_text": "<p>Estimated <strong>INTERNATIONAL</strong> Shipping - <strong>Approx. 10 days</strong></p>"
+          },
+          "blocks": {}
+        },
         "collapsible_row_m3g6f8": {
           "type": "_product-collapsible-row",
           "settings": {
+            "icon": "info",
             "heading": "Description",
             "content": "",
             "use_product_description": true,
@@ -181,6 +194,7 @@
         "collapsible_row_eLaQpR": {
           "type": "_product-collapsible-row",
           "settings": {
+            "icon": "truck",
             "heading": "Shipping and Returns",
             "content": "<p>We offer fast and reliable shipping for all our clothing items. Orders are processed within <strong>1-2 business days</strong> and shipped via standard delivery, which typically takes 3-5 business days.</p><p>Express shipping options are also available at checkout for an additional fee, ensuring your fashion essentials arrive even sooner. Enjoy <strong>free shipping</strong> on orders<strong> over $150</strong>. For any questions regarding your order, please contact our customer service team for assistance.</p>",
             "use_product_description": false,
@@ -191,6 +205,7 @@
         "collapsible_row_DA4FUC": {
           "type": "_product-collapsible-row",
           "settings": {
+            "icon": "return",
             "heading": "Return Policies",
             "content": "<p>Provided the conditions in our refund policy have been met, refunds will be processed using the original form of payment. You can return an item purchased online by posting it to us. Please contact customer service for return address. Please note that delivery costs will be excluded from the refund unless goods are returned in accordance with your statutory rights (e.g. they are faulty or not as ordered).</p><ul><li>The items with the original receipt are returned within 30 days of purchase. </li><li>Items must be in the original condition as purchased with all labels/tickets attached.</li></ul><p>Provided the conditions in our refund policy have been met, refunds will be processed using the original form of payment. You can return an item purchased online by posting it to us. Please contact customer service for return address. Please note that delivery costs will be excluded from the refund unless goods are returned in accordance with your statutory rights (e.g. they are faulty or not as ordered).</p>",
             "use_product_description": false,
@@ -230,6 +245,7 @@
         "more_colors_3zmxGq",
         "product_meta_kiKPhW",
         "trust_badge_qKXhpg",
+        "shipping_information_default",
         "collapsible_row_m3g6f8",
         "collapsible_row_eLaQpR",
         "collapsible_row_DA4FUC",
