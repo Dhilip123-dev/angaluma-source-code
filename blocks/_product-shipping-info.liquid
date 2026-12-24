@@ -4,6 +4,8 @@
   assign enable_skeleton_loading = section_st.enable_skeleton_loading
   assign show_estimation = block_st.show_delivery_estimation
   assign show_shipping = block_st.show_shipping_text
+  assign delivery_icon = block_st.delivery_icon | default: 'bag_clock'
+  assign shipping_icon = block_st.shipping_icon | default: 'globe'
   assign deliver_days = block_st.deliver_in | strip | plus: 0
   if deliver_days < 0
     assign deliver_days = 0
@@ -33,14 +35,13 @@
   >
     {% if show_estimation %}
       <div class="product-shipping-info__row">
-        <span class="product-shipping-info__icon" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M6 8h12l1 12H5L6 8Z"/>
-            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
-            <circle cx="17.5" cy="17.5" r="4" fill="var(--color-background, #fff)"/>
-            <path d="M17.5 15.8v1.9l1.2.8"/>
-          </svg>
-        </span>
+        {% render 'product-row-icon',
+          icon: delivery_icon,
+          icon_image: block_st.delivery_icon_image,
+          custom_svg: block_st.delivery_custom_svg,
+          icon_size: block_st.icon_size,
+          wrapper_class: 'product-shipping-info__icon'
+        %}
         <span class="product-shipping-info__text">
           {{- block_st.delivery_text | escape -}}
           {% if block_st.delivery_text != blank %} {% endif %}
@@ -53,13 +54,13 @@
 
     {% if show_shipping and block_st.shipping_text != blank %}
       <div class="product-shipping-info__row">
-        <span class="product-shipping-info__icon" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="9"/>
-            <path d="M3.6 9h16.8M3.6 15h16.8"/>
-            <path d="M12 3a13.5 13.5 0 0 1 0 18M12 3a13.5 13.5 0 0 0 0 18"/>
-          </svg>
-        </span>
+        {% render 'product-row-icon',
+          icon: shipping_icon,
+          icon_image: block_st.shipping_icon_image,
+          custom_svg: block_st.shipping_custom_svg,
+          icon_size: block_st.icon_size,
+          wrapper_class: 'product-shipping-info__icon'
+        %}
         <div class="product-shipping-info__text rich__text-m0">
           {{ block_st.shipping_text }}
         </div>
@@ -84,12 +85,25 @@
       gap: 10px;
     }
     .product-shipping-info__icon {
-      flex: 0 0 18px;
+      flex: 0 0 var(--row-icon-size, 18px);
+      width: var(--row-icon-size, 18px);
+      height: var(--row-icon-size, 18px);
       display: inline-flex;
       align-items: center;
       justify-content: center;
       margin-top: 2px;
       color: var(--color-text, #514943);
+    }
+    .product-shipping-info__icon svg,
+    .product-shipping-info__icon img {
+      width: 100%;
+      height: 100%;
+      max-width: 100%;
+      max-height: 100%;
+      display: block;
+    }
+    .product-shipping-info__icon img {
+      object-fit: contain;
     }
     .product-shipping-info__text {
       flex: 1 1 auto;
@@ -171,11 +185,54 @@
   "tag": null,
   "settings": [
     {
+      "type": "range",
+      "id": "icon_size",
+      "label": "Icon size",
+      "default": 18,
+      "min": 12,
+      "max": 36,
+      "step": 1,
+      "unit": "px"
+    },
+    {
+      "type": "header",
+      "content": "Delivery estimation"
+    },
+    {
       "type": "checkbox",
       "id": "show_delivery_estimation",
       "default": true,
       "label": "Show delivery estimation",
       "info": "Calculates delivery window from today's date (+/- 2 days)."
+    },
+    {
+      "type": "image_picker",
+      "id": "delivery_icon_image",
+      "label": "Delivery icon image",
+      "info": "Optional. Takes priority over Custom SVG and Preset icon."
+    },
+    {
+      "type": "textarea",
+      "id": "delivery_custom_svg",
+      "label": "Delivery custom SVG",
+      "info": "Optional. Paste <svg>...</svg> markup (overrides Preset icon)."
+    },
+    {
+      "type": "select",
+      "id": "delivery_icon",
+      "label": "Delivery preset icon",
+      "default": "bag_clock",
+      "options": [
+        { "value": "none", "label": "None" },
+        { "value": "bag_clock", "label": "Delivery bag" },
+        { "value": "truck", "label": "Shipping truck" },
+        { "value": "package", "label": "Package" },
+        { "value": "info", "label": "Info" },
+        { "value": "globe", "label": "International / Globe" },
+        { "value": "return", "label": "Return & Exchange" },
+        { "value": "disclaimer", "label": "Disclaimer" },
+        { "value": "shield", "label": "Shield / Quality" }
+      ]
     },
     {
       "type": "text",
@@ -198,10 +255,43 @@
       "info": "Example: %A %d %B (Friday 25 December), %b %d (Dec 25), %m/%d (12/25)"
     },
     {
+      "type": "header",
+      "content": "Shipping text"
+    },
+    {
       "type": "checkbox",
       "id": "show_shipping_text",
       "default": true,
       "label": "Show Shipping text"
+    },
+    {
+      "type": "image_picker",
+      "id": "shipping_icon_image",
+      "label": "Shipping icon image",
+      "info": "Optional. Takes priority over Custom SVG and Preset icon."
+    },
+    {
+      "type": "textarea",
+      "id": "shipping_custom_svg",
+      "label": "Shipping custom SVG",
+      "info": "Optional. Paste <svg>...</svg> markup (overrides Preset icon)."
+    },
+    {
+      "type": "select",
+      "id": "shipping_icon",
+      "label": "Shipping preset icon",
+      "default": "globe",
+      "options": [
+        { "value": "none", "label": "None" },
+        { "value": "globe", "label": "International / Globe" },
+        { "value": "truck", "label": "Shipping truck" },
+        { "value": "bag_clock", "label": "Delivery bag" },
+        { "value": "package", "label": "Package" },
+        { "value": "info", "label": "Info" },
+        { "value": "return", "label": "Return & Exchange" },
+        { "value": "disclaimer", "label": "Disclaimer" },
+        { "value": "shield", "label": "Shield / Quality" }
+      ]
     },
     {
       "type": "richtext",

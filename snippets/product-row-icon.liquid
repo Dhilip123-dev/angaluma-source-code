@@ -1,0 +1,87 @@
+{% comment %}
+  Renders an icon for product collapsible and shipping info rows.
+  Priority: uploaded icon_image -> pasted custom_svg -> preset icon.
+{% endcomment %}
+{%- liquid
+  assign size_px = icon_size | default: 18 | plus: 0
+  if size_px < 10
+    assign size_px = 18
+  endif
+  assign img_width = size_px | times: 2
+  assign custom_svg_clean = custom_svg | strip
+  assign preset_icon = icon | default: 'none'
+  assign has_icon = false
+  if icon_image != blank or custom_svg_clean != blank
+    assign has_icon = true
+  elsif preset_icon != 'none' and preset_icon != blank
+    assign has_icon = true
+  endif
+-%}
+{%- if has_icon -%}
+  <span
+    class="{{ wrapper_class }}"
+    style="--row-icon-size: {{ size_px }}px;"
+    aria-hidden="true"
+  >
+    {%- if icon_image != blank -%}
+      {{-
+        icon_image
+        | image_url: width: img_width
+        | image_tag: loading: 'lazy', alt: '', class: 'product-row-icon__img'
+      -}}
+    {%- elsif custom_svg_clean != blank -%}
+      {{ custom_svg_clean }}
+    {%- else -%}
+      {%- case preset_icon -%}
+        {%- when 'bag_clock' -%}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 8h12l1 12H5L6 8Z"/>
+            <path d="M9 8V6a3 3 0 0 1 6 0v2"/>
+            <circle cx="17.5" cy="17.5" r="4" fill="var(--color-background, #fff)"/>
+            <path d="M17.5 15.8v1.9l1.2.8"/>
+          </svg>
+        {%- when 'info' -%}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M12 10.5v5.5"/>
+            <circle cx="12" cy="7.5" r="0.6" fill="currentColor" stroke="none"/>
+          </svg>
+        {%- when 'truck' -%}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2 7h11v9H2z"/>
+            <path d="M13 10h4l3 3v3h-7z"/>
+            <circle cx="6.5" cy="17.5" r="1.8"/>
+            <circle cx="16.5" cy="17.5" r="1.8"/>
+          </svg>
+        {%- when 'globe' -%}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M3.6 9h16.8M3.6 15h16.8"/>
+            <path d="M12 3a13.5 13.5 0 0 1 0 18M12 3a13.5 13.5 0 0 0 0 18"/>
+          </svg>
+        {%- when 'return' -%}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 12a9 9 0 1 0 3-6.7L3 8"/>
+            <path d="M3 3v5h5"/>
+            <path d="M9.5 12h5"/>
+          </svg>
+        {%- when 'disclaimer' -%}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"/>
+            <path d="M12 8v4"/>
+            <circle cx="12" cy="15.5" r="0.6" fill="currentColor" stroke="none"/>
+          </svg>
+        {%- when 'package' -%}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3 4 7.5v9L12 21l8-4.5v-9L12 3Z"/>
+            <path d="M12 12 4 7.5M12 12l8-4.5M12 12v9"/>
+          </svg>
+        {%- when 'shield' -%}
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 3 4.5 6.2v5.6c0 4.6 3.2 8.2 7.5 9.2 4.3-1 7.5-4.6 7.5-9.2V6.2L12 3Z"/>
+            <path d="m9.2 12 2 2 3.8-4"/>
+          </svg>
+      {%- endcase -%}
+    {%- endif -%}
+  </span>
+{%- endif -%}
