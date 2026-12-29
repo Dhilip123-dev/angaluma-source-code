@@ -161,16 +161,30 @@
   }
 }
 
-/* Angaluma Scrollbar Color */
+/* Angaluma Scrollbar Color (Chrome, Edge, Safari) */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #f5f5f5;
+}
+
 ::-webkit-scrollbar-thumb {
   background-color: #cb2828;
+  border-radius: 999px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background-color: #cb2828;
+  background-color: #a81f1f;
 }
 
-/* Firefox Browser */
-* {
-  scrollbar-color: #cb2828 auto;
+/* Firefox & Browsers without ::-webkit-scrollbar */
+@supports (scrollbar-color: #cb2828 #f5f5f5) and (not selector(::-webkit-scrollbar)) {
+  html,
+  * {
+    scrollbar-color: #cb2828 #f5f5f5;
+    scrollbar-width: thin;
+  }
 }
