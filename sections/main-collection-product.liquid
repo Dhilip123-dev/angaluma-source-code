@@ -35,12 +35,79 @@
     assign view = page_query_string | split: 'view=' | last | split: '&' | first
   endif
   assign scroll_animation = settings.scroll_animation
+  assign show_collection_description = true
+  if section_st.show_collection_description == false
+    assign show_collection_description = false
+  endif
   if section.blocks.size < 1
     assign enable_filtering = false
   else
     assign column = products_column | plus: 1
   endif
 -%}
+{%- style -%}
+  #shopify-section-{{ section.id }} .collection-main__description {
+    padding-top: 2px;
+    margin-bottom: 2.4rem;
+    font-size: 1.5rem;
+    line-height: 1.7;
+    color: var(--color-text);
+  }
+  #shopify-section-{{ section.id }} .collection-main__description :is(p, ul, ol):first-child {
+    margin-top: 0;
+  }
+  #shopify-section-{{ section.id }} .collection-main__description :is(p, ul, ol):last-child {
+    margin-bottom: 0;
+  }
+  #shopify-section-{{ section.id }} .collection-main__description p {
+    margin: 0;
+  }
+  #shopify-section-{{ section.id }} .collection-main__description p + p,
+  #shopify-section-{{ section.id }} .collection-main__description p + ul,
+  #shopify-section-{{ section.id }} .collection-main__description p + ol {
+    margin-top: 1.2rem;
+  }
+  #shopify-section-{{ section.id }} .collection-main__description :is(strong, b) {
+    color: var(--color-heading);
+    font-weight: 600;
+  }
+  #shopify-section-{{ section.id }} .collection-main__description a {
+    color: var(--color-heading);
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    transition: opacity 0.2s ease;
+  }
+  #shopify-section-{{ section.id }} .collection-main__description a:hover {
+    opacity: 0.75;
+  }
+  #shopify-section-{{ section.id }} .collection-main__description :is(blockquote, .collection-callout) {
+    margin: 1.6rem 0 0;
+    padding: 1.4rem 1.8rem;
+    background: #faf5ef;
+    border: 1px solid color-mix(in srgb, var(--border-color-base, #e5e5e5) 75%, #d9c8b4);
+    border-radius: var(--rounded-radius, 8px);
+    font-size: 1.45rem;
+    font-weight: var(--body-weight, 400);
+    letter-spacing: normal;
+    line-height: 1.6;
+    color: var(--color-heading);
+    font-style: normal;
+  }
+  #shopify-section-{{ section.id }} .collection-main__description :is(blockquote, .collection-callout):first-child {
+    margin-top: 0;
+  }
+  @media (max-width: 1024.98px) {
+    #shopify-section-{{ section.id }} .collection-main__description {
+      padding-top: 0;
+      margin-bottom: 2rem;
+      font-size: 1.4rem;
+    }
+    #shopify-section-{{ section.id }} .collection-main__description :is(blockquote, .collection-callout) {
+      padding: 1.2rem 1.4rem;
+      font-size: 1.35rem;
+    }
+  }
+{%- endstyle -%}
 {%- capture style_padding -%}
 --section-pt: {{ section_st.padding_top }}; --section-pb: {{ section_st.padding_bottom }};
 {%- endcapture -%}
@@ -93,6 +160,11 @@
             default_filter: default_filter,
             collection_url: collection.url
           -%}
+        {% endif %}
+        {%- if show_collection_description and collection.description != blank -%}
+          <div class="collection-main__description rich__text-m0">
+            {{ collection.description }}
+          </div>
         {% endif %}
         {%- render 'collection-toolbar',
           section_st: section_st,
@@ -393,6 +465,12 @@
     {
       "type": "header",
       "content": "t:sections.collection-main.settings.header.toolbar"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_collection_description",
+      "label": "Show collection description above products",
+      "default": true
     },
     {
       "type": "checkbox",
