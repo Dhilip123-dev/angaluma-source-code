@@ -36,6 +36,33 @@
   assign autorotate_speed = section_st.autorotate_speed
   assign reveal = section_st.reveal
   assign scroll_animation = settings.scroll_animation
+  assign view_all_href = section_st.collection.url | default: '' | strip
+  if view_all_href != blank and view_all_href != '#' and view_all_href contains '/collections/'
+    unless view_all_href contains '/products/' or view_all_href contains 'filter.v.availability='
+      if view_all_href contains '?'
+        assign view_all_href = view_all_href | append: '&filter.v.availability=1'
+      else
+        assign view_all_href = view_all_href | append: '?filter.v.availability=1'
+      endif
+    endunless
+  endif
+  assign raw_banner = banner_link | default: '' | strip
+  assign banner_href = raw_banner
+  if raw_banner != blank and raw_banner != '#' and raw_banner contains '/collections/'
+    unless raw_banner contains '/products/' or raw_banner contains 'filter.v.availability='
+      assign hash_parts = raw_banner | split: '#'
+      assign base_part = hash_parts | first
+      if base_part contains '?'
+        assign banner_href = base_part | append: '&filter.v.availability=1'
+      else
+        assign banner_href = base_part | append: '?filter.v.availability=1'
+      endif
+      if hash_parts.size > 1
+        assign fragment = raw_banner | remove_first: base_part
+        assign banner_href = banner_href | append: fragment
+      endif
+    endunless
+  endif
 -%}
 {%- capture style -%}
   --section-pt: {{ section_st.padding_top }}; --section-pb: {{ section_st.padding_bottom }};
@@ -110,7 +137,7 @@
         {% if show_view_all_button and section_st.header_alignment != 'center' %}
           <a
             class="btn_view-all no-underline inline-flex btn-link"
-            href="{{ section_st.collection.url }}"
+            href="{{ view_all_href }}"
             aria-label="{{ button_label }}"
           >
             {{- 'general.view_all' | t -}}
@@ -185,7 +212,7 @@
         <div class="text-center mt-30">
           <a
             class="inline-flex no-underline btn-primary"
-            href="{{ section_st.collection.url }}"
+            href="{{ view_all_href }}"
             aria-label="{{- 'general.view_all' | t -}}"
           >
             {{- 'general.view_all' | t -}}
@@ -252,7 +279,7 @@
         {% if banner_link == blank or banner_type != 'image' %}
           role="link" aria-disabled="true"
         {% else %}
-          href="{{ banner_link }}"
+          href="{{ banner_href }}"
         {% endif %}
       >
         {% if banner_image == blank and video_url == blank and local_video == blank %}

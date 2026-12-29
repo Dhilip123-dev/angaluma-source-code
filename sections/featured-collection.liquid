@@ -51,6 +51,16 @@
   assign end_time = section_st.end_time
   assign timer_style = section_st.timer_style
   assign animate_delay = 0
+  assign view_all_href = section_st.collection.url | default: '' | strip
+  if view_all_href != blank and view_all_href != '#' and view_all_href contains '/collections/'
+    unless view_all_href contains '/products/' or view_all_href contains 'filter.v.availability='
+      if view_all_href contains '?'
+        assign view_all_href = view_all_href | append: '&filter.v.availability=1'
+      else
+        assign view_all_href = view_all_href | append: '?filter.v.availability=1'
+      endif
+    endunless
+  endif
 -%}
 {% if enable_collection_deal %}
   {{ 'countdown.css' | asset_url | stylesheet_tag }}
@@ -114,7 +124,7 @@
         {% if show_view_all_button and section_st.header_alignment != 'center' and enable_collection_deal == false %}
           <a
             class="btn_view-all no-underline inline-flex btn-link"
-            href="{{ section_st.collection.url }}"
+            href="{{ view_all_href }}"
             aria-label="{{ button_label }}"
           >
             {{- 'general.view_all' | t -}}
@@ -332,7 +342,7 @@
         <div class="text-center mt-30 {% if show == false %}hidden{% endif %}">
           <a
             class="inline-flex no-underline btn-primary"
-            href="{{ section_st.collection.url }}"
+            href="{{ view_all_href }}"
             aria-label="{{- 'general.view_all' | t -}}"
           >
             {{- 'general.view_all' | t -}}
@@ -342,7 +352,7 @@
         <div class="text-center mt-30">
           <a
             class="inline-flex no-underline btn-primary"
-            href="{{ section_st.collection.url }}"
+            href="{{ view_all_href }}"
             aria-label="{{- 'general.view_all' | t -}}"
           >
             {{- 'general.view_all' | t -}}

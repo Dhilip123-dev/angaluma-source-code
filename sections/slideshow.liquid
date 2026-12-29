@@ -265,11 +265,30 @@
                           class="sec__content-btn {{ animate }} align-center flex flex-wrap gap-15 justify-content-{{ block_st.content_alignment_mobile }} justify-content-md-{{ block_st.content_alignment }}"
                         >
                           {% if block_st.first_button_label != blank %}
+                            {%- liquid
+                              assign raw_btn = block_st.first_button_link | default: '' | strip
+                              assign first_btn_href = raw_btn
+                              if raw_btn != blank and raw_btn != '#' and raw_btn contains '/collections/'
+                                unless raw_btn contains '/products/' or raw_btn contains 'filter.v.availability='
+                                  assign hash_parts = raw_btn | split: '#'
+                                  assign base_part = hash_parts | first
+                                  if base_part contains '?'
+                                    assign first_btn_href = base_part | append: '&filter.v.availability=1'
+                                  else
+                                    assign first_btn_href = base_part | append: '?filter.v.availability=1'
+                                  endif
+                                  if hash_parts.size > 1
+                                    assign fragment = raw_btn | remove_first: base_part
+                                    assign first_btn_href = first_btn_href | append: fragment
+                                  endif
+                                endunless
+                              endif
+                            -%}
                             <a
                               {% if block_st.first_button_link == blank %}
                                 role="link" aria-disabled="true"
                               {% else %}
-                                href="{{ block_st.first_button_link | default: "#" }}"
+                                href="{{ first_btn_href | default: '#' }}"
                               {% endif %}
                               aria-label="{{ block_st.first_button_label }}"
                               class="inline-flex no-underline{% if block_st.first_button_style %} btn-outline{% else %} btn-primary{% endif %}"
@@ -278,11 +297,30 @@
                             </a>
                           {% endif %}
                           {% if block_st.second_button_label != blank %}
+                            {%- liquid
+                              assign raw_btn2 = block_st.second_button_link | default: '' | strip
+                              assign second_btn_href = raw_btn2
+                              if raw_btn2 != blank and raw_btn2 != '#' and raw_btn2 contains '/collections/'
+                                unless raw_btn2 contains '/products/' or raw_btn2 contains 'filter.v.availability='
+                                  assign hash_parts = raw_btn2 | split: '#'
+                                  assign base_part = hash_parts | first
+                                  if base_part contains '?'
+                                    assign second_btn_href = base_part | append: '&filter.v.availability=1'
+                                  else
+                                    assign second_btn_href = base_part | append: '?filter.v.availability=1'
+                                  endif
+                                  if hash_parts.size > 1
+                                    assign fragment = raw_btn2 | remove_first: base_part
+                                    assign second_btn_href = second_btn_href | append: fragment
+                                  endif
+                                endunless
+                              endif
+                            -%}
                             <a
                               {% if block_st.second_button_link == blank %}
                                 role="link" aria-disabled="true"
                               {% else %}
-                                href="{{ block_st.second_button_link | default: "#" }}"
+                                href="{{ second_btn_href | default: '#' }}"
                               {% endif %}
                               aria-label="{{ block_st.second_button_label }}"
                               class="inline-flex no-underline{% if block_st.second_button_style %} btn-outline{% else %} btn-primary{% endif %}"

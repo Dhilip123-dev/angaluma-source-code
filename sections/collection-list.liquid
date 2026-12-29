@@ -42,6 +42,16 @@
   assign header_blocks = section.blocks | where: 'type', 'header'
   assign collection_blocks = section.blocks | where: 'type', 'collection'
   assign animate_delay = 0
+  assign view_all_href = section_st.collection.url | default: '' | strip
+  if view_all_href != blank and view_all_href != '#' and view_all_href contains '/collections/'
+    unless view_all_href contains '/products/' or view_all_href contains 'filter.v.availability='
+      if view_all_href contains '?'
+        assign view_all_href = view_all_href | append: '&filter.v.availability=1'
+      else
+        assign view_all_href = view_all_href | append: '?filter.v.availability=1'
+      endif
+    endunless
+  endif
 -%}
 {%- capture style -%}
   --section-pt: {{ section_st.padding_top }}; --section-pb: {{ section_st.padding_bottom }};
@@ -104,7 +114,7 @@
         {% if show_view_all_button == true and section_st.header_alignment != 'center' %}
           <a
             class="btn_view-all no-underline inline-flex btn-link"
-            href="{{ section_st.collection.url }}"
+            href="{{ view_all_href }}"
             aria-label="{{- 'general.view_all' | t -}}"
           >
             {{- 'general.view_all' | t -}}
@@ -356,7 +366,7 @@
       <div class="text-center mt-30">
         <a
           class="inline-flex btn-primary load-more no-underline relative"
-          href="{{ section_st.collection.url }}"
+          href="{{ view_all_href }}"
           aria-label="{{- 'general.view_all' | t -}}"
         >
           {{- 'general.view_all' | t -}}

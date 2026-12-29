@@ -80,6 +80,82 @@
   .multi-product__product [class*='btn-']::after {
     display: none;
   }
+  #shopify-section-{{ section.id }} #{{ section.id }} .sec__content-btn :is(.btn-primary, .btn-outline) {
+    --btn-padding-y: 1.05rem;
+    --btn-padding-x: 2.6rem;
+    min-width: 145px;
+    font-size: 1.4rem;
+    justify-content: center;
+  }
+  #{{ section.id }} .sec__content-overview a.color-inherit {
+    color: inherit;
+  }
+  #{{ section.id }} .wrapper-content-item.show-image .custom-w {
+    width: 100%;
+  }
+  @media (max-width: 1024.98px) {
+    #{{ section.id }}.section__block-inner {
+      display: flex !important;
+      flex-direction: column-reverse !important;
+      gap: 3rem !important;
+    }
+    #{{ section.id }} .collection-img,
+    #{{ section.id }} .collection-content {
+      width: 100% !important;
+    }
+    #{{ section.id }} .collection-img {
+      max-width: 560px;
+      margin-inline: auto;
+    }
+    #{{ section.id }} .section__header {
+      margin-bottom: 2.4rem;
+    }
+    #{{ section.id }} .wrapper-content-item.show-image {
+      display: flex !important;
+      flex-wrap: wrap;
+      justify-content: center;
+      padding: 0;
+      gap: 16px;
+      margin-bottom: 2.6rem;
+    }
+    #{{ section.id }} .wrapper-content-item.show-image .sec__content-overview {
+      flex: 1 1 calc((100% - 64px) / 5);
+      min-width: 105px;
+      max-width: 150px;
+      width: auto;
+    }
+  }
+  @media (max-width: 767.98px) {
+    #{{ section.id }}.section__block-inner {
+      gap: 2.6rem !important;
+    }
+    #{{ section.id }} .collection-img {
+      max-width: 100%;
+    }
+    #{{ section.id }} .section__header {
+      margin-bottom: 2rem;
+    }
+    #{{ section.id }} .wrapper-content-item.show-image {
+      gap: 14px 12px;
+      margin-bottom: 2.2rem;
+    }
+    #{{ section.id }} .wrapper-content-item.show-image .sec__content-overview {
+      flex: 0 1 calc((100% - 24px) / 3);
+      min-width: 0;
+      max-width: 160px;
+    }
+    #shopify-section-{{ section.id }} #{{ section.id }} .sec__content-btn :is(.btn-primary, .btn-outline) {
+      --btn-padding-y: 0.95rem;
+      --btn-padding-x: 2.4rem;
+      min-width: 135px;
+    }
+  }
+  @media (max-width: 479.98px) {
+    #{{ section.id }} .wrapper-content-item.show-image .sec__content-overview {
+      flex: 0 1 calc((100% - 12px) / 2);
+      max-width: 150px;
+    }
+  }
 {%- endstyle -%}
 
 <div
@@ -127,10 +203,29 @@
                   {%- render 'placeholder-render' -%}
                 {% endif %}
                 {% if block_st.image_link != blank %}
+                  {%- liquid
+                    assign raw_link = block_st.image_link | strip
+                    assign block_href = raw_link
+                    if raw_link != '#' and raw_link contains '/collections/'
+                      unless raw_link contains '/products/' or raw_link contains 'filter.v.availability='
+                        assign hash_parts = raw_link | split: '#'
+                        assign base_part = hash_parts | first
+                        if base_part contains '?'
+                          assign block_href = base_part | append: '&filter.v.availability=1'
+                        else
+                          assign block_href = base_part | append: '?filter.v.availability=1'
+                        endif
+                        if hash_parts.size > 1
+                          assign fragment = raw_link | remove_first: base_part
+                          assign block_href = block_href | append: fragment
+                        endif
+                      endunless
+                    endif
+                  -%}
                   <a
                     class="absolute inset-0 z-2 block"
                     aria-label="{{ block_st.heading }}"
-                    href="{{ block_st.image_link }}"
+                    href="{{ block_href }}"
                   ></a>
                 {% endif %}
               </div>
@@ -172,10 +267,10 @@
                     {% endif %}
                     class="block"
                   >
-                    <div class="w-full flex justify-{{ section_st.header_alignment }} {% if section_st.subheading != blank or description != blank %} mb-10{% else %} mb-0{% endif %}">
+                    <div class="w-full flex justify-content-{{ section_st.header_alignment }} {% if section_st.subheading != blank or description != blank %} mb-10{% else %} mb-0{% endif %}">
                       <h2
                         class="section__header-heading fontsize-heading-1025 {{ header_size  }} w-full-768 heading-letter-spacing m-0"
-                        style="width: {{ width_heading }}%;"
+                        {% if width_heading != blank %}style="width: {{ width_heading }}%;"{% endif %}
                       >
                         {{ section.settings.heading }}
                       </h2>
@@ -228,11 +323,33 @@
                             class="rounded custom-w m-auto"
                             style="--aspect-ratio: 1;--custom-width: {{ section_st.image_width_heading }}px; max-width: var(--custom-width);"
                           >
+                            {%- liquid
+                              assign block_href = ''
+                              if block_st.image_link != blank
+                                assign raw_link = block_st.image_link | strip
+                                assign block_href = raw_link
+                                if raw_link != '#' and raw_link contains '/collections/'
+                                  unless raw_link contains '/products/' or raw_link contains 'filter.v.availability='
+                                    assign hash_parts = raw_link | split: '#'
+                                    assign base_part = hash_parts | first
+                                    if base_part contains '?'
+                                      assign block_href = base_part | append: '&filter.v.availability=1'
+                                    else
+                                      assign block_href = base_part | append: '?filter.v.availability=1'
+                                    endif
+                                    if hash_parts.size > 1
+                                      assign fragment = raw_link | remove_first: base_part
+                                      assign block_href = block_href | append: fragment
+                                    endif
+                                  endunless
+                                endif
+                              endif
+                            -%}
                             {% if block_st.image_link != blank %}
                               <a
                                 class="absolute inset-0 z-2 block rounded"
                                 aria-label="{{ block_st.heading }}"
-                                href="{{ block_st.image_link }}"
+                                href="{{ block_href }}"
                               >
                             {% endif %}
                             {%- if image != blank -%}
@@ -252,13 +369,41 @@
                           </div>
                         {% endif %}
                         {% if block_st.heading != blank %}
+                          {%- liquid
+                            if show_image != true
+                              assign block_href = ''
+                              if block_st.image_link != blank
+                                assign raw_link = block_st.image_link | strip
+                                assign block_href = raw_link
+                                if raw_link != '#' and raw_link contains '/collections/'
+                                  unless raw_link contains '/products/' or raw_link contains 'filter.v.availability='
+                                    assign hash_parts = raw_link | split: '#'
+                                    assign base_part = hash_parts | first
+                                    if base_part contains '?'
+                                      assign block_href = base_part | append: '&filter.v.availability=1'
+                                    else
+                                      assign block_href = base_part | append: '?filter.v.availability=1'
+                                    endif
+                                    if hash_parts.size > 1
+                                      assign fragment = raw_link | remove_first: base_part
+                                      assign block_href = block_href | append: fragment
+                                    endif
+                                  endunless
+                                endif
+                              endif
+                            endif
+                          -%}
                           <div class="collapsible-heading-overview">
                             <h2
                               class="sec__content-heading flex justify-content-{{ section_st.header_alignment }} w-full btn-icon relative heading-letter-spacing mt-0{% if block_st.heading_spacing_bottom > 41 %} mb-big{% elsif block_st.heading_spacing_bottom > 30 %} mb-medium{% else %} mb-custom{% endif %}{% if block_st.heading_uppercase %} {% endif %}{% if block_st.heading_font_size > 41 %} fs-big{% elsif block_st.heading_font_size > 24 %} fs-medium{% else %} fs-custom{% endif %} {{ block_st.heading_font_weight }}"
                               style="--font-size: {{ block_st.heading_font_size }};padding-bottom: 10px;padding-top: 10px;"
                               {{ block.shopify_attributes }}
                             >
-                              <span class="word-break reversed-links relative">{{ block_st.heading }}</span>
+                              {% if block_href != blank %}
+                                <a class="no-underline color-inherit word-break reversed-links relative" href="{{ block_href }}">{{ block_st.heading }}</a>
+                              {% else %}
+                                <span class="word-break reversed-links relative">{{ block_st.heading }}</span>
+                              {% endif %}
                             </h2>
                           </div>
                         {% endif %}
@@ -281,11 +426,30 @@
                   class="block"
                 >
                   {% if section_st.first_button_label != blank %}
+                    {%- liquid
+                      assign raw_btn = section_st.first_button_link | default: '' | strip
+                      assign first_btn_href = raw_btn
+                      if raw_btn != blank and raw_btn != '#' and raw_btn contains '/collections/'
+                        unless raw_btn contains '/products/' or raw_btn contains 'filter.v.availability='
+                          assign hash_parts = raw_btn | split: '#'
+                          assign base_part = hash_parts | first
+                          if base_part contains '?'
+                            assign first_btn_href = base_part | append: '&filter.v.availability=1'
+                          else
+                            assign first_btn_href = base_part | append: '?filter.v.availability=1'
+                          endif
+                          if hash_parts.size > 1
+                            assign fragment = raw_btn | remove_first: base_part
+                            assign first_btn_href = first_btn_href | append: fragment
+                          endif
+                        endunless
+                      endif
+                    -%}
                     <a
                       {% if section_st.first_button_link == blank %}
                         role="link" aria-disabled="true"
                       {% else %}
-                        href="{{ section_st.first_button_link | default: "#" }}"
+                        href="{{ first_btn_href | default: '#' }}"
                       {% endif %}
                       aria-label="{{ section_st.first_button_label }}"
                       class="relative z-3 inline-flex no-underline btn-{{ section_st.first_button_type }}"

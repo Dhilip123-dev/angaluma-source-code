@@ -158,12 +158,34 @@
                   <div class="select-custom__content invisible transition-short top-100 absolute shadow list-none z-2 py-20 px-25 color-default start-0">
                     <ul class="list-none p-0 my-0">
               {% endif %}
+              {% liquid
+                assign first_tab_collection = collections[section.blocks.first.settings.collection]
+                assign first_tab_href = first_tab_collection.url | default: '#' | strip
+                if first_tab_href != blank and first_tab_href != '#' and first_tab_href contains '/collections/'
+                  unless first_tab_href contains '/products/' or first_tab_href contains 'filter.v.availability='
+                    if first_tab_href contains '?'
+                      assign first_tab_href = first_tab_href | append: '&filter.v.availability=1'
+                    else
+                      assign first_tab_href = first_tab_href | append: '?filter.v.availability=1'
+                    endif
+                  endunless
+                endif
+              %}
               {% for block in section.blocks %}
                 {% liquid
                   assign block_st = block.settings
                   assign collection = collections[block_st.collection]
                   assign collection_title = block_st.collection_title | default: collection.title
-                  assign collection_url = collection.url | default: '#'
+                  assign collection_url = collection.url | default: '#' | strip
+                  if collection_url != blank and collection_url != '#' and collection_url contains '/collections/'
+                    unless collection_url contains '/products/' or collection_url contains 'filter.v.availability='
+                      if collection_url contains '?'
+                        assign collection_url = collection_url | append: '&filter.v.availability=1'
+                      else
+                        assign collection_url = collection_url | append: '?filter.v.availability=1'
+                      endif
+                    endunless
+                  endif
                 %}
 
                 {% if tab_header_style == 'horizontal' -%}
@@ -204,7 +226,7 @@
               <a
                 class="btn_view-all no-underline inline-flex btn-link align-center gap-5"
                 data-role="view-all"
-                href="#"
+                href="{{ first_tab_href }}"
               >
                 {{ 'general.view_all' | t }}
                 <svg width="12" height="10" fill="none">
@@ -227,7 +249,7 @@
             <a
               class="btn_view-all h-content no-underline inline-flex btn-link"
               data-role="view-all"
-              href="#"
+              href="{{ first_tab_href }}"
             >
               {{ 'general.view_all' | t }}
               <svg width="12" height="10" fill="none">
@@ -258,11 +280,23 @@
               %}
               {% if collection.products.size > 0 %}
                 {% if show_load_more_button == true %}
+                  {%- liquid
+                    assign tab_collection_href = collection.url | default: '' | strip
+                    if tab_collection_href != blank and tab_collection_href != '#' and tab_collection_href contains '/collections/'
+                      unless tab_collection_href contains '/products/' or tab_collection_href contains 'filter.v.availability='
+                        if tab_collection_href contains '?'
+                          assign tab_collection_href = tab_collection_href | append: '&filter.v.availability=1'
+                        else
+                          assign tab_collection_href = tab_collection_href | append: '?filter.v.availability=1'
+                        endif
+                      endunless
+                    endif
+                  -%}
                   {%- paginate collection.products by limit_products_paginate -%}
                     <div
                       class="collection-tab__tab-content collection-tab-{{ block.id }} {% if forloop.first %} active{% else %} hidden{% endif %}"
                       data-block-id="{{ block.id }}"
-                      data-collection-url="{{ collection.url }}"
+                      data-collection-url="{{ tab_collection_href }}"
                     >
                       {% if section_st.items_per_row_mobile > 1
                         and section_st.items_per_row_mobile < 2
@@ -341,10 +375,22 @@
                     {% endif %}
                   {% endpaginate %}
                 {% else %}
+                  {%- liquid
+                    assign tab_collection_href = collection.url | default: '' | strip
+                    if tab_collection_href != blank and tab_collection_href != '#' and tab_collection_href contains '/collections/'
+                      unless tab_collection_href contains '/products/' or tab_collection_href contains 'filter.v.availability='
+                        if tab_collection_href contains '?'
+                          assign tab_collection_href = tab_collection_href | append: '&filter.v.availability=1'
+                        else
+                          assign tab_collection_href = tab_collection_href | append: '?filter.v.availability=1'
+                        endif
+                      endunless
+                    endif
+                  -%}
                   <div
                     class="collection-tab__tab-content{% if forloop.first %} active{% else %} hidden{% endif %}"
                     data-block-id="{{ block.id }}"
-                    data-collection-url="{{ collection.url }}"
+                    data-collection-url="{{ tab_collection_href }}"
                   >
                     {% if section_st.items_per_row_mobile > 1
                       and section_st.items_per_row_mobile < 2
@@ -457,11 +503,23 @@
                 assign all_product_visible = rows | times: items_per_row
               %}
               {% if block_st.collection.products.size > 0 %}
+                {%- liquid
+                  assign tab_collection_href = block_st.collection.url | default: '' | strip
+                  if tab_collection_href != blank and tab_collection_href != '#' and tab_collection_href contains '/collections/'
+                    unless tab_collection_href contains '/products/' or tab_collection_href contains 'filter.v.availability='
+                      if tab_collection_href contains '?'
+                        assign tab_collection_href = tab_collection_href | append: '&filter.v.availability=1'
+                      else
+                        assign tab_collection_href = tab_collection_href | append: '?filter.v.availability=1'
+                      endif
+                    endunless
+                  endif
+                -%}
                 {%- paginate block_st.collection.products by all_product_visible -%}
                   <div
                     class="collection-tab__tab-content{% if forloop.first %} active{% else %} hidden{% endif %}"
                     data-block-id="{{ block.id }}"
-                    data-collection-url="{{ block_st.collection.url }}"
+                    data-collection-url="{{ tab_collection_href }}"
                   >
                     {% if section_st.items_per_row_mobile > 1 and section_st.items_per_row_mobile < 2 %}
                       <div class="free-scroll">
@@ -607,7 +665,7 @@
             <a
               class="btn_view-all no-underline inline-flex btn-primary"
               data-role="view-all"
-              href="#"
+              href="{{ first_tab_href }}"
             >
               {{ 'general.view_all' | t }}
             </a>

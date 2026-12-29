@@ -79,6 +79,19 @@
 {% endstyle %}
 {% comment %} Case card collection has data, handle data {% endcomment %}
 {% if card_collection and card_collection != empty %}
+  {%- liquid
+    assign raw_col_url = card_collection.url | default: '' | strip
+    assign card_collection_url = raw_col_url
+    if raw_col_url != blank and raw_col_url != '#' and raw_col_url contains '/collections/'
+      unless raw_col_url contains '/products/' or raw_col_url contains 'filter.v.availability='
+        if raw_col_url contains '?'
+          assign card_collection_url = raw_col_url | append: '&filter.v.availability=1'
+        else
+          assign card_collection_url = raw_col_url | append: '?filter.v.availability=1'
+        endif
+      endunless
+    endif
+  -%}
   <div
     class="collection-item__wrapper relative {{ class }}"
   >
@@ -92,7 +105,7 @@
       <a
         class="block collection-item__media--ratio hover-effect"
         draggable="false"
-        href="{{ card_collection.url }}"
+        href="{{ card_collection_url }}"
         aria-label="{{- card_collection.title -}}"
         style="--aspect-ratio: {{ ratio }};"
       >
@@ -155,7 +168,7 @@
           {% if show_description and column_reverse_content %} mt-5{% endif %}
         "
         style="--font-size: {{ font_size }};--space-bottom: {{ section_st.spacing }}"
-        href="{{ card_collection.url }}"
+        href="{{ card_collection_url }}"
       >
         <span class="collection-item__name-inner lh-normal inline-block{% if collection_information_position == 'overlay_image' and design == 'morden' %} {{ font_weight }}{% endif %} overflow-visible-important relative">
           {% if collection_title != blank %}
@@ -246,7 +259,7 @@
         </div>
         <a
           class="icon_collection flex align-center justify-center w-45 h-45 bg-white rounded-50 transition"
-          href="{{ card_collection.url }}"
+          href="{{ card_collection_url }}"
         >
           <svg xmlns="http://www.w3.org/2000/svg" width="9" height="9" viewBox="0 0 9 9" fill="none">
             <path d="M0.755859 1.51172C0.544922 1.51172 0.363281 1.44141 0.210938 1.30078C0.0703125 1.14844 0 0.966797 0 0.755859C0 0.544922 0.0703125 0.369141 0.210938 0.228516C0.363281 0.0761719 0.544922 0 0.755859 0H8.24414C8.30273 0 8.35547 0.00585938 8.40234 0.0175781C8.44922 0.0292969 8.49609 0.046875 8.54297 0.0703125C8.58984 0.0820312 8.63086 0.105469 8.66602 0.140625C8.71289 0.164062 8.74805 0.193359 8.77148 0.228516C8.7832 0.228516 8.78906 0.228516 8.78906 0.228516C8.82422 0.263672 8.85352 0.304688 8.87695 0.351562C8.90039 0.386719 8.92383 0.427734 8.94727 0.474609C8.95898 0.509766 8.9707 0.556641 8.98242 0.615234C8.99414 0.662109 9 0.708984 9 0.755859V8.26172C9 8.46094 8.92383 8.63672 8.77148 8.78906C8.63086 8.92969 8.45508 9 8.24414 9C8.04492 9 7.86914 8.92969 7.7168 8.78906C7.57617 8.63672 7.50586 8.46094 7.50586 8.26172V2.56641L1.2832 8.78906C1.13086 8.92969 0.949219 9 0.738281 9C0.539062 9 0.369141 8.92969 0.228516 8.78906C0.0761719 8.63672 0 8.46094 0 8.26172C0 8.05078 0.0761719 7.875 0.228516 7.73438L6.43359 1.51172H0.755859Z" fill="currentColor"/>
@@ -365,7 +378,7 @@
         </div>
         <a
           class="icon_collection flex align-center justify-center w-45 h-45 bg-white rounded-50 transition"
-          href="{{ card_collection.url }}"
+          href="{{ card_collection_url }}"
         >
           <svg xmlns="http://www.w3.org/2000/svg" width="9" height="9" viewBox="0 0 9 9" fill="none">
             <path d="M0.755859 1.51172C0.544922 1.51172 0.363281 1.44141 0.210938 1.30078C0.0703125 1.14844 0 0.966797 0 0.755859C0 0.544922 0.0703125 0.369141 0.210938 0.228516C0.363281 0.0761719 0.544922 0 0.755859 0H8.24414C8.30273 0 8.35547 0.00585938 8.40234 0.0175781C8.44922 0.0292969 8.49609 0.046875 8.54297 0.0703125C8.58984 0.0820312 8.63086 0.105469 8.66602 0.140625C8.71289 0.164062 8.74805 0.193359 8.77148 0.228516C8.7832 0.228516 8.78906 0.228516 8.78906 0.228516C8.82422 0.263672 8.85352 0.304688 8.87695 0.351562C8.90039 0.386719 8.92383 0.427734 8.94727 0.474609C8.95898 0.509766 8.9707 0.556641 8.98242 0.615234C8.99414 0.662109 9 0.708984 9 0.755859V8.26172C9 8.46094 8.92383 8.63672 8.77148 8.78906C8.63086 8.92969 8.45508 9 8.24414 9C8.04492 9 7.86914 8.92969 7.7168 8.78906C7.57617 8.63672 7.50586 8.46094 7.50586 8.26172V2.56641L1.2832 8.78906C1.13086 8.92969 0.949219 9 0.738281 9C0.539062 9 0.369141 8.92969 0.228516 8.78906C0.0761719 8.63672 0 8.46094 0 8.26172C0 8.05078 0.0761719 7.875 0.228516 7.73438L6.43359 1.51172H0.755859Z" fill="currentColor"/>
