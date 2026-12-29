@@ -36,6 +36,10 @@
   if section.settings.framed == blank
     assign rounded = 'rounded'
   endif
+  assign can_center_spotlight = false
+  if infinite and items_per_row > 1 and section.blocks.size > items_per_row
+    assign can_center_spotlight = true
+  endif
   assign scroll_animation = settings.scroll_animation
   assign direction = ''
   if design != 'default'
@@ -44,7 +48,10 @@
   assign animate_delay = 0
 -%}
 {%- capture style -%}
-  --section-pt: {{ section_st.padding_top }}; --section-pb: {{ section_st.padding_bottom }};--col-width: {{ img_width }}%;--rate-color: {{ section_st.rate_color }};
+  --section-pt: {{ section_st.padding_top }}; --section-pb: {{ section_st.padding_bottom }};--col-width: {{ img_width }}%;--rate-color: {{ section_st.rate_color }};{% if column_gap < 15 %}--col-gap: {{ column_gap }}px;{% else %}--col-gap: 15px;--col-gap-desktop: {{ column_gap }}px;{% endif %}
+{%- endcapture -%}
+{%- capture col_style -%}
+{% if column_gap < 15 %}--col-gap: {{ column_gap }}px;{% else %}--col-gap: 15px;--col-gap-desktop: {{ column_gap }}px;{% endif %}
 {%- endcapture -%}
 {%- style -%}
   {% comment %}
@@ -63,7 +70,12 @@
   {% endcomment %}
 
   #shopify-section-{{ section.id }} .sec__product-testimonials slide-section.swiper {
-    padding-block: 44px 48px;
+    padding-block: 48px 72px;
+    --arrows-offset-top: calc(50% - 12px);
+  }
+  #shopify-section-{{ section.id }} .sec__product-testimonials slide-section.swiper:not(.reveal_on_scroll) {
+    overflow-x: clip;
+    overflow-y: visible;
   }
   #shopify-section-{{ section.id }} .sec__product-testimonials .swiper-wrapper {
     align-items: stretch;
@@ -76,6 +88,11 @@
   }
   #shopify-section-{{ section.id }} .sec__product-testimonials .swiper-slide-active {
     z-index: 3;
+  }
+  #shopify-section-{{ section.id }} .testimonial-card__slot {
+    width: 100%;
+    height: 100%;
+    display: flex;
   }
   #shopify-section-{{ section.id }} .testimonial-card {
     --tc-radius: 20px;
@@ -173,8 +190,7 @@
     font-weight: 600;
     line-height: 1.4;
     cursor: pointer;
-    text-decoration: underline;
-    text-underline-offset: 3px;
+    text-decoration: none;
     transition: opacity 0.2s ease;
   }
   #shopify-section-{{ section.id }} .testimonial-card__toggle[hidden] {
@@ -220,25 +236,25 @@
     line-height: 1.2;
   }
   @media screen and (min-width: 1025px) {
-    #shopify-section-{{ section.id }} .testimonial-card {
+    #shopify-section-{{ section.id }} slide-section[data-centered-slides="true"]:not([data-desktop="1"]) .testimonial-card {
       transform: scale(0.88);
       opacity: 0.62;
       background: #faf5ef;
       box-shadow: 0 6px 18px rgba(41, 35, 31, 0.04);
     }
-    #shopify-section-{{ section.id }} .swiper-slide-active .testimonial-card {
+    #shopify-section-{{ section.id }} slide-section[data-centered-slides="true"]:not([data-desktop="1"]) .swiper-slide-active .testimonial-card {
       transform: scale(1.06);
       opacity: 1;
       background: var(--color-white, #fff);
       border-color: color-mix(in srgb, var(--tc-accent) 32%, var(--tc-border));
       box-shadow: 0 22px 48px rgba(41, 35, 31, 0.13);
     }
-    #shopify-section-{{ section.id }} .swiper-slide-active .testimonial-card__badge {
+    #shopify-section-{{ section.id }} slide-section[data-centered-slides="true"]:not([data-desktop="1"]) .swiper-slide-active .testimonial-card__badge {
       background: var(--tc-accent);
       color: #fff;
       transform: translateX(-50%) scale(1.08);
     }
-    #shopify-section-{{ section.id }} .swiper-slide-active .testimonial-card__divider {
+    #shopify-section-{{ section.id }} slide-section[data-centered-slides="true"]:not([data-desktop="1"]) .swiper-slide-active .testimonial-card__divider {
       width: 52px;
       opacity: 0.85;
     }
@@ -371,9 +387,10 @@
       data-mobile="{{ items_per_row_mobile }}"
       data-tablet="2"
       data-desktop="{{ items_per_row }}"
-      data-centered-slides="true"
+      data-centered-slides="{% if can_center_spotlight %}true{% else %}false{% endif %}"
       data-pagination-progressbar="{% if carousel_pagination == 'show_progress_bar' %}true{% else %}false{% endif %}"
       data-free-scroll="{{ data_free_scroll }}"
+      style="{{ col_style | strip | strip_newlines }}"
     >
       {% if show_arrow %}
         {%- render 'swiper-navigation' -%}
@@ -389,7 +406,8 @@
             {{ block.shopify_attributes }}
             class="swiper-slide"
           >
-            <article class="motion-item testimonial-card">
+            <div class="motion-item testimonial-card__slot">
+            <article class="testimonial-card">
               <span class="testimonial-card__badge" aria-hidden="true">&ldquo;</span>
 
               <div class="testimonial-card__rating">
@@ -491,6 +509,7 @@
                 </div>
               {% endcomment %}
             </article>
+            </div>
           </div>
         {%- endfor -%}
       </div>

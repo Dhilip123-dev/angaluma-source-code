@@ -233,9 +233,21 @@ class SlideSection extends HTMLElement {
     const isSlideMotionHost = _this?.dataset?.slideMotionHost === "true";
     var autoplaying = _this?.dataset.autoplay === "true";
     const loop = _this?.dataset.loop === "true";
-    const itemDesktop = _this?.dataset.desktop ? _this?.dataset.desktop : 4;
-    var itemTablet = _this?.dataset.tablet ? _this?.dataset.tablet : "";
-    const itemMobile = _this?.dataset.mobile ? _this?.dataset.mobile : 1;
+    const itemDesktop = _this?.dataset.desktop
+      ? _this?.dataset.desktop === "auto"
+        ? "auto"
+        : Number(_this?.dataset.desktop)
+      : 4;
+    var itemTablet = _this?.dataset.tablet
+      ? _this?.dataset.tablet === "auto"
+        ? "auto"
+        : Number(_this?.dataset.tablet)
+      : "";
+    const itemMobile = _this?.dataset.mobile
+      ? _this?.dataset.mobile === "auto"
+        ? "auto"
+        : Number(_this?.dataset.mobile)
+      : 1;
     const direction = _this?.dataset.direction
       ? _this?.dataset.direction
       : "horizontal";
@@ -244,7 +256,7 @@ class SlideSection extends HTMLElement {
       : 3000;
     var speed = _this?.dataset.speed ? _this?.dataset.speed : 400;
     const effect = _this?.dataset.effect ? _this?.dataset.effect : "slide";
-    const row = _this?.dataset.row ? _this?.dataset.row : 1;
+    const row = Number(_this?.dataset.row ? _this?.dataset.row : 1);
     var spacing = _this?.dataset.spacing ? _this?.dataset.spacing : 30;
     const progressbar = _this?.dataset.paginationProgressbar === "true";
     const autoItem = _this?.dataset.itemMobile === "true";
@@ -315,14 +327,18 @@ class SlideSection extends HTMLElement {
         768: {
           slidesPerView: itemTablet,
           spaceBetween: spacing >= 30 ? 30 : spacing,
-          type: progressbar ? "progressbar" : "bullets",
+          pagination: {
+            type: progressbar ? "progressbar" : "bullets",
+          },
           autoHeight: false,
-          centeredSlides: false
+          centeredSlides: false,
         },
         1025: {
           slidesPerView: itemDesktop,
           spaceBetween: spacing,
-          type: progressbar ? "progressbar" : "bullets",
+          pagination: {
+            type: progressbar ? "progressbar" : "bullets",
+          },
           autoHeight: false,
           centeredSlides: centeredSlidesSetting,
         },
@@ -353,10 +369,10 @@ class SlideSection extends HTMLElement {
           }
 
           if (sec__tiktok) {
-            _this.initSecTiktok(sec__tiktok);
+            SlideSection.prototype.initSecTiktok.call(_this, sec__tiktok);
             window.addEventListener("resize", function () {
               setTimeout(() => {
-                _this.initSecTiktok(sec__tiktok);
+                SlideSection.prototype.initSecTiktok.call(_this, sec__tiktok);
               }, 150);
             });
           }
@@ -378,9 +394,42 @@ class SlideSection extends HTMLElement {
               }
             }
           }
-          window.themeLazyVideo.init(_this);
+          window.themeLazyVideo?.init(_this);
           runSlideMotionItemsEffect(_this, e, "refreshAnimationEffect", {
             defer: true,
+          });
+        },
+        realIndexChange: function () {
+          var slide_visibles = _this.querySelectorAll(
+            ".swiper-slide motion-element:not([data-image])"
+          );
+          slide_visibles?.forEach((slide) => {
+            if (!slide.hasAttribute("hold")) {
+              slide?.setAttribute("hold", true);
+            }
+          });
+        },
+        _beforeBreakpoint: function () {
+          this.__preBreakpointRealIndex = this.realIndex;
+        },
+        breakpoint: function (swiper) {
+          if (!swiper.initialized || !centeredSlidesSetting) return;
+          const targetIndex =
+            typeof swiper.__preBreakpointRealIndex === "number"
+              ? swiper.__preBreakpointRealIndex
+              : swiper.realIndex;
+          delete swiper.__preBreakpointRealIndex;
+          requestAnimationFrame(() => {
+            if (swiper.destroyed) return;
+            if (swiper.params.loop) {
+              swiper.loopDestroy();
+              swiper.slideTo(targetIndex, 0, false);
+              swiper.loopCreate();
+              swiper.update();
+            } else {
+              swiper.update();
+              swiper.slideTo(targetIndex, 0, false);
+            }
           });
         },
         slideChange: function () {
@@ -449,7 +498,7 @@ class SlideSection extends HTMLElement {
         },
         afterInit: function () {
           if (slideShow && revealSlideshow && itemDesktop <= 3) {
-            _this.duplicateSlides(this);
+            SlideSection.prototype.duplicateSlides.call(_this, this);
           }
         },
         touchMove: function (swiper, event) {
@@ -760,7 +809,10 @@ class SlideLazyLoad {
       (this.userEventListenerJs = this.triggerListenerJs.bind(this)),
       (this.delayedScriptsJs = { normal: [], async: [], defer: [] });
   }
-  triggerListenerJs() {
+  triggerListenerJs(event) {
+    if (event && event.type === "scroll" && window.pageYOffset <= 0) {
+      return;
+    }
     this._removeUserInteractionListenerJs(this),
       "loading" === document.readyState
         ? document.addEventListener(
@@ -787,7 +839,11 @@ class SlideLazyLoad {
     );
     loadingSwiper.forEach((el) => {
       el.classList.remove("lazy-loading-swiper-after");
-      this.initSlide(el);
+      if (typeof el.initSlide === "function") {
+        el.initSlide();
+      } else {
+        this.initSlide(el);
+      }
     });
     const reviewProduct = document.querySelectorAll(".review-product-added");
     reviewProduct.forEach((el) => {
@@ -798,222 +854,11 @@ class SlideLazyLoad {
   }
 
   initSlide(el) {
-    const _this = el;
-    const isSlideMotionHost = _this?.dataset?.slideMotionHost === "true";
-    var autoplaying = _this?.dataset.autoplay === "true";
-    const loop = _this?.dataset.loop === "true";
-    const itemDesktop = _this?.dataset.desktop ? _this?.dataset.desktop : 4;
-    var itemTablet = _this?.dataset.tablet ? _this?.dataset.tablet : "";
-    const itemMobile = _this?.dataset.mobile ? _this?.dataset.mobile : 1;
-    const direction = _this?.dataset.direction
-      ? _this?.dataset.direction
-      : "horizontal";
-    var autoplaySpeed = _this?.dataset.autoplaySpeed
-      ? _this?.dataset.autoplaySpeed * 1000
-      : 3000;
-    var speed = _this?.dataset.speed ? _this?.dataset.speed : 400;
-    const effect = _this?.dataset.effect ? _this?.dataset.effect : "slide";
-    const row = _this?.dataset.row ? _this?.dataset.row : 1;
-    var spacing = _this?.dataset.spacing ? _this?.dataset.spacing : 30;
-    const progressbar = _this?.dataset.paginationProgressbar === "true";
-    const autoItem = _this?.dataset.itemMobile === "true";
-    const autoHeight =
-      isSlideMotionHost && _this?.dataset.autoHeight === "true";
-    const slideShow = _this?.dataset.slideshow === "true";
-    const arrowCenterimage = _this?.dataset.arrowCenterimage
-      ? _this?.dataset.arrowCenterimage
-      : 0;
-    spacing = Number(spacing);
-    autoplaySpeed = Number(autoplaySpeed);
-    speed = Number(speed);
-    if (autoplaying) {
-      autoplaying = { delay: autoplaySpeed };
+    if (!el) return;
+    if (typeof el.initSlide === "function") {
+      return el.initSlide();
     }
-    if (!itemTablet) {
-      if (itemDesktop < 2) {
-        itemTablet = 1;
-      } else if (itemDesktop < 3) {
-        itemTablet = 2;
-      } else {
-        itemTablet = 3;
-      }
-    }
-    if (direction == "vertical") {
-      _this.style.maxHeight = _this.offsetHeight + "px";
-    }
-    window.setSwiperDocumentDirection(el);
-    _this.globalSlide = new Swiper(el, {
-      slidesPerView: autoItem ? "auto" : itemMobile,
-      spaceBetween: spacing >= 15 ? 15 : spacing,
-      autoplay: autoplaying,
-      direction: direction,
-      loop: loop,
-      effect: effect,
-      autoHeight: autoHeight,
-      speed: speed,
-      watchSlidesProgress: true,
-      watchSlidesVisibility: true,
-      grid: {
-        rows: row,
-        fill: "row",
-      },
-      navigation: {
-        nextEl: _this.querySelector(".swiper-button-next"),
-        prevEl: _this.querySelector(".swiper-button-prev"),
-      },
-      pagination: {
-        clickable: true,
-        el:
-          _this.querySelector(".parent-pagination") ||
-          _this.querySelector(".swiper-pagination"),
-        type: progressbar ? "progressbar" : "bullets",
-      },
-      breakpoints: {
-        768: {
-          slidesPerView: itemTablet,
-          spaceBetween: spacing >= 30 ? 30 : spacing,
-          pagination: {
-            type: progressbar ? "progressbar" : "bullets",
-          },
-        },
-        1025: {
-          slidesPerView: itemDesktop,
-          spaceBetween: spacing,
-          pagination: {
-            type: progressbar ? "progressbar" : "bullets",
-          },
-        },
-      },
-      thumbs: {
-        swiper: this.thumbnailSlide ? this.thumbnailSlide : null,
-      },
-
-      on: {
-        init: function (e) {
-          if (isSlideMotionHost) {
-            e.__slideMotionLoopReady = false;
-          }
-          if (e.autoplay?.stop) {
-            e.autoplay.stop();
-          }
-          if (_this?.dataset.autoplay === "true") {
-            Motion.inView(
-              _this,
-              async () => {
-                if (e.autoplay?.start) {
-                  e.autoplay.start();
-                }
-              },
-              { margin: "0px 0px -50px 0px" }
-            );
-          }
-          var sec__tiktok = _this.closest(".sec__tiktok-video");
-          if (sec__tiktok) {
-            _this.initSecTiktok(sec__tiktok);
-            window.addEventListener("resize", function () {
-              setTimeout(() => {
-                _this.initSecTiktok(sec__tiktok);
-              }, 150);
-            });
-          }
-          if (arrowCenterimage) {
-            var items_slide = _this.querySelectorAll(
-              ".product-item__media--ratio"
-            );
-            if (items_slide.length != 0) {
-              var oH = [];
-              items_slide.forEach((e) => {
-                oH.push(e.offsetHeight / 2);
-              });
-              var max = Math.max(...oH);
-              var arrowsOffset = "--arrows-offset-top: " + max + "px";
-              if (_this.querySelectorAll(".swiper-arrow")) {
-                _this.querySelectorAll(".swiper-arrow").forEach((arrow) => {
-                  arrow.setAttribute("style", arrowsOffset);
-                });
-              }
-            }
-          }
-          runSlideMotionItemsEffect(_this, e, "refreshAnimationEffect", {
-            defer: true,
-          });
-        },
-        realIndexChange: function (swiper) {
-          var slide_visibles = _this.querySelectorAll(
-            ".swiper-slide motion-element:not([data-image])"
-          );
-          slide_visibles?.forEach((slide) => {
-            if (!slide.hasAttribute("hold")) {
-              slide?.setAttribute("hold", true);
-            }
-          });
-        },
-        slideChangeTransitionStart: function () {
-          if (!slideShow) return;
-          if (isSlideMotionHost) {
-            this.__slideMotionLoopReady = true;
-            runSlideMotionItemsEffect(_this, this, "refreshAnimationEffect");
-          }
-          const currentSlide = this.slides[this.activeIndex];
-          currentSlide
-            .querySelectorAll("motion-element")
-            .forEach(async (motion) => {
-              await motion.preInitialize();
-            });
-          if (!isSlideMotionHost) {
-            runSlideMotionItemsEffect(_this, this, "prepareAnimationEffect");
-          }
-        },
-        slideChangeTransitionEnd: function () {
-          if (!slideShow) return;
-          const currentSlide = this.slides[this.activeIndex];
-          currentSlide
-            .querySelectorAll("motion-element")
-            .forEach(async (motion) => {
-              motion.classList.remove("animate-delay");
-              if (
-                isSlideMotionHost &&
-                typeof motion.refreshAnimation === "function"
-              ) {
-                motion.refreshAnimation();
-                return;
-              }
-              await motion.initialize();
-            });
-          if (!isSlideMotionHost) {
-            runSlideMotionItemsEffect(_this, this, "refreshAnimationEffect", {
-              defer: true,
-            });
-          }
-        },
-        loopFix: function () {
-          if (!slideShow) return;
-          if (isSlideMotionHost && !this.__slideMotionLoopReady) return;
-          runSlideMotionItemsEffect(_this, this, "refreshAnimationEffect", {
-            defer: true,
-          });
-        },
-        slideChange: function () {
-          const index_currentSlide = this.realIndex + 1;
-          if (_this.closest(".sec__testimonials-single")) {
-            const allDots = _this
-              .closest(".sec__testimonials-single")
-              .querySelectorAll(`single-item`);
-            allDots.forEach((dot) => {
-              dot.classList.remove("active");
-            });
-            _this
-              .closest(".sec__testimonials-single")
-              .querySelector(
-                ".testimonials-author-image[data-position='" +
-                  index_currentSlide +
-                  "']"
-              )
-              .classList.add("active");
-          }
-        },
-      },
-    });
+    return SlideSection.prototype.initSlide.call(el);
   }
 
   async _loadEverythingReadyNow() {
@@ -1082,6 +927,7 @@ class SlideLazyLoad {
       "touchstart",
       "touchend",
       "wheel",
+      "scroll",
     ]);
     e._addUserInteractionListenerJs(e);
   }
