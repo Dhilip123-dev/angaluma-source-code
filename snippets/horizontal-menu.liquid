@@ -60,6 +60,7 @@
               assign mega_custom_width = block_st.mega_custom_width
             -%}
             {%- case last_block.type -%}
+              {%- when 'menu_single', 'menu_mega' -%}
               {%- when 'menu_promotion' -%}
                 {%- for i in (1..2) -%}
                   {%- capture promotion -%}promotion_image_{{ i }}{%- endcapture -%}
@@ -121,17 +122,54 @@
               {%- endif -%}
               </menu-item>
             {%- endcapture -%}
-            <li
-              {{ block.shopify_attributes }}
-              class="level0{% if link.links.size or has_content %} menu-parent menu-parent__horizontal mega-menu{% else %} single{% endif %}"
-              {{ block.shopify_attributes }}
-            >
-              {{ menu_level_0 }}
-              {%- if link.links.size > 0 or has_content -%}
-                <div
-                  class="custom-scrollbar submenu submenu-horizontal invisible-1025 absolute{% if section_st.logo_position == 'left' %} start-0{% endif %} gradient p-0 py-1025-40{% if full_width %} full-width inset-x-0{% else %} mega-menu-custom-width{% if block_st.center_submenu %} inset-x-0 mx-auto{% endif %}{% endif %} overflow-x-hidden color-default"
-                  style="--mega_custom_width: {{ mega_custom_width }}px;"
-                >
+            {% if last_block.type == 'menu_single' %}
+              <li
+                {{ last_block.shopify_attributes }}
+                class="level0{% if link.links.size > 0 %} menu-parent menu-parent__horizontal dropdown-menu{% else %} single{% endif %}"
+              >
+                {{ menu_level_0 }}
+                {%- if link.links.size > 0 -%}
+                  <div
+                    class="submenu submenu-horizontal invisible-1025 absolute gradient color-default{% if full_width %} full-width inset-x-0{% elsif block_st.center_submenu %} inset-x-0 mx-auto{% endif %}"
+                    style="--mega_custom_width: {{ mega_custom_width }}px;{% if block_st.single_menu_column > 1 %} --single-menu-columns: {{ block_st.single_menu_column }};{% endif %}"
+                  >
+                    <div class="hidden-1025 grey-bg px-30 border-bottom flex gap-15 align-center justify-between{% if theme_st.menu_font == 'heading_font' %} heading-style{% endif %}">
+                      <back-menu
+                        class="py-10 min-h-55 min-h-1025-50 inline-flex gap-20 align-center fs-big-1 heading-style"
+                        role="link"
+                      >
+                        {% if enable_rtl %}
+                          <svg width="6" height="11" fill="none">
+                            <use href="#icon-next" />
+                          </svg>
+                        {% else %}
+                          <svg width="6" height="11" fill="none">
+                            <use href="#icon-back" />
+                          </svg>
+                        {% endif %}
+                        {{ link.title }}
+                      </back-menu>
+                      <close-menu class="close-menu lh-1 ms-10">
+                        <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
+                          <use href="#icon-close" />
+                        </svg>
+                      </close-menu>
+                    </div>
+                    {%- render 'submenu-list', link: link, menu_type: 'dropdown' -%}
+                  </div>
+                {%- endif -%}
+              </li>
+            {% else %}
+              <li
+                {{ last_block.shopify_attributes }}
+                class="level0{% if link.links.size > 0 or has_content %} menu-parent menu-parent__horizontal mega-menu{% else %} single{% endif %}"
+              >
+                {{ menu_level_0 }}
+                {%- if link.links.size > 0 or has_content -%}
+                  <div
+                    class="custom-scrollbar submenu submenu-horizontal invisible-1025 absolute{% if section_st.logo_position == 'left' %} start-0{% endif %} gradient p-0 py-1025-40{% if full_width %} full-width inset-x-0{% else %} mega-menu-custom-width{% if block_st.center_submenu %} inset-x-0 mx-auto{% endif %}{% endif %} overflow-x-hidden color-default"
+                    style="--mega_custom_width: {{ mega_custom_width }}px;"
+                  >
                   <div class="hidden-1025 grey-bg px-30 border-bottom flex gap-15 align-center justify-between{% if theme_st.menu_font == 'heading_font' %} heading-style{% endif %}">
                     <back-menu
                       class="py-10 min-h-55 min-h-1025-50 inline-flex gap-20 align-center fs-big-1 heading-style"
@@ -156,6 +194,17 @@
                   </div>
                   <div class="{% if full_width %}{% if section_width == 'container' %}container{% else %}fluid_container{% endif %}{% else %}stretch_width{% endif %}">
                     {%- case last_block.type -%}
+                      {%- when 'menu_mega' -%}
+                        <div class="flex flex-column gap-30 flex-1025-row">
+                          {% if link.links.size > 0 %}
+                            <div
+                              class="menu-list"
+                              style="--row-gap: 40px; --col-desktop:{{ block_st.mega_menu_column }};"
+                            >
+                              {%- render 'submenu-list', link: link -%}
+                            </div>
+                          {% endif %}
+                        </div>
                       {%- when 'menu_promotion' -%}
                         {% assign banner_count = 0 %}
                         {% for i in (1..2) %}
@@ -382,6 +431,7 @@
                 </div>
               {%- endif -%}
             </li>
+            {% endif %}
           {% else %}
             <li
               {{ block.shopify_attributes }}
@@ -563,6 +613,7 @@
               assign mega_custom_width = block_st.mega_custom_width
             -%}
             {%- case last_block.type -%}
+              {%- when 'menu_single', 'menu_mega' -%}
               {%- when 'menu_promotion' -%}
                 {%- for i in (1..2) -%}
                   {%- capture promotion -%}promotion_image_{{ i }}{%- endcapture -%}
@@ -624,17 +675,54 @@
               {%- endif -%}
               </menu-item>
             {%- endcapture -%}
-            <li
-              {{ block.shopify_attributes }}
-              class="level0{% if link.links.size or has_content %} menu-parent menu-parent__horizontal mega-menu{% else %} single{% endif %}"
-              {{ block.shopify_attributes }}
-            >
-              {{ menu_level_0 }}
-              {%- if link.links.size > 0 or has_content -%}
-                <div
-                  class="custom-scrollbar submenu submenu-horizontal invisible-1025 absolute{% if section_st.logo_position == 'left' %} start-0{% endif %} gradient p-0 py-1025-40{% if full_width %} full-width inset-x-0{% else %} mega-menu-custom-width{% if block_st.center_submenu %} inset-x-0 mx-auto{% endif %}{% endif %} overflow-x-hidden color-default"
-                  style="--mega_custom_width: {{ mega_custom_width }}px"
-                >
+            {% if last_block.type == 'menu_single' %}
+              <li
+                {{ last_block.shopify_attributes }}
+                class="level0{% if link.links.size > 0 %} menu-parent menu-parent__horizontal dropdown-menu{% else %} single{% endif %}"
+              >
+                {{ menu_level_0 }}
+                {%- if link.links.size > 0 -%}
+                  <div
+                    class="submenu submenu-horizontal invisible-1025 absolute gradient color-default{% if full_width %} full-width inset-x-0{% elsif block_st.center_submenu %} inset-x-0 mx-auto{% endif %}"
+                    style="--mega_custom_width: {{ mega_custom_width }}px;{% if block_st.single_menu_column > 1 %} --single-menu-columns: {{ block_st.single_menu_column }};{% endif %}"
+                  >
+                    <div class="hidden-1025 grey-bg px-30 border-bottom flex gap-15 align-center justify-between{% if theme_st.menu_font == 'heading_font' %} heading-style{% endif %}">
+                      <back-menu
+                        class="py-10 min-h-55 min-h-1025-50 inline-flex gap-20 align-center fs-big-1 heading-style"
+                        role="link"
+                      >
+                        {% if enable_rtl %}
+                          <svg width="6" height="11" fill="none">
+                            <use href="#icon-next" />
+                          </svg>
+                        {% else %}
+                          <svg width="6" height="11" fill="none">
+                            <use href="#icon-back" />
+                          </svg>
+                        {% endif %}
+                        {{ link.title }}
+                      </back-menu>
+                      <close-menu class="close-menu lh-1 ms-10">
+                        <svg width="13" height="13" viewBox="0 0 13 13" fill="none">
+                          <use href="#icon-close" />
+                        </svg>
+                      </close-menu>
+                    </div>
+                    {%- render 'submenu-list', link: link, menu_type: 'dropdown' -%}
+                  </div>
+                {%- endif -%}
+              </li>
+            {% else %}
+              <li
+                {{ last_block.shopify_attributes }}
+                class="level0{% if link.links.size > 0 or has_content %} menu-parent menu-parent__horizontal mega-menu{% else %} single{% endif %}"
+              >
+                {{ menu_level_0 }}
+                {%- if link.links.size > 0 or has_content -%}
+                  <div
+                    class="custom-scrollbar submenu submenu-horizontal invisible-1025 absolute{% if section_st.logo_position == 'left' %} start-0{% endif %} gradient p-0 py-1025-40{% if full_width %} full-width inset-x-0{% else %} mega-menu-custom-width{% if block_st.center_submenu %} inset-x-0 mx-auto{% endif %}{% endif %} overflow-x-hidden color-default"
+                    style="--mega_custom_width: {{ mega_custom_width }}px"
+                  >
                   <div class="hidden-1025 grey-bg px-30 border-bottom flex gap-15 align-center justify-between{% if theme_st.menu_font == 'heading_font' %} heading-style{% endif %}">
                     <back-menu
                       class="py-10 min-h-55 min-h-1025-50 inline-flex gap-20 align-center fs-big-1 heading-style"
@@ -659,6 +747,17 @@
                   </div>
                   <div class="{% if full_width %}{% if section_width == 'container' %}container{% else %}fluid_container{% endif %}{% else %}stretch_width{% endif %}">
                     {%- case last_block.type -%}
+                      {%- when 'menu_mega' -%}
+                        <div class="flex flex-column gap-30 flex-1025-row">
+                          {% if link.links.size > 0 %}
+                            <div
+                              class="menu-list"
+                              style="--row-gap: 40px; --col-desktop:{{ block_st.mega_menu_column }};"
+                            >
+                              {%- render 'submenu-list', link: link -%}
+                            </div>
+                          {% endif %}
+                        </div>
                       {%- when 'menu_promotion' -%}
                         {% assign banner_count = 0 %}
                         {% for i in (1..2) %}
@@ -885,6 +984,7 @@
                 </div>
               {%- endif -%}
             </li>
+            {% endif %}
           {% else %}
             <li
               {{ block.shopify_attributes }}
