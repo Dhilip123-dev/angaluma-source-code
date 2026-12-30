@@ -58,6 +58,8 @@
               assign has_content = false
               assign full_width = block_st.full_width
               assign mega_custom_width = block_st.mega_custom_width
+              assign menu_x_gap = block_st.menu_x_gap | default: 10
+              assign menu_y_gap = block_st.menu_y_gap | default: 10
             -%}
             {%- case last_block.type -%}
               {%- when 'menu_single', 'menu_mega' -%}
@@ -125,13 +127,13 @@
             {% if last_block.type == 'menu_single' %}
               <li
                 {{ last_block.shopify_attributes }}
-                class="level0{% if link.links.size > 0 %} menu-parent menu-parent__horizontal dropdown-menu{% else %} single{% endif %}"
+                class="level0{% if link.links.size > 0 %} menu-parent menu-parent__horizontal dropdown-menu dropdown-menu--single{% else %} single{% endif %}"
               >
                 {{ menu_level_0 }}
                 {%- if link.links.size > 0 -%}
                   <div
                     class="submenu submenu-horizontal invisible-1025 absolute gradient color-default{% if full_width %} full-width inset-x-0{% elsif block_st.center_submenu %} inset-x-0 mx-auto{% endif %}"
-                    style="--mega_custom_width: {{ mega_custom_width }}px;{% if block_st.single_menu_column > 1 %} --single-menu-columns: {{ block_st.single_menu_column }};{% endif %}"
+                    style="--mega_custom_width: {{ mega_custom_width }}px; --menu-x-gap: {{ menu_x_gap }}px; --menu-y-gap: {{ menu_y_gap }}px;{% if block_st.single_menu_column > 1 %} --single-menu-columns: {{ block_st.single_menu_column }};{% endif %}"
                   >
                     <div class="hidden-1025 grey-bg px-30 border-bottom flex gap-15 align-center justify-between{% if theme_st.menu_font == 'heading_font' %} heading-style{% endif %}">
                       <back-menu
@@ -155,14 +157,14 @@
                         </svg>
                       </close-menu>
                     </div>
-                    {%- render 'submenu-list', link: link, menu_type: 'dropdown' -%}
+                    {%- render 'submenu-list', link: link, menu_type: 'dropdown', use_heading_font: true -%}
                   </div>
                 {%- endif -%}
               </li>
             {% else %}
               <li
                 {{ last_block.shopify_attributes }}
-                class="level0{% if link.links.size > 0 or has_content %} menu-parent menu-parent__horizontal mega-menu{% else %} single{% endif %}"
+                class="level0{% if link.links.size > 0 or has_content %} menu-parent menu-parent__horizontal mega-menu{% if last_block.type == 'menu_mega' %} mega-menu--simple{% endif %}{% else %} single{% endif %}"
               >
                 {{ menu_level_0 }}
                 {%- if link.links.size > 0 or has_content -%}
@@ -199,7 +201,7 @@
                           {% if link.links.size > 0 %}
                             <div
                               class="menu-list"
-                              style="--row-gap: 40px; --col-desktop:{{ block_st.mega_menu_column }};"
+                              style="--menu-x-gap: {{ menu_x_gap }}px; --menu-y-gap: {{ menu_y_gap }}px; --col-desktop:{{ block_st.mega_menu_column }};"
                             >
                               {%- render 'submenu-list', link: link -%}
                             </div>
@@ -227,7 +229,7 @@
                           {% if link.links.size > 0 %}
                             <div
                               class="menu-list"
-                              style="--row-gap: 40px; --col-desktop:{{ block_st.promotion_menu_column }};"
+                              style="--menu-x-gap: {{ menu_x_gap }}px; --menu-y-gap: {{ menu_y_gap }}px; --col-desktop:{{ block_st.promotion_menu_column }};"
                             >
                               {%- render 'submenu-list', link: link, only_for_domain: only_for_glozin -%}
                             </div>
@@ -317,7 +319,7 @@
                           {% if link.links.size > 0 %}
                             <div
                               class="menu-list"
-                              style="--row-gap: 40px; --col-desktop:{{ block_st.collection_menu_column }};"
+                              style="--menu-x-gap: {{ menu_x_gap }}px; --menu-y-gap: {{ menu_y_gap }}px; --col-desktop:{{ block_st.collection_menu_column }};"
                             >
                               {%- render 'submenu-list', link: link -%}
                             </div>
@@ -392,7 +394,7 @@
                           {% if link.links.size > 0 %}
                             <div
                               class="menu-list"
-                              style="--row-gap: 40px; --col-desktop:{{ block_st.product_menu_column }};"
+                              style="--menu-x-gap: {{ menu_x_gap }}px; --menu-y-gap: {{ menu_y_gap }}px; --col-desktop:{{ block_st.product_menu_column }};"
                             >
                               {%- render 'submenu-list', link: link -%}
                             </div>
@@ -611,6 +613,8 @@
               assign has_content = false
               assign full_width = block_st.full_width
               assign mega_custom_width = block_st.mega_custom_width
+              assign menu_x_gap = block_st.menu_x_gap | default: 10
+              assign menu_y_gap = block_st.menu_y_gap | default: 10
             -%}
             {%- case last_block.type -%}
               {%- when 'menu_single', 'menu_mega' -%}
@@ -678,13 +682,13 @@
             {% if last_block.type == 'menu_single' %}
               <li
                 {{ last_block.shopify_attributes }}
-                class="level0{% if link.links.size > 0 %} menu-parent menu-parent__horizontal dropdown-menu{% else %} single{% endif %}"
+                class="level0{% if link.links.size > 0 %} menu-parent menu-parent__horizontal dropdown-menu dropdown-menu--single{% else %} single{% endif %}"
               >
                 {{ menu_level_0 }}
                 {%- if link.links.size > 0 -%}
                   <div
                     class="submenu submenu-horizontal invisible-1025 absolute gradient color-default{% if full_width %} full-width inset-x-0{% elsif block_st.center_submenu %} inset-x-0 mx-auto{% endif %}"
-                    style="--mega_custom_width: {{ mega_custom_width }}px;{% if block_st.single_menu_column > 1 %} --single-menu-columns: {{ block_st.single_menu_column }};{% endif %}"
+                    style="--mega_custom_width: {{ mega_custom_width }}px; --menu-x-gap: {{ menu_x_gap }}px; --menu-y-gap: {{ menu_y_gap }}px;{% if block_st.single_menu_column > 1 %} --single-menu-columns: {{ block_st.single_menu_column }};{% endif %}"
                   >
                     <div class="hidden-1025 grey-bg px-30 border-bottom flex gap-15 align-center justify-between{% if theme_st.menu_font == 'heading_font' %} heading-style{% endif %}">
                       <back-menu
@@ -708,14 +712,14 @@
                         </svg>
                       </close-menu>
                     </div>
-                    {%- render 'submenu-list', link: link, menu_type: 'dropdown' -%}
+                    {%- render 'submenu-list', link: link, menu_type: 'dropdown', use_heading_font: true -%}
                   </div>
                 {%- endif -%}
               </li>
             {% else %}
               <li
                 {{ last_block.shopify_attributes }}
-                class="level0{% if link.links.size > 0 or has_content %} menu-parent menu-parent__horizontal mega-menu{% else %} single{% endif %}"
+                class="level0{% if link.links.size > 0 or has_content %} menu-parent menu-parent__horizontal mega-menu{% if last_block.type == 'menu_mega' %} mega-menu--simple{% endif %}{% else %} single{% endif %}"
               >
                 {{ menu_level_0 }}
                 {%- if link.links.size > 0 or has_content -%}
@@ -752,7 +756,7 @@
                           {% if link.links.size > 0 %}
                             <div
                               class="menu-list"
-                              style="--row-gap: 40px; --col-desktop:{{ block_st.mega_menu_column }};"
+                              style="--menu-x-gap: {{ menu_x_gap }}px; --menu-y-gap: {{ menu_y_gap }}px; --col-desktop:{{ block_st.mega_menu_column }};"
                             >
                               {%- render 'submenu-list', link: link -%}
                             </div>
@@ -780,7 +784,7 @@
                           {% if link.links.size > 0 %}
                             <div
                               class="menu-list"
-                              style="--row-gap: 40px; --col-desktop:{{ block_st.promotion_menu_column }};"
+                              style="--menu-x-gap: {{ menu_x_gap }}px; --menu-y-gap: {{ menu_y_gap }}px; --col-desktop:{{ block_st.promotion_menu_column }};"
                             >
                               {%- render 'submenu-list', link: link, only_for_domain: only_for_glozin -%}
                             </div>
@@ -870,7 +874,7 @@
                           {% if link.links.size > 0 %}
                             <div
                               class="menu-list"
-                              style="--row-gap: 40px; --col-desktop:{{ block_st.collection_menu_column }};"
+                              style="--menu-x-gap: {{ menu_x_gap }}px; --menu-y-gap: {{ menu_y_gap }}px; --col-desktop:{{ block_st.collection_menu_column }};"
                             >
                               {%- render 'submenu-list', link: link -%}
                             </div>
@@ -945,7 +949,7 @@
                           {% if link.links.size > 0 %}
                             <div
                               class="menu-list"
-                              style="--row-gap: 40px; --col-desktop:{{ block_st.product_menu_column }};"
+                              style="--menu-x-gap: {{ menu_x_gap }}px; --menu-y-gap: {{ menu_y_gap }}px; --col-desktop:{{ block_st.product_menu_column }};"
                             >
                               {%- render 'submenu-list', link: link -%}
                             </div>

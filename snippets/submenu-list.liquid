@@ -85,7 +85,7 @@
       <li class="menu-link level-1 {% if only_for_domain == true %} hidden block-1025 {% endif %}">
         <menu-item class="relative static-1025 flex justify-between align-center border-bottom border-bottom-1025-0">
           <a
-            class="menu_item-link {% if only_for_domain == true %}  hidden-important {% endif %}  no-underline{% if menu_type != 'dropdown' %} heading-style{% endif %} py-10 py-1025-5 min-h-55 min-h-1025-unset inline-flex align-center"
+            class="menu_item-link {% if only_for_domain == true %}  hidden-important {% endif %}  no-underline{% if menu_type != 'dropdown' or use_heading_font %} heading-style{% endif %} py-10 py-1025-5 min-h-55 min-h-1025-unset inline-flex align-center"
             href="{{ child_link.url }}"
           >
             {% liquid
