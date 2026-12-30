@@ -18,8 +18,34 @@
       endif
     endfor
   endfor
+  assign whatsapp_label = block_st.whatsapp_label | default: 'Ask about this item on WhatsApp'
+  assign whatsapp_prefix = block_st.whatsapp_message | default: "Hi, I'd like to know more about"
+  assign whatsapp_raw = block_st.whatsapp_number | strip
+  if whatsapp_raw == blank or whatsapp_raw == '#'
+    assign whatsapp_raw = theme_st.whatsapp | strip
+  endif
+  if whatsapp_raw == blank or whatsapp_raw == '#'
+    assign whatsapp_raw = theme_st.store_phone | strip
+  endif
+  assign whatsapp_product_url = product.selected_or_first_available_variant.url | default: product.url | prepend: request.origin
+  assign whatsapp_prefill = whatsapp_prefix | append: ' ' | append: product.title | append: ' - ' | append: whatsapp_product_url
+  assign whatsapp_encoded_text = whatsapp_prefill | url_encode
+  if whatsapp_raw contains 'wa.me/' or whatsapp_raw contains 'whatsapp.com'
+    if whatsapp_raw contains '?'
+      assign whatsapp_href = whatsapp_raw | append: '&text=' | append: whatsapp_encoded_text
+    else
+      assign whatsapp_href = whatsapp_raw | append: '?text=' | append: whatsapp_encoded_text
+    endif
+  else
+    assign whatsapp_digits = whatsapp_raw | remove: '+' | remove: ' ' | remove: '-' | remove: '(' | remove: ')' | remove: '.'
+    if whatsapp_digits != blank
+      assign whatsapp_href = 'https://api.whatsapp.com/send?phone=' | append: whatsapp_digits | append: '&text=' | append: whatsapp_encoded_text
+    else
+      assign whatsapp_href = 'https://api.whatsapp.com/send?text=' | append: whatsapp_encoded_text
+    endif
+  endif
 %}
-{% if block_st.show_ask_question == true or block_st.show_share == true or block_st.show_compare_color == true %}
+{% if block_st.show_ask_question == true or block_st.show_ask_whatsapp == true or block_st.show_share == true or block_st.show_compare_color == true %}
   <div
     class="product-addons flex flex-wrap gap-30 align-center pb-25 mb-20 border-bottom row-gap-custom{% if enable_skeleton_loading %} skeleton-loading{% endif %}"
     style="--row-gap: 15px;"
@@ -78,6 +104,54 @@
           {%- render 'ask-question-form' -%}
         </div>
       </product-addons>
+    {% endif %}
+    {% if block_st.show_ask_whatsapp == true %}
+      <a
+        id="AskWhatsapp-{{ section.id }}-{{ block.id }}"
+        href="{{ whatsapp_href | escape }}"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="product-addons__whatsapp pointer inline-flex align-center gap-10 lh-normal text-color hover-heading-color no-underline"
+        data-whatsapp-raw="{{ whatsapp_raw | escape }}"
+        data-whatsapp-title="{{ product.title | escape }}"
+        data-whatsapp-prefix="{{ whatsapp_prefix | escape }}"
+      >
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" class="text-color hover-heading-color" aria-hidden="true">
+          <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M19.07 4.93A9.93 9.93 0 0 0 12.02 2C6.51 2 2.02 6.49 2.02 12c0 1.76.46 3.48 1.34 5L2 22l5.13-1.34A9.96 9.96 0 0 0 12.02 22h.01c5.51 0 9.99-4.49 9.99-10 0-2.67-1.04-5.18-2.95-7.07Zm-7.05 15.38h-.01a8.3 8.3 0 0 1-4.23-1.16l-.3-.18-3.04.8.81-2.97-.2-.31a8.29 8.29 0 0 1-1.27-4.41c0-4.58 3.72-8.31 8.31-8.31 2.22 0 4.3.87 5.87 2.43a8.25 8.25 0 0 1 2.44 5.88c0 4.58-3.73 8.31-8.31 8.31Zm4.56-6.22c-.25-.13-1.48-.73-1.71-.81-.23-.09-.4-.13-.56.12-.17.25-.64.81-.79.98-.14.17-.29.19-.54.06-.25-.12-1.06-.39-2.01-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.38.11-.51.11-.11.25-.29.38-.44.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08s.89 2.42 1.02 2.58c.12.17 1.76 2.69 4.26 3.77.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.48-.6 1.69-1.19.21-.58.21-1.08.15-1.19-.07-.1-.23-.17-.48-.29Z"/>
+        </svg>
+        <span>{{ whatsapp_label | escape }}</span>
+      </a>
+      <style>
+        .product-addons .product-addons__whatsapp {
+          color: var(--color-text);
+          transition: color 0.2s ease;
+        }
+        .product-addons .product-addons__whatsapp:hover {
+          color: var(--color-heading);
+        }
+      </style>
+      <script>
+        (function () {
+          const link = document.getElementById('AskWhatsapp-{{ section.id }}-{{ block.id }}');
+          if (!link || link.dataset.bound === '1') return;
+          link.dataset.bound = '1';
+          link.addEventListener('click', function () {
+            const currentUrl = (window.location && window.location.href) ? window.location.href : link.href;
+            const raw = (link.dataset.whatsappRaw || '').trim();
+            const prefix = link.dataset.whatsappPrefix || "Hi, I'd like to know more about";
+            const title = link.dataset.whatsappTitle || document.title;
+            const text = encodeURIComponent(prefix + ' ' + title + ' - ' + currentUrl);
+            if (raw.indexOf('wa.me/') !== -1 || raw.indexOf('whatsapp.com') !== -1) {
+              link.href = raw + (raw.indexOf('?') !== -1 ? '&' : '?') + 'text=' + text;
+            } else {
+              const digits = raw.replace(/[^\d]/g, '');
+              link.href = digits
+                ? 'https://api.whatsapp.com/send?phone=' + digits + '&text=' + text
+                : 'https://api.whatsapp.com/send?text=' + text;
+            }
+          });
+        })();
+      </script>
     {% endif %}
     {% if block_st.show_share == true %}
       <product-addons
@@ -250,6 +324,33 @@
       "id": "show_ask_question",
       "default": true,
       "label": "t:sections.main-product.blocks.product_addons.settings.show_ask_question"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_ask_whatsapp",
+      "default": true,
+      "label": "Show ask about this item on WhatsApp"
+    },
+    {
+      "type": "text",
+      "id": "whatsapp_label",
+      "default": "Ask about this item on WhatsApp",
+      "label": "WhatsApp link text",
+      "visible_if": "{{ block.settings.show_ask_whatsapp }}"
+    },
+    {
+      "type": "text",
+      "id": "whatsapp_number",
+      "label": "WhatsApp phone number",
+      "info": "Optional. Include country code (e.g. 919994892040). Uses Theme Settings WhatsApp or Store phone when blank.",
+      "visible_if": "{{ block.settings.show_ask_whatsapp }}"
+    },
+    {
+      "type": "text",
+      "id": "whatsapp_message",
+      "default": "Hi, I'd like to know more about",
+      "label": "WhatsApp message prefix",
+      "visible_if": "{{ block.settings.show_ask_whatsapp }}"
     },
     {
       "type": "checkbox",
