@@ -759,7 +759,7 @@
                   data-fe-amount="{{ shipping_rate }}"
                   data-fe-unavaiable="{{ 'general.cart.free_shipping' | t }}"
                   data-fe-avaiable="{{ 'general.cart.free_shipping_avaiable' | t }}"
-                  class="block cart_shipping cart_threshold border-0 border-bottom mt-15 pb-25{% if items_subtotal_price >= shipping_price %} cart_shipping_free{% endif %}"
+                  class="block cart_shipping cart_threshold border-0 border-bottom mt-15 pb-25 mb-25{% if items_subtotal_price >= shipping_price %} cart_shipping_free{% endif %}"
                 >
                   <div class="progress-bar cart_bar_w relative rounded-10">
                     <span
@@ -783,7 +783,7 @@
                 </free-ship-progress-bar>
               {% endif %}
               {%- if enable_cart_note -%}
-                <cart-note class="cart__note field block gap-0 border-0 border-bottom lh-1 {% if free_shipping and shipping_rate > 0 %} pt-25 pb-30{% else %} pb-30{% endif %} mb-25">
+                <cart-note class="cart__note field block gap-0 border-0 border-bottom lh-1 pb-30 mb-25">
                   <h6 class="mt-0 mb-15 lh-normal">
                     {{- 'general.cart.note.title' | t -}}
                   </h6>
@@ -801,74 +801,9 @@
                   </div>
                 </cart-note>
               {% endif %}
-              {%- if show_estimate_shipping -%}
-                <cart-estimate
-                  class="addon no-js-hidden field block {% if enable_discount_code %}border-0 border-bottom lh-1 pb-30 mb-25{% else %}mb-20 mb-lg-40 lh-normal mt-15 pb-15{% endif %}"
-                  id="shipping"
-                >
-                  <div class="addon-content">
-                    <h6 class="mt-25 mb-12">{{ 'general.cart.shipping.estimate_shipping_title' | t }}</h6>
-                    <div data-address="root" class="mb-20">
-                      <div class="form-group mb-15 flex flex-column">
-                        <label class="mb-5" for="address_country">{{ 'customer.addresses.country' | t }}</label>
-                        <select
-                          id="address_country"
-                          class="form-control"
-                          name="address[country]"
-                          data-default="India"
-                        >
-                          {{ country_option_tags }}
-                        </select>
-                      </div>
-                      <div
-                        id="address_province_container"
-                        class="address_province_container form-group mb-15 flex flex-column"
-                      >
-                        <label class="mb-5" for="address_province">{{ 'customer.addresses.province' | t }}</label>
-                        {% # theme-check-disable UndefinedObject %}
-                        <select
-                          id="address_province"
-                          class="form-control"
-                          name="address[province]"
-                          data-default="{{ form.province | default: 'Tamil Nadu' }}"
-                        ></select>
-                        {% # theme-check-disable UndefinedObject %}
-                      </div>
-                      <div class="form-group flex flex-column">
-                        <label class="mb-5" for="AddressZip">{{ 'customer.addresses.zip' | t }}</label>
-                        <div class="form-floating">
-                          {% # theme-check-disable UndefinedObject %}
-                          <input
-                            type="text"
-                            class="form-control w-full"
-                            id="AddressZip"
-                            name="address[zip]"
-                            value="{{ form.zip }}"
-                            autocapitalize="characters"
-                            placeholder="{{ 'customer.addresses.zip' | t }}"
-                          >
-                          <label for="AddressZip">{{ 'customer.addresses.zip' | t }}</label>
-                          {% # theme-check-disable UndefinedObject %}
-                        </div>
-                      </div>
-                    </div>
-                    <div class="addon-actions">
-                      <button type="button" class="btn-primary btn-save w-full" data-action="shipping">
-                        {{ 'general.cart.shipping.estimate_shipping_button' | t }}
-                      </button>
-                    </div>
-                    <div
-                      class="addon-message mt-15 rich__text-m0"
-                      data-show-delivery-days=""
-                      data-delivery-day-one="{{ 'general.cart.delivery_days.one' | t }}"
-                      data-delivery-days-other="{{ 'general.cart.delivery_days.other' | t }}"
-                    ></div>
-                  </div>
-                </cart-estimate>
-              {% endif %}
               {% if enable_discount_code %}
-                <cart-discount class="cart__discount mt-15 pb-15 no-js-hidden mb-20 mb-lg-40 lh-normal">
-                  <h6 class="mt-25 mb-12">
+                <cart-discount class="cart__discount block no-js-hidden border-0 border-bottom pb-25 mb-25 lh-normal">
+                  <h6 class="mt-0 mb-12">
                     {{ 'general.cart.coupon.title' | t }}
                   </h6>
                   <form
@@ -928,7 +863,7 @@
                   </ul>
                 </cart-discount>
               {% endif %}
-              <div class="totals flex flex-wrap gap-5 align-center justify-between mb-10 h5 mt-20 pt-25 border-top">
+              <div class="totals flex flex-wrap gap-5 align-center justify-between mb-10 h5 mt-0">
                 <span class="totals__subtotal"> {{ 'general.cart.subtotal' | t }}:</span>
                 {{ cart.total_price | money_with_currency }}
               </div>
@@ -1021,6 +956,71 @@
                 {% endif %}
               {% endif %}
               <div id="cart-errors"></div>
+              {%- if show_estimate_shipping -%}
+                <cart-estimate
+                  class="addon no-js-hidden field block border-0 border-top mt-25 pt-25 lh-normal"
+                  id="shipping"
+                >
+                  <div class="addon-content">
+                    <h6 class="mt-0 mb-12">{{ 'general.cart.shipping.estimate_shipping_title' | t }}</h6>
+                    <div data-address="root" class="mb-20">
+                      <div class="form-group mb-15 flex flex-column">
+                        <label class="mb-5" for="address_country">{{ 'customer.addresses.country' | t }}</label>
+                        <select
+                          id="address_country"
+                          class="form-control"
+                          name="address[country]"
+                          data-default="India"
+                        >
+                          {{ country_option_tags }}
+                        </select>
+                      </div>
+                      <div
+                        id="address_province_container"
+                        class="address_province_container form-group mb-15 flex flex-column"
+                      >
+                        <label class="mb-5" for="address_province">{{ 'customer.addresses.province' | t }}</label>
+                        {% # theme-check-disable UndefinedObject %}
+                        <select
+                          id="address_province"
+                          class="form-control"
+                          name="address[province]"
+                          data-default="Tamil Nadu"
+                        ></select>
+                        {% # theme-check-disable UndefinedObject %}
+                      </div>
+                      <div class="form-group flex flex-column">
+                        <label class="mb-5" for="AddressZip">{{ 'customer.addresses.zip' | t }}</label>
+                        <div class="form-floating">
+                          {% # theme-check-disable UndefinedObject %}
+                          <input
+                            type="text"
+                            class="form-control w-full"
+                            id="AddressZip"
+                            name="address[zip]"
+                            value="{{ form.zip }}"
+                            autocapitalize="characters"
+                            placeholder="{{ 'customer.addresses.zip' | t }}"
+                          >
+                          <label for="AddressZip">{{ 'customer.addresses.zip' | t }}</label>
+                          {% # theme-check-disable UndefinedObject %}
+                        </div>
+                      </div>
+                    </div>
+                    <div class="addon-actions">
+                      <button type="button" class="btn-primary btn-save w-full" data-action="shipping">
+                        {{ 'general.cart.shipping.estimate_shipping_button' | t }}
+                      </button>
+                    </div>
+                    <div
+                      class="addon-message mt-15 rich__text-m0"
+                      data-show-delivery-days=""
+                      data-delivery-day-one="{{ 'general.cart.delivery_days.one' | t }}"
+                      data-delivery-days-other="{{ 'general.cart.delivery_days.other' | t }}"
+                    ></div>
+                  </div>
+                </cart-estimate>
+              {% endif %}
             </div>
             <div class="cart-content mt-30 grey-bg p-30 rounded">
               {%- if heading_delivery != blank or description_delivery != blank -%}
