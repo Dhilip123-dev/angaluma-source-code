@@ -3,6 +3,11 @@
   assign section_st = section.settings
   assign enable_skeleton_loading = section_st.enable_skeleton_loading
 %}
+{%- style -%}
+  #shopify-section-{{ section.id }} .trust-badge {
+    margin-top: 2.4rem;
+  }
+{%- endstyle -%}
 {% if block_st.message != blank
   or block_st.trust_badge_image != blank
   or shop.enabled_payment_types != empty

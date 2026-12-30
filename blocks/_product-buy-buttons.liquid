@@ -4,6 +4,15 @@
   assign products_group = product.metafields.custom.product_grouped
   assign product_form_id = 'product-form-' | append: section.id
 %}
+{%- style -%}
+  #shopify-section-{{ section.id }} .product-detail__buy-buttons .product-form__buttons {
+    row-gap: 18px;
+    column-gap: 10px;
+  }
+  #shopify-section-{{ section.id }} .product-detail__buy-buttons .product__submit-form-cart {
+    row-gap: 14px;
+  }
+{%- endstyle -%}
 {%- if product.metafields.custom.external_affiliate == blank -%}
   {% if products_group == blank %}
     <div

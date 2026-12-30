@@ -384,6 +384,78 @@ input.option-disabled + .product__item-option,
   pointer-events: none;
   background-color: var(--grey-color);
 }
+/* Single Page View & Quick View Variant Picker */
+:is(.product-detail__variant-picker, variant-radios-single)
+  .product-form__input
+  .product__item-option {
+  font-size: 12px;
+  padding: 5px 12px;
+  line-height: 1.3;
+  color: #cb2828;
+  background-color: rgba(203, 40, 40, 0.06);
+  border-color: rgba(203, 40, 40, 0.45);
+  transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+@media screen and (min-width: 768px) {
+  :is(.product-detail__variant-picker, variant-radios-single)
+    .product-form__input
+    .product__item-option {
+    font-size: 13px;
+    padding: 6px 14px;
+  }
+}
+:is(.product-detail__variant-picker, variant-radios-single)
+  .product-form__input
+  input[type="radio"]:not(.option-disabled):not(:checked)
+  + label.product__item-option:hover {
+  color: #cb2828;
+  background-color: rgba(203, 40, 40, 0.14);
+  border-color: #cb2828;
+}
+:is(.product-detail__variant-picker, variant-radios-single)
+  .product-form__input
+  input[type="radio"]:not(.option-disabled):checked
+  + label.product__item-option,
+:is(.product-detail__variant-picker, variant-radios-single)
+  .product-form__input
+  input[type="radio"]:not(.option-disabled):checked
+  + label.product__item-option:hover {
+  color: #ffffff;
+  background-color: #cb2828;
+  border-color: #cb2828;
+}
+:is(.product-detail__variant-picker, variant-radios-single)
+  .product-form__input
+  input[type="radio"]:focus-visible
+  + label.product__item-option {
+  outline: 2px solid #cb2828;
+  outline-offset: 2px;
+}
+:is(.product-detail__variant-picker, variant-radios-single)
+  .product-form__input
+  input.option-disabled
+  + .product__item-option,
+:is(.product-detail__variant-picker, variant-radios-single)
+  .product-form__input
+  .option-disabled
+  .product__item-option {
+  color: rgba(203, 40, 40, 0.45);
+  background-color: rgba(203, 40, 40, 0.03);
+  border-color: rgba(203, 40, 40, 0.25);
+  --color-border: rgba(203, 40, 40, 0.35);
+}
+:is(.product-detail__variant-picker, variant-radios-single)
+  .product-form__input
+  input[type="radio"]:checked
+  + label.product__color-swatch,
+:is(.product-detail__variant-picker, variant-radios-single)
+  .product-form__input
+  .product__color-swatch:hover,
+:is(.product-detail__variant-picker, variant-radios-single)
+  .product-form__input
+  .product__color-swatch.active {
+  --color-border: #cb2828;
+}
 .custom-select .select__dropdown {
   position: absolute;
   background-color: #f9f9f9;

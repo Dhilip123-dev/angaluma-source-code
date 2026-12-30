@@ -109,6 +109,7 @@
 .product-collapsible-row__content {
   font-size: 1.4rem;
   line-height: 1.65;
+  letter-spacing: 0.6px;
   color: var(--color-text, #514943);
 }
 .product-collapsible-row .icon_plus-animation::before,
