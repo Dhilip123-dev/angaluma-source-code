@@ -1,8 +1,8 @@
 /*! PhotoSwipe main CSS by Dmytro Semenov | photoswipe.com */
 
 .pswp {
-  --pswp-bg: #fff;
-  --pswp-placeholder-bg: #fff;
+  --pswp-bg: #000;
+  --pswp-placeholder-bg: #000;
 
   --pswp-root-z-index: 100000;
   --pswp-preloader-color: rgba(79, 79, 79, 0.4);
