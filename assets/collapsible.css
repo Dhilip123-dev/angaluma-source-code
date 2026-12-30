@@ -117,6 +117,10 @@
   font-size: 1.4rem;
   line-height: 1.65;
   color: var(--color-text, #514943);
+  padding-bottom: 18px;
+}
+.product-collapsible-row__content > :last-child {
+  margin-bottom: 0;
 }
 .product-collapsible-row .icon_plus-animation::before,
 .product-collapsible-row .icon_plus-animation::after {
