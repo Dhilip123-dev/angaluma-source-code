@@ -815,7 +815,7 @@
                           id="address_country"
                           class="form-control"
                           name="address[country]"
-                          data-default="United States"
+                          data-default="India"
                         >
                           {{ country_option_tags }}
                         </select>
@@ -830,7 +830,7 @@
                           id="address_province"
                           class="form-control"
                           name="address[province]"
-                          data-default="{{ form.province }}"
+                          data-default="{{ form.province | default: 'Tamil Nadu' }}"
                         ></select>
                         {% # theme-check-disable UndefinedObject %}
                       </div>
