@@ -1,0 +1,461 @@
+{% liquid
+  assign block_st = block.settings
+  assign product = closest.product
+  assign section_st = section.settings
+  assign enable_skeleton_loading = section_st.enable_skeleton_loading
+  assign heading_text = block_st.heading | default: 'Share this with family & friends'
+  assign share_url = product.selected_or_first_available_variant.url | default: product.url | prepend: request.origin
+  assign share_title = product.title | default: shop.name
+  assign share_media = product.featured_image | default: product.selected_or_first_available_variant.featured_image
+  assign share_media_url = ''
+  if share_media != blank
+    assign share_media_url = share_media | image_url: width: 1200
+    if share_media_url contains 'http'
+    else
+      assign share_media_url = 'https:' | append: share_media_url
+    endif
+  endif
+  assign show_whatsapp = true
+  if block_st.show_whatsapp == false
+    assign show_whatsapp = false
+  endif
+  assign show_facebook = true
+  if block_st.show_facebook == false
+    assign show_facebook = false
+  endif
+  assign show_instagram = true
+  if block_st.show_instagram == false
+    assign show_instagram = false
+  endif
+  assign show_twitter = true
+  if block_st.show_twitter == false
+    assign show_twitter = false
+  endif
+  assign show_pinterest = true
+  if block_st.show_pinterest == false
+    assign show_pinterest = false
+  endif
+  assign show_copy_link = true
+  if block_st.show_copy_link == false
+    assign show_copy_link = false
+  endif
+  assign raw_instagram = block_st.instagram_url | default: settings.instagram | default: shop.brand.metafields.social_links.instagram.value | strip
+  assign instagram_url = 'https://www.instagram.com/'
+  if raw_instagram != blank and raw_instagram != '#'
+    assign instagram_url = raw_instagram
+  endif
+  assign copy_color = block_st.copy_button_color | default: '#CB2828'
+-%}
+
+{% if show_whatsapp or show_facebook or show_instagram or show_twitter or show_pinterest or show_copy_link %}
+  <div
+    id="ProductShare-{{ section.id }}-{{ block.id }}"
+    class="product-share-inline{% if enable_skeleton_loading %} skeleton-loading{% endif %}"
+    data-default-url="{{ share_url | escape }}"
+    data-share-title="{{ share_title | escape }}"
+    data-share-media="{{ share_media_url | escape }}"
+    {{ block.shopify_attributes }}
+  >
+    {% if heading_text != blank %}
+      <p class="product-share-inline__heading">{{ heading_text | escape }}</p>
+    {% endif %}
+
+    <div class="product-share-inline__list">
+      {% if show_whatsapp %}
+        <a
+          href="https://api.whatsapp.com/send?text={{ share_url | url_encode }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="product-share-inline__btn product-share-inline__btn--whatsapp"
+          data-share-platform="whatsapp"
+          aria-label="{{ 'general.social.links.whatsapp' | t }}"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M19.07 4.93A9.93 9.93 0 0 0 12.02 2C6.51 2 2.02 6.49 2.02 12c0 1.76.46 3.48 1.34 5L2 22l5.13-1.34A9.96 9.96 0 0 0 12.02 22h.01c5.51 0 9.99-4.49 9.99-10 0-2.67-1.04-5.18-2.95-7.07Zm-7.05 15.38h-.01a8.3 8.3 0 0 1-4.23-1.16l-.3-.18-3.04.8.81-2.97-.2-.31a8.29 8.29 0 0 1-1.27-4.41c0-4.58 3.72-8.31 8.31-8.31 2.22 0 4.3.87 5.87 2.43a8.25 8.25 0 0 1 2.44 5.88c0 4.58-3.73 8.31-8.31 8.31Zm4.56-6.22c-.25-.13-1.48-.73-1.71-.81-.23-.09-.4-.13-.56.12-.17.25-.64.81-.79.98-.14.17-.29.19-.54.06-.25-.12-1.06-.39-2.01-1.24-.74-.66-1.24-1.48-1.39-1.73-.14-.25-.02-.38.11-.51.11-.11.25-.29.38-.44.12-.14.17-.25.25-.41.08-.17.04-.31-.02-.44-.06-.12-.56-1.35-.77-1.85-.2-.49-.41-.42-.56-.43h-.48c-.17 0-.44.06-.67.31-.23.25-.87.85-.87 2.08s.89 2.42 1.02 2.58c.12.17 1.76 2.69 4.26 3.77.6.26 1.06.41 1.42.53.6.19 1.14.16 1.57.1.48-.07 1.48-.6 1.69-1.19.21-.58.21-1.08.15-1.19-.07-.1-.23-.17-.48-.29Z"/>
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+      {% endif %}
+
+      {% if show_facebook %}
+        <a
+          href="https://www.facebook.com/sharer/sharer.php?u={{ share_url | url_encode }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="product-share-inline__btn product-share-inline__btn--circle product-share-inline__btn--facebook"
+          data-share-platform="facebook"
+          aria-label="{{ 'general.social.links.facebook' | t }}"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path fill="currentColor" d="M13.5 9.5V7.75c0-.81.18-1.25 1.44-1.25H16.5V3h-2.68C10.62 3 9.5 4.5 9.5 7.25V9.5H7.5V13h2v8h4v-8h2.66l.34-3.5H13.5Z"/>
+          </svg>
+        </a>
+      {% endif %}
+
+      {% if show_instagram %}
+        <a
+          href="{{ instagram_url | escape }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="product-share-inline__btn product-share-inline__btn--circle product-share-inline__btn--instagram"
+          data-share-platform="instagram"
+          aria-label="{{ 'general.social.links.instagram' | t }}"
+          title="Copy link & open Instagram"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="2"/>
+            <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+            <circle cx="17.5" cy="6.5" r="1.2" fill="currentColor"/>
+          </svg>
+        </a>
+      {% endif %}
+
+      {% if show_twitter %}
+        <a
+          href="https://twitter.com/intent/tweet?text={{ share_title | url_encode }}&url={{ share_url | url_encode }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="product-share-inline__btn product-share-inline__btn--circle product-share-inline__btn--twitter"
+          data-share-platform="twitter"
+          aria-label="{{ 'general.social.links.twitter' | t }}"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+          </svg>
+        </a>
+      {% endif %}
+
+      {% if show_pinterest %}
+        <a
+          href="https://pinterest.com/pin/create/button/?url={{ share_url | url_encode }}"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="product-share-inline__btn product-share-inline__btn--circle product-share-inline__btn--pinterest"
+          data-share-platform="pinterest"
+          aria-label="{{ 'general.social.links.pinterest' | t }}"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path fill="currentColor" d="M12.22 3C7.72 3 5.33 5.81 5.33 8.87c0 1.42.81 3.19 2.12 3.76.2.09.31.05.35-.14.04-.14.21-.86.29-1.19a.3.3 0 0 0-.07-.29c-.43-.52-.78-1.48-.78-2.38 0-2.3 1.72-4.53 4.65-4.53 2.53 0 4.3 1.72 4.3 4.19 0 2.79-1.41 4.72-3.25 4.72-1.02 0-1.78-.84-1.54-1.88.29-1.23.86-2.56.86-3.45 0-.8-.43-1.46-1.31-1.46-1.04 0-1.88 1.08-1.88 2.52 0 .92.31 1.54.31 1.54l-1.25 5.29c-.33 1.38-.03 3.45-.01 3.63.02.1.14.13.2.05.1-.13 1.35-1.86 1.7-3.11.12-.45.65-2.51.65-2.51.34.65 1.34 1.2 2.4 1.2 3.16 0 5.44-2.91 5.44-6.51C18.67 5.75 15.86 3 12.22 3Z"/>
+          </svg>
+        </a>
+      {% endif %}
+
+      {% if show_copy_link %}
+        <button
+          type="button"
+          class="product-share-inline__btn product-share-inline__btn--copy"
+          data-share-copy
+          data-copy-label="Copy link"
+          data-copied-label="Copied!"
+          aria-label="Copy link"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" class="product-share-inline__copy-icon" aria-hidden="true">
+            <path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+            <path stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+          </svg>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" class="product-share-inline__copied-icon" aria-hidden="true">
+            <path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M20 6L9 17l-5-5"/>
+          </svg>
+          <span class="product-share-inline__copy-text">Copy link</span>
+        </button>
+      {% endif %}
+    </div>
+  </div>
+
+  {%- style -%}
+    #ProductShare-{{ section.id }}-{{ block.id }} {
+      --share-copy-color: {{ copy_color }};
+      margin-top: 18px;
+      margin-bottom: 18px;
+      text-align: center;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__heading {
+      margin: 0 0 12px;
+      font-family: var(--heading-font);
+      font-size: 1.5rem;
+      font-weight: 600;
+      line-height: 1.4;
+      color: var(--color-heading, #29231f);
+      text-align: center;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__list {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      height: 36px;
+      border-radius: 999px;
+      font-family: var(--body-font);
+      font-size: 1.35rem;
+      font-weight: 500;
+      line-height: 1;
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn:active {
+      transform: scale(0.97);
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--whatsapp {
+      padding: 0 15px;
+      gap: 6px;
+      background-color: #25d366;
+      border: 1px solid #25d366;
+      color: #ffffff;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--whatsapp:hover {
+      background-color: #1eb956;
+      border-color: #1eb956;
+      color: #ffffff;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--circle {
+      width: 36px;
+      padding: 0;
+      flex: 0 0 36px;
+      color: #ffffff;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--facebook {
+      background-color: #0479f1;
+      border: 1px solid #0479f1;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--facebook:hover {
+      background-color: #0366cc;
+      border-color: #0366cc;
+      color: #ffffff;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--instagram {
+      background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+      border: 1px solid transparent;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--instagram:hover {
+      filter: brightness(0.93);
+      color: #ffffff;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--twitter {
+      background-color: #111111;
+      border: 1px solid #111111;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--twitter:hover {
+      background-color: #2b2b2b;
+      border-color: #2b2b2b;
+      color: #ffffff;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--pinterest {
+      background-color: #e31126;
+      border: 1px solid #e31126;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--pinterest:hover {
+      background-color: #c50e20;
+      border-color: #c50e20;
+      color: #ffffff;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--copy {
+      padding: 0 15px;
+      gap: 6px;
+      background-color: transparent;
+      border: 1px solid var(--share-copy-color);
+      color: var(--share-copy-color);
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--copy:hover {
+      background-color: color-mix(in srgb, var(--share-copy-color) 8%, transparent);
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__copied-icon {
+      display: none;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--copy.is-copied {
+      background-color: var(--share-copy-color);
+      color: #ffffff;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--copy.is-copied .product-share-inline__copy-icon {
+      display: none;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--copy.is-copied .product-share-inline__copied-icon {
+      display: block;
+    }
+    #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn:focus-visible {
+      outline: 2px solid var(--share-copy-color);
+      outline-offset: 2px;
+    }
+    @media screen and (min-width: 768px) {
+      #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__list {
+        gap: 10px;
+      }
+      #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn {
+        height: 38px;
+      }
+      #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--circle {
+        width: 38px;
+        flex-basis: 38px;
+      }
+      #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--whatsapp,
+      #ProductShare-{{ section.id }}-{{ block.id }} .product-share-inline__btn--copy {
+        padding: 0 16px;
+      }
+    }
+  {%- endstyle -%}
+
+  <script>
+    (function () {
+      const root = document.getElementById('ProductShare-{{ section.id }}-{{ block.id }}');
+      if (!root || root.dataset.bound === '1') return;
+      root.dataset.bound = '1';
+
+      function getActiveUrl() {
+        if (window.location && window.location.href) return window.location.href;
+        return root.dataset.defaultUrl || '';
+      }
+
+      function copyToClipboard(text) {
+        if (navigator.clipboard && window.isSecureContext) {
+          return navigator.clipboard.writeText(text);
+        }
+        return new Promise(function (resolve, reject) {
+          const area = document.createElement('textarea');
+          area.value = text;
+          area.setAttribute('readonly', '');
+          area.style.position = 'fixed';
+          area.style.opacity = '0';
+          document.body.appendChild(area);
+          area.select();
+          try {
+            document.execCommand('copy');
+            resolve();
+          } catch (err) {
+            reject(err);
+          } finally {
+            area.remove();
+          }
+        });
+      }
+
+      root.querySelectorAll('[data-share-platform]').forEach(function (link) {
+        link.addEventListener('click', function (e) {
+          const platform = link.dataset.sharePlatform;
+          const url = getActiveUrl();
+          const title = root.dataset.shareTitle || document.title;
+          const media = root.dataset.shareMedia || '';
+
+          if (platform === 'whatsapp') {
+            link.href = 'https://api.whatsapp.com/send?text=' + encodeURIComponent(title + ' ' + url);
+            return;
+          }
+
+          if (platform === 'instagram') {
+            copyToClipboard(url).catch(function () {});
+            return;
+          }
+
+          e.preventDefault();
+          if (platform === 'facebook') {
+            window.open(
+              'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url),
+              'facebook-share-dialog',
+              'width=560,height=520,noopener,noreferrer'
+            );
+          } else if (platform === 'twitter') {
+            window.open(
+              'https://twitter.com/intent/tweet?text=' + encodeURIComponent(title) + '&url=' + encodeURIComponent(url),
+              'twitter-share-dialog',
+              'width=560,height=520,noopener,noreferrer'
+            );
+          } else if (platform === 'pinterest') {
+            let pinUrl = 'https://pinterest.com/pin/create/button/?url=' + encodeURIComponent(url) + '&description=' + encodeURIComponent(title);
+            if (media) pinUrl += '&media=' + encodeURIComponent(media);
+            window.open(pinUrl, 'pinterest-share-dialog', 'width=560,height=520,noopener,noreferrer');
+          }
+        });
+      });
+
+      const copyBtn = root.querySelector('[data-share-copy]');
+      if (copyBtn) {
+        let resetTimer = null;
+        const textEl = copyBtn.querySelector('.product-share-inline__copy-text');
+        copyBtn.addEventListener('click', function () {
+          copyToClipboard(getActiveUrl()).then(function () {
+            copyBtn.classList.add('is-copied');
+            if (textEl) textEl.textContent = copyBtn.dataset.copiedLabel || 'Copied!';
+            clearTimeout(resetTimer);
+            resetTimer = setTimeout(function () {
+              copyBtn.classList.remove('is-copied');
+              if (textEl) textEl.textContent = copyBtn.dataset.copyLabel || 'Copy link';
+            }, 2000);
+          });
+        });
+      }
+    })();
+  </script>
+{% endif %}
+
+{% schema %}
+{
+  "name": "Product Share Inline",
+  "tag": null,
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Heading",
+      "default": "Share this with family & friends"
+    },
+    {
+      "type": "checkbox",
+      "id": "show_whatsapp",
+      "label": "Show WhatsApp button",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_facebook",
+      "label": "Show Facebook button",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_instagram",
+      "label": "Show Instagram button",
+      "default": true
+    },
+    {
+      "type": "url",
+      "id": "instagram_url",
+      "label": "Instagram link override",
+      "info": "Optional. Uses Theme Settings > Social media Instagram link by default, and copies the product link when clicked."
+    },
+    {
+      "type": "checkbox",
+      "id": "show_twitter",
+      "label": "Show X (Twitter) button",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_pinterest",
+      "label": "Show Pinterest button",
+      "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_copy_link",
+      "label": "Show Copy link button",
+      "default": true
+    },
+    {
+      "type": "color",
+      "id": "copy_button_color",
+      "label": "Copy link border & text color",
+      "default": "#CB2828"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Product Share Inline"
+    }
+  ]
+}
+{% endschema %}
