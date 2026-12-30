@@ -204,16 +204,6 @@
     outline-offset: 2px;
     border-radius: 2px;
   }
-  #shopify-section-{{ section.id }} .testimonial-card__divider {
-    width: 36px;
-    height: 2px;
-    border-radius: 99px;
-    background: var(--tc-accent);
-    opacity: 0.35;
-    margin-top: auto;
-    margin-bottom: 14px;
-    transition: width 0.35s ease, opacity 0.35s ease;
-  }
   #shopify-section-{{ section.id }} .testimonial-card__footer {
     display: flex;
     flex-direction: column;
@@ -253,10 +243,6 @@
       background: var(--tc-accent);
       color: #fff;
       transform: translateX(-50%) scale(1.08);
-    }
-    #shopify-section-{{ section.id }} slide-section[data-centered-slides="true"]:not([data-desktop="1"]) .swiper-slide-active .testimonial-card__divider {
-      width: 52px;
-      opacity: 0.85;
     }
   }
   #shopify-section-{{ section.id }} .sec__product-testimonials .swiper-arrow {
@@ -441,8 +427,6 @@
                   See more
                 </button>
               </div>
-
-              <span class="testimonial-card__divider" aria-hidden="true"></span>
 
               <div class="testimonial-card__footer">
                 <span class="testimonial-card__name">{{ block_st.author_name }}</span>
