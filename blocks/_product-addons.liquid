@@ -131,28 +131,29 @@
           <h6 class="share-title mb-15 mt-0">
             {{ 'products.product.addons.share.share_popup' | t }}
           </h6>
-          <div class="flex flex-wrap gap-10">
+          <div class="product-share__buttons flex flex-wrap gap-10">
             <button
-              class="no-js-hidden relative w-40 h-40 btn-reset inline-flex heading-color content-center tooltip"
+              type="button"
+              class="no-js-hidden relative w-40 h-40 inline-flex content-center tooltip product-share__btn"
               tabindex="0"
               aria-label="{{ 'general.social.links.facebook' | t }}"
               onclick="window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(location.href), 'facebook-share-dialog', 'width=436,height=436'); return false;"
             >
-              <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-                <circle cx="20" cy="20" r="19.5" stroke="currentColor"/><path fill="currentColor" d="M18.333 16.667V18H17v2h1.333v6H21v-6h1.773L23 18h-2v-1.167c0-.54.053-.826.887-.826H23V14h-1.787c-2.133 0-2.88 1-2.88 2.667Z"/>
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path fill="currentColor" d="M18.333 16.667V18H17v2h1.333v6H21v-6h1.773L23 18h-2v-1.167c0-.54.053-.826.887-.826H23V14h-1.787c-2.133 0-2.88 1-2.88 2.667Z"/>
               </svg>
               <span class="tooltip-content invisible rounded-3 absolute pointer-none tooltip-top">
                 {{- 'general.social.links.facebook' | t -}}
               </span>
             </button>
             <button
+              type="button"
               tabindex="0"
               aria-label="{{ 'general.social.links.twitter' | t }}"
-              class="no-js-hidden relative w-40 h-40 btn-reset inline-flex heading-color content-center tooltip"
+              class="no-js-hidden relative w-40 h-40 inline-flex content-center tooltip product-share__btn"
               onclick="window.open('http://twitter.com/home/?status='+encodeURIComponent(location.href), 'twitter-share-dialog', 'width=436,height=436'); return false;"
             >
-              <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-                <circle cx="20" cy="20" r="19.5" stroke="currentColor"/>
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
                 <path fill-rule="evenodd" clip-rule="evenodd" d="M17.9184 14H14.066L18.5298 20.6281L14 26H15.5877L19.2347 21.6747L22.1476 26H26L21.3764 19.1347L25.7059 14H24.1183L20.6714 18.0879L17.9184 14ZM19.4993 19.9239L16.2821 15.2286H17.2134L19.9508 19.2237L20.3878 19.8614L23.7755 24.8054H22.8442L19.9793 20.6242L19.4993 19.9239Z" fill="currentColor"/>
               </svg>
               <span class="tooltip-content invisible rounded-3 absolute pointer-none tooltip-top">
@@ -160,20 +161,74 @@
               </span>
             </button>
             <button
+              type="button"
               tabindex="0"
               aria-label="{{ 'general.social.links.pinterest' | t }}"
-              class="no-js-hidden relative w-40 h-40 btn-reset inline-flex heading-color content-center tooltip"
+              class="no-js-hidden relative w-40 h-40 inline-flex content-center tooltip product-share__btn"
               onclick="window.open('http://pinterest.com/pin/create/button/?url='+encodeURIComponent(location.href), 'pinterest-share-dialog', 'width=436,height=436'); return false;"
             >
-              <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
-                <circle cx="20" cy="20" r="19.5" stroke="currentColor"/>
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
                 <path d="M20.1674 14C16.7934 14.0005 15 16.108 15 18.4061C15 19.4716 15.6108 20.8011 16.5888 21.2226C16.8678 21.3451 16.8309 21.1956 17.0709 20.3006C17.0899 20.2261 17.0801 20.1616 17.0186 20.0921C15.6205 18.5156 16.7457 15.2745 19.9679 15.2745C24.6313 15.2745 23.7599 21.5656 20.7793 21.5656C20.011 21.5656 19.4387 20.9776 19.6197 20.2501C19.8392 19.3836 20.269 18.4521 20.269 17.8276C20.269 16.2535 17.8637 16.487 17.8637 18.5726C17.8637 19.2171 18.0976 19.6521 18.0976 19.6521C18.0976 19.6521 17.3237 22.7001 17.1801 23.2696C16.937 24.2336 17.2129 25.7942 17.237 25.9287C17.2519 26.0027 17.337 26.0262 17.3847 25.9652C17.4612 25.8677 18.3966 24.5667 18.6586 23.6261C18.754 23.2836 19.1453 21.8936 19.1453 21.8936C19.4033 22.3476 20.1469 22.7276 20.9393 22.7276C23.2963 22.7276 25 20.7076 25 18.2011C24.9918 15.798 22.8825 14 20.1674 14Z" fill="currentColor"/>
               </svg>
               <span class="tooltip-content invisible rounded-3 absolute pointer-none tooltip-top">
                 {{- 'general.social.links.pinterest' | t -}}
               </span>
             </button>
+            <button
+              type="button"
+              tabindex="0"
+              aria-label="{{ 'general.social.links.whatsapp' | t }}"
+              class="no-js-hidden relative w-40 h-40 inline-flex content-center tooltip product-share__btn"
+              onclick="window.open('https://api.whatsapp.com/send?text='+encodeURIComponent(location.href), 'whatsapp-share-dialog', 'width=520,height=520'); return false;"
+            >
+              <svg width="40" height="40" viewBox="0 0 40 40" fill="none" aria-hidden="true">
+                <path fill-rule="evenodd" clip-rule="evenodd" d="M24.2516 15.7439C23.1236 14.6199 21.6233 14.0007 20.0251 14C16.7317 14 14.0514 16.6674 14.0501 19.9459C14.0497 20.9939 14.3248 22.0169 14.8477 22.9187L14 26L17.1674 25.1731C18.0402 25.6469 19.0227 25.8966 20.0227 25.8969H20.0252C23.3181 25.8969 25.9987 23.2292 26 19.9506C26.0007 18.3617 25.3797 16.8678 24.2516 15.7439ZM20.0251 24.8927H20.023C19.132 24.8923 18.258 24.654 17.4954 24.2037L17.3142 24.0966L15.4346 24.5873L15.9363 22.7635L15.8181 22.5765C15.321 21.7896 15.0585 20.8801 15.0589 19.9462C15.06 17.2213 17.2878 15.0043 20.0271 15.0043C21.3535 15.0047 22.6005 15.5195 23.538 16.4537C24.4756 17.3879 24.9917 18.6296 24.9912 19.9503C24.9901 22.6755 22.7624 24.8927 20.0251 24.8927ZM22.7491 21.1911C22.5999 21.1167 21.8658 20.7573 21.729 20.7077C21.5922 20.6581 21.4926 20.6334 21.3931 20.7821C21.2936 20.9308 21.0075 21.2655 20.9204 21.3646C20.8332 21.4637 20.7462 21.4762 20.5969 21.4018C20.4476 21.3274 19.9666 21.1705 19.3963 20.6643C18.9525 20.2703 18.6529 19.7838 18.5658 19.6351C18.4788 19.4863 18.5651 19.4136 18.6313 19.3319C18.7929 19.1322 18.9547 18.9228 19.0045 18.8237C19.0543 18.7245 19.0294 18.6377 18.992 18.5634C18.9547 18.489 18.6562 17.7577 18.5318 17.4601C18.4105 17.1705 18.2875 17.2096 18.1958 17.2051C18.1088 17.2008 18.0093 17.1999 17.9097 17.1999C17.8102 17.1999 17.6484 17.237 17.5116 17.3858C17.3747 17.5346 16.9891 17.894 16.9891 18.6253C16.9891 19.3566 17.5241 20.0631 17.5987 20.1623C17.6733 20.2615 18.6515 21.7622 20.149 22.4057C20.5052 22.5589 20.7833 22.6503 21.0001 22.7188C21.3578 22.8318 21.6832 22.8159 21.9405 22.7776C22.2273 22.7349 22.8237 22.4182 22.9482 22.0711C23.0726 21.724 23.0726 21.4266 23.0352 21.3646C22.9979 21.3026 22.8984 21.2655 22.7491 21.1911Z" fill="currentColor"/>
+              </svg>
+              <span class="tooltip-content invisible rounded-3 absolute pointer-none tooltip-top">
+                {{- 'general.social.links.whatsapp' | t -}}
+              </span>
+            </button>
           </div>
+          {%- style -%}
+            .share__content .copy__url {
+              border-color: rgba(203, 40, 40, 0.35);
+            }
+            .share__content copy-button {
+              background-color: #cb2828;
+              border: 1px solid #cb2828;
+              color: #ffffff;
+              transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+            }
+            .share__content copy-button:hover {
+              background-color: #a91f1f;
+              border-color: #a91f1f;
+            }
+            .share__content .product-share__buttons .product-share__btn {
+              padding: 0;
+              border-radius: 50%;
+              border: 1px solid rgba(203, 40, 40, 0.45);
+              background-color: rgba(203, 40, 40, 0.06);
+              color: #cb2828;
+              overflow: unset;
+              cursor: pointer;
+              transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+            }
+            .share__content .product-share__buttons .product-share__btn svg {
+              display: block;
+              width: 100%;
+              height: 100%;
+            }
+            .share__content .product-share__buttons .product-share__btn:hover,
+            .share__content .product-share__buttons .product-share__btn:focus-visible {
+              color: #ffffff;
+              background-color: #cb2828;
+              border-color: #cb2828;
+            }
+            .share__content .product-share__buttons .product-share__btn:focus-visible {
+              outline: 2px solid #cb2828;
+              outline-offset: 2px;
+            }
+          {%- endstyle -%}
         </div>
       </product-addons>
     {% endif %}
