@@ -76,10 +76,13 @@
   font-size: 1.45rem;
   font-weight: 400;
   line-height: 1.4;
-  letter-spacing: 0;
+  letter-spacing: 0.6px;
   color: var(--color-heading, #29231f);
   padding-block: 14px;
   padding-inline-end: 36px;
+}
+.product-collapsible-row__label {
+  letter-spacing: 0.6px;
 }
 .product-collapsible-row__title-wrap {
   display: inline-flex;
@@ -106,10 +109,13 @@
 .product-collapsible-row__icon img {
   object-fit: contain;
 }
+.product-collapsible-row__content,
+.product-collapsible-row__content :is(p, ul, ol, li, span, strong, em, a, h1, h2, h3, h4, h5, h6) {
+  letter-spacing: 0.6px;
+}
 .product-collapsible-row__content {
   font-size: 1.4rem;
   line-height: 1.65;
-  letter-spacing: 0.6px;
   color: var(--color-text, #514943);
 }
 .product-collapsible-row .icon_plus-animation::before,
