@@ -4,6 +4,25 @@
   assign section_st = section.settings
   assign enable_skeleton_loading = section_st.enable_skeleton_loading
 %}
+{%- style -%}
+  #shopify-section-{{ section.id }} .product-detail__title {
+    --size: 20px;
+    font-size: 20px;
+    line-height: 1.35;
+  }
+  @media screen and (min-width: 768px) {
+    #shopify-section-{{ section.id }} .product-detail__title {
+      --size: 22px;
+      font-size: 22px;
+    }
+  }
+  @media screen and (min-width: 1025px) {
+    #shopify-section-{{ section.id }} .product-detail__title {
+      --size: 24px;
+      font-size: 24px;
+    }
+  }
+{%- endstyle -%}
 {% if block_st.show_vendor and product.vendor != blank %}
   <p class="product-detail__meta-value heading-color mt-0 mb-2 no-underline {% if enable_skeleton_loading %} skeleton-loading{% endif %}">
     {{- product.vendor | link_to_vendor -}}
