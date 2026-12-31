@@ -1,0 +1,261 @@
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #FFFCF6;
+}
+
+.ang-policy,
+.ang-policy *,
+.ang-policy *::before,
+.ang-policy *::after {
+  box-sizing: border-box;
+}
+
+.ang-policy {
+  --bg: #FFFCF6;
+  --primary: #CB2828;
+  --text: #514943;
+  --heading: #29231F;
+  --border: #E5DACE;
+  --surface: #FFFFFF;
+
+  background-color: var(--bg);
+  max-width: 1080px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 24px 60px;
+  color: var(--text);
+  font-family: var(--body-font, 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: 14px;
+  line-height: 1.8;
+  letter-spacing: 0.6px;
+}
+
+/* Top Intro & Acceptance Notice */
+.ang-policy__intro {
+  margin-bottom: 28px;
+}
+
+.ang-policy__lead {
+  margin: 0 0 18px;
+  padding-left: 16px;
+  border-left: 3px solid var(--primary);
+  color: var(--text);
+  font-size: 14.5px;
+  line-height: 1.8;
+  letter-spacing: 0.6px;
+}
+
+.ang-policy__notice {
+  margin: 0;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--primary);
+  border-radius: 8px;
+}
+
+.ang-policy__notice p {
+  margin: 0;
+  color: var(--heading);
+  font-size: 13.5px;
+  font-weight: 500;
+  line-height: 1.75;
+  letter-spacing: 0.6px;
+}
+
+/* Editorial Split Rows */
+.ang-policy__rows {
+  border-top: 1px solid var(--border);
+}
+
+.ang-policy__row {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 28px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--border);
+  align-items: start;
+}
+
+.ang-policy__row-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ang-policy__step {
+  display: inline-block;
+  color: var(--primary);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  line-height: 1.3;
+}
+
+.ang-policy h2 {
+  margin: 0;
+  color: var(--heading);
+  font-family: var(--heading-font, 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0.6px;
+  text-transform: none;
+}
+
+.ang-policy p {
+  margin: 0 0 12px;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.8;
+  letter-spacing: 0.6px;
+}
+
+.ang-policy p:last-child {
+  margin-bottom: 0;
+}
+
+.ang-policy strong {
+  color: var(--heading);
+  font-weight: 600;
+  letter-spacing: 0.6px;
+}
+
+/* Footer Meta */
+.ang-policy__meta {
+  padding-top: 18px;
+  text-align: right;
+}
+
+.ang-policy__meta p {
+  margin: 0;
+  color: var(--text);
+  font-size: 12.5px;
+  letter-spacing: 0.6px;
+}
+
+/* Tablet */
+@media (max-width: 960px) {
+  .ang-policy__row {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .ang-policy h2 {
+    font-size: 17px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .ang-policy {
+    padding: 16px 14px 40px;
+    font-size: 13px;
+  }
+
+  .ang-policy__intro {
+    margin-bottom: 22px;
+  }
+
+  .ang-policy__lead {
+    font-size: 13.5px;
+    margin-bottom: 14px;
+  }
+
+  .ang-policy__row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 22px 0;
+  }
+
+  .ang-policy h2 {
+    font-size: 16px;
+  }
+
+  .ang-policy p,
+  .ang-policy__notice p {
+    font-size: 13px;
+  }
+
+  .ang-policy__meta {
+    text-align: left;
+  }
+}
+</style>
+
+<div class="ang-policy">
+  <div class="ang-policy__intro">
+    <p class="ang-policy__lead">Please read these Terms and Conditions carefully before using this website.</p>
+    <div class="ang-policy__notice">
+      <p>PLEASE READ THESE TERMS AND CONDITIONS CAREFULLY BEFORE USING THIS WEB SITE. YOUR USE OF THIS WEB SITE CONFIRMS YOUR UNCONDITIONAL ACCEPTANCE OF THE FOLLOWING TERMS AND CONDITIONS. IF YOU DO NOT ACCEPT THESE TERMS AND CONDITIONS, DO NOT USE THIS WEB SITE.</p>
+    </div>
+  </div>
+
+  <div class="ang-policy__rows">
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">01</span>
+        <h2>Use of This Website</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>The Website design and all text, graphics, information, content, and other material displayed on or that can be downloaded from this Web Site are either the property of angaluma.com and are protected by copyright, trademark and other laws and may not be used except as permitted in these Terms and Conditions or with the prior written permission of the owner of such material.</p>
+        <p>You may not modify the information or materials located on this Website in any way or reproduce or publicly display, perform, or distribute or otherwise use any such materials for any public or commercial purpose.</p>
+        <p>Any unauthorized use of any such information or materials may violate copyright laws, trademark laws, laws of privacy and publicity, and other laws and regulations.</p>
+        <p>You are responsible for maintaining the confidentiality of your account information and password and for restricting access to such information and to your computer. You agree to accept responsibility for all activities that occur under your account or password.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">02</span>
+        <h2>Linking to This Web Site</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>Creating or maintaining any link from another Website to any page on this Website without our prior written permission is prohibited.</p>
+        <p>Running or displaying this Website or any material displayed on this Website in frames or through similar means on another Website without our prior written permission is prohibited.</p>
+        <p>Any permitted links to this Website must comply will all applicable laws, rule and regulations.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">03</span>
+        <h2>Products, Content and Specifications</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>All features, content, specifications, products and prices of products and services described or depicted on this Website are subject to change at any time without notice.</p>
+        <p>Certain weights, measures and similar descriptions are approximate and are provided for convenience purposes only.</p>
+        <p>We make all reasonable efforts to accurately display the attributes of our products, including the applicable colors; however, the actual color you see will depend on your computer system and we cannot guarantee that your computer will accurately display such colors.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">04</span>
+        <h2>Limitations of Liability</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>We assume no responsibility, and shall not be liable for, any damages to, or viruses that may infect, your computer, telecommunication equipment, or other property caused by or arising from your access to, use of, or browsing this Website or your downloading of any materials, from this Web Site.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">05</span>
+        <h2>Revisions to the Terms and Conditions</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>We may revise these Terms and Conditions at any time and from time to time by updating this posting.</p>
+        <p>You should visit this page from time to time to review the current Terms and Conditions because they are binding on you.</p>
+        <p>Certain provisions of these Terms and Conditions may be superseded by expressly designated legal notices or terms located on particular pages at this Web Site.</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="ang-policy__meta">
+    <p>Last updated on 31-Dec-2026</p>
+  </div>
+</div>

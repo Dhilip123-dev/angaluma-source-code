@@ -1,0 +1,262 @@
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #FFFCF6;
+}
+
+.ang-policy,
+.ang-policy *,
+.ang-policy *::before,
+.ang-policy *::after {
+  box-sizing: border-box;
+}
+
+.ang-policy {
+  --bg: #FFFCF6;
+  --primary: #CB2828;
+  --text: #514943;
+  --heading: #29231F;
+  --border: #E5DACE;
+  --surface: #FFFFFF;
+
+  background-color: var(--bg);
+  max-width: 1080px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 24px 60px;
+  color: var(--text);
+  font-family: var(--body-font, 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: 14px;
+  line-height: 1.8;
+  letter-spacing: 0.6px;
+}
+
+/* Top Intro */
+.ang-policy__intro {
+  margin-bottom: 28px;
+}
+
+.ang-policy__lead {
+  margin: 0;
+  padding-left: 16px;
+  border-left: 3px solid var(--primary);
+  color: var(--text);
+  font-size: 14.5px;
+  line-height: 1.8;
+  letter-spacing: 0.6px;
+}
+
+/* Editorial Split Rows */
+.ang-policy__rows {
+  border-top: 1px solid var(--border);
+}
+
+.ang-policy__row {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 28px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--border);
+  align-items: start;
+}
+
+.ang-policy__row-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ang-policy__step {
+  display: inline-block;
+  color: var(--primary);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  line-height: 1.3;
+}
+
+.ang-policy h2 {
+  margin: 0;
+  color: var(--heading);
+  font-family: var(--heading-font, 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0.6px;
+  text-transform: none;
+}
+
+.ang-policy p {
+  margin: 0 0 12px;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.8;
+  letter-spacing: 0.6px;
+}
+
+.ang-policy p:last-child {
+  margin-bottom: 0;
+}
+
+.ang-policy strong {
+  color: var(--heading);
+  font-weight: 600;
+  letter-spacing: 0.6px;
+}
+
+/* Highlight Notice */
+.ang-policy__notice {
+  margin: 14px 0;
+  padding: 15px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--primary);
+  border-radius: 8px;
+}
+
+.ang-policy__notice p {
+  margin: 0;
+  color: var(--heading);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.75;
+  letter-spacing: 0.6px;
+}
+
+/* Footer Meta */
+.ang-policy__meta {
+  padding-top: 18px;
+  text-align: right;
+}
+
+.ang-policy__meta p {
+  margin: 0;
+  color: var(--text);
+  font-size: 12.5px;
+  letter-spacing: 0.6px;
+}
+
+/* Tablet */
+@media (max-width: 960px) {
+  .ang-policy__row {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .ang-policy h2 {
+    font-size: 17px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .ang-policy {
+    padding: 16px 14px 40px;
+    font-size: 13px;
+  }
+
+  .ang-policy__intro {
+    margin-bottom: 22px;
+  }
+
+  .ang-policy__lead {
+    font-size: 13.5px;
+  }
+
+  .ang-policy__row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 22px 0;
+  }
+
+  .ang-policy h2 {
+    font-size: 16px;
+  }
+
+  .ang-policy p,
+  .ang-policy__notice p {
+    font-size: 13px;
+  }
+
+  .ang-policy__meta {
+    text-align: left;
+  }
+}
+</style>
+
+<div class="ang-policy">
+  <div class="ang-policy__intro">
+    <p class="ang-policy__lead">We are committed to protecting the confidentiality, accuracy and security of your personal information.</p>
+  </div>
+
+  <div class="ang-policy__rows">
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">01</span>
+        <h2>General Privacy Policy</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>The principles for the protection of personal information were created to ensure we preserve the confidentiality, accuracy and security of your personal information.</p>
+        <p>These principles guide us in the collection, use, retention and disclosure of your personal information.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">02</span>
+        <h2>The Information We Collect</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>Personal information means any information about an identifiable individual.</p>
+        <p>This includes information such as your name, address, telephone number, birth date, purchase information or email address.</p>
+        <p>As a customer, you provide us with this information in a variety of ways, such as when making a purchase or entering in-store or online contests.</p>
+        <p>In every case, we adhere to strict guidelines when dealing with your personal information.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">03</span>
+        <h2>Using and Disclosing Your Personal Information</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>We use and disclose your personal information for the marketing purposes identified to you when your consent to the collection of your personal information was obtained.</p>
+        <div class="ang-policy__notice">
+          <p>We do not provide your personal information for marketing purposes of other organizations without your consent.</p>
+        </div>
+        <p>You can withdraw, at any time, your consent for the use of your personal information that is not required for a transaction subject to legal restrictions and upon reasonable notice to us.</p>
+        <p>Your information may be retained by us for audit or archival purposes.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">04</span>
+        <h2>Safeguarding Your Personal Information</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>Angaluma.com strives to ensure that our security measures protect against loss, theft and unauthorized access, use, disclosure or modification of your personal information.</p>
+        <p>We limit access to your personal information to our associates who may need it for use in accordance with our established privacy principles.</p>
+        <p>We keep your information for as long as necessary to accomplish the identified purpose and in order to serve you better.</p>
+        <p>Your information is then destroyed according to legislative requirements.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">05</span>
+        <h2>Unlawful Activities</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>This website reserves the right to co-operate with local, provincial, national and international authorities in investigations of improper or unlawful activities and this may require the disclosure of personal information.</p>
+        <p>We may also report to other organizations about improper or unlawful user activities on this website and this reporting may include disclosure of personal information relating to those individuals conducting such improper or unlawful activities.</p>
+      </div>
+    </section>
+  </div>
+
+  <div class="ang-policy__meta">
+    <p>Last updated on 31-Dec-2026</p>
+  </div>
+</div>

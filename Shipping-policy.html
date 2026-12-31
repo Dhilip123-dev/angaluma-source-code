@@ -1,0 +1,536 @@
+<style>
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #FFFCF6;
+}
+
+.ang-policy,
+.ang-policy *,
+.ang-policy *::before,
+.ang-policy *::after {
+  box-sizing: border-box;
+}
+
+.ang-policy {
+  --bg: #FFFCF6;
+  --primary: #CB2828;
+  --text: #514943;
+  --heading: #29231F;
+  --border: #E5DACE;
+  --surface: #FFFFFF;
+  --primary-border: rgba(203, 40, 40, 0.3);
+
+  background-color: var(--bg);
+  max-width: 1080px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 20px 24px 60px;
+  color: var(--text);
+  font-family: var(--body-font, 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: 14px;
+  line-height: 1.8;
+  letter-spacing: 0.6px;
+}
+
+/* Top Intro & Summary Strip */
+.ang-policy__intro {
+  margin-bottom: 28px;
+}
+
+.ang-policy__lead {
+  margin: 0 0 20px;
+  padding-left: 16px;
+  border-left: 3px solid var(--primary);
+  color: var(--text);
+  font-size: 14.5px;
+  line-height: 1.8;
+  letter-spacing: 0.6px;
+}
+
+.ang-policy__metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ang-policy__metric {
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--primary);
+  border-radius: 8px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.ang-policy__metric:hover {
+  border-color: var(--primary-border);
+  border-top-color: var(--primary);
+  transform: translateY(-1px);
+}
+
+.ang-policy__metric-label {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.ang-policy__metric-value {
+  display: block;
+  color: var(--primary);
+  font-size: 15.5px;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.6px;
+}
+
+/* Editorial Split Rows */
+.ang-policy__rows {
+  border-top: 1px solid var(--border);
+}
+
+.ang-policy__row {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 28px;
+  padding: 28px 0;
+  border-bottom: 1px solid var(--border);
+  align-items: start;
+}
+
+.ang-policy__row-head {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ang-policy__step {
+  display: inline-block;
+  color: var(--primary);
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  line-height: 1.3;
+}
+
+.ang-policy h2 {
+  margin: 0;
+  color: var(--heading);
+  font-family: var(--heading-font, 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif);
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.45;
+  letter-spacing: 0.6px;
+  text-transform: none;
+}
+
+.ang-policy p {
+  margin: 0 0 12px;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.8;
+  letter-spacing: 0.6px;
+}
+
+.ang-policy p:last-child {
+  margin-bottom: 0;
+}
+
+.ang-policy ul {
+  margin: 0 0 14px;
+  padding: 0;
+  list-style: none;
+}
+
+.ang-policy ul:last-child {
+  margin-bottom: 0;
+}
+
+.ang-policy li {
+  position: relative;
+  margin-bottom: 9px;
+  padding-left: 18px;
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.8;
+  letter-spacing: 0.6px;
+}
+
+.ang-policy li:last-child {
+  margin-bottom: 0;
+}
+
+.ang-policy li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  width: 6px;
+  height: 6px;
+  background: var(--primary);
+  border-radius: 50%;
+}
+
+.ang-policy strong {
+  color: var(--heading);
+  font-weight: 600;
+  letter-spacing: 0.6px;
+}
+
+.ang-policy__accent {
+  color: var(--primary) !important;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+}
+
+/* Highlight Notice */
+.ang-policy__notice {
+  margin: 14px 0;
+  padding: 15px 18px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--primary);
+  border-radius: 8px;
+}
+
+.ang-policy__notice p {
+  margin: 0;
+  color: var(--heading);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.75;
+  letter-spacing: 0.6px;
+}
+
+/* Contact Grid */
+.ang-policy__contact-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.ang-policy__contact-card {
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+}
+
+.ang-policy__contact-label {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--text);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.ang-policy__contact-value {
+  display: block;
+  color: var(--heading);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.6px;
+  word-break: break-word;
+}
+
+.ang-policy__contact-value a {
+  color: var(--primary);
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-decoration: none;
+}
+
+.ang-policy__contact-value a:hover {
+  text-decoration: underline;
+}
+
+/* Footer Meta */
+.ang-policy__meta {
+  padding-top: 18px;
+  text-align: right;
+}
+
+.ang-policy__meta p {
+  margin: 0;
+  color: var(--text);
+  font-size: 12.5px;
+  letter-spacing: 0.6px;
+}
+
+/* Tablet */
+@media (max-width: 960px) {
+  .ang-policy__row {
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .ang-policy h2 {
+    font-size: 17px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 767px) {
+  .ang-policy {
+    padding: 16px 14px 40px;
+    font-size: 13px;
+  }
+
+  .ang-policy__lead {
+    font-size: 13.5px;
+    margin-bottom: 16px;
+  }
+
+  .ang-policy__metrics {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .ang-policy__metric {
+    padding: 14px 16px;
+  }
+
+  .ang-policy__row {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding: 22px 0;
+  }
+
+  .ang-policy h2 {
+    font-size: 16px;
+  }
+
+  .ang-policy p,
+  .ang-policy li,
+  .ang-policy__notice p {
+    font-size: 13px;
+  }
+
+  .ang-policy__contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ang-policy__meta {
+    text-align: left;
+  }
+}
+</style>
+
+<div class="ang-policy">
+  <div class="ang-policy__intro">
+    <p class="ang-policy__lead">We carefully process and ship your orders across India and worldwide, with clear delivery timelines and tracking information.</p>
+    <div class="ang-policy__metrics">
+      <div class="ang-policy__metric">
+        <span class="ang-policy__metric-label">Order Processing</span>
+        <strong class="ang-policy__metric-value">1&ndash;3 Business Days</strong>
+      </div>
+      <div class="ang-policy__metric">
+        <span class="ang-policy__metric-label">India Delivery</span>
+        <strong class="ang-policy__metric-value">3&ndash;5 Business Days</strong>
+      </div>
+      <div class="ang-policy__metric">
+        <span class="ang-policy__metric-label">International Standard</span>
+        <strong class="ang-policy__metric-value">9&ndash;12 Business Days</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="ang-policy__rows">
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">01</span>
+        <h2>Shipping Availability</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>We ship both <strong>Domestic (India)</strong> and <strong>Worldwide</strong>.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">02</span>
+        <h2>Order Processing</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>Order handling time takes <strong class="ang-policy__accent">1&ndash;3 business days</strong>. Orders are processed and shipped only on business days (Monday&ndash;Saturday).</p>
+        <p>We do not process or dispatch shipments on <strong>Public National Holidays in India</strong>. Orders placed on these days will be handled on the next business day.</p>
+        <div class="ang-policy__notice">
+          <p>The best way to find out when your order will arrive is to add your purchases to your cart, enter your zip code, and click the "Quote Shipping" button.</p>
+        </div>
+        <p>We guarantee that your order will be shipped on or before the date used to calculate the scheduled delivery dates. This is usually the same day you place your order if placed before <strong class="ang-policy__accent">12 PM IST</strong>, but the daily cut-off time may vary depending on order volume.</p>
+        <p>The only exceptions to our shipping timeline are orders affected by the following circumstances:</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">03</span>
+        <h2>Payment Problems</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>Payment processing issues may postpone the shipment of your order until we contact you for a resolution.</p>
+        <p>This includes orders that require additional verification or have fraud-related concerns.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">04</span>
+        <h2>Address Problems</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>We want to ensure that your order is shipped to the correct address before the package leaves our facility.</p>
+        <p>If we cannot validate your shipping address, we may place your order on hold until the address can be verified. We will attempt to contact you immediately.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">05</span>
+        <h2>Inventory Problems</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>We make every effort to keep our inventory figures accurate on our website. However, occasional inventory inaccuracies may occur.</p>
+        <p>If an item becomes unavailable after your order is placed, we will attempt to contact you by phone and email.</p>
+        <p>If we are unable to reach you, your order may be placed on hold for up to one business day while we wait for a response and resolution.</p>
+        <p>At the end of this period, if we have not heard from you, we may remove the oversold item(s) from your order and ship the remaining items.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">06</span>
+        <h2>Domestic (India) Shipping Rates</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>Shipping rates are calculated based on the delivery location and item weight.</p>
+        <ul>
+          <li>Standard Shipping: <strong class="ang-policy__accent">3&ndash;7 business days</strong></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">07</span>
+        <h2>Shipment Confirmation &amp; Order Tracking</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>You will receive a Shipment Confirmation email once your order has shipped, containing your tracking number(s).</p>
+        <p>The tracking number will generally become active within <strong class="ang-policy__accent">24 hours</strong>.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">08</span>
+        <h2>Delivery Time</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>We strive to deliver all domestic orders within <strong class="ang-policy__accent">3&ndash;7 business days</strong>.</p>
+        <p>However, unforeseen delays beyond our control may occasionally occur. In such cases, we will work diligently to ensure your order reaches you as soon as possible.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">09</span>
+        <h2>International Shipping (Outside India)</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>We ship to countries worldwide.</p>
+        <p>Please note that the buyer is responsible for paying all duties and taxes incurred on international shipments.</p>
+        <p>Please refer to the Duties &amp; Taxes section below for additional information.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">10</span>
+        <h2>International Shipping Rates</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>International shipping rates are calculated based on the delivery location and item weight.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">11</span>
+        <h2>International Standard Delivery Time</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>Orders are usually packed within <strong class="ang-policy__accent">1&ndash;3 business days</strong>.</p>
+        <p>International orders are usually delivered within <strong class="ang-policy__accent">9&ndash;12 business days</strong> from the date of order.</p>
+        <p>Delivery times may vary depending on the destination country's import regulations. Customs authorities may hold packages for inspection, which can result in additional delivery delays.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">12</span>
+        <h2>Identity &amp; Credit Card Verification</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>To provide a secure shopping experience for our customers, Angaluma.com reserves the right to request identity verification via email.</p>
+        <p>If we do not receive the requested identity verification within <strong class="ang-policy__accent">3 days</strong> of our request, the order may be cancelled.</p>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">13</span>
+        <h2>Duties &amp; Taxes</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>All items entering a foreign country may be subject to customs inspection and the assessment of duties and taxes in accordance with that country's national laws.</p>
+        <p>The buyer is responsible for all duties and taxes incurred. Angaluma.com cannot determine these fees during the checkout process.</p>
+        <p>For more information regarding applicable customs charges, please contact your local customs office.</p>
+        <div class="ang-policy__notice">
+          <p>If the buyer refuses delivery of an international shipment, the buyer is responsible for applicable return duties, taxes, and return shipping charges.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ang-policy__row">
+      <div class="ang-policy__row-head">
+        <span class="ang-policy__step">14</span>
+        <h2>Contact Us</h2>
+      </div>
+      <div class="ang-policy__row-body">
+        <p>If you have any questions about this Shipping Policy, please contact us.</p>
+        <div class="ang-policy__contact-grid">
+          <div class="ang-policy__contact-card">
+            <span class="ang-policy__contact-label">Business</span>
+            <span class="ang-policy__contact-value">Angaluma (angaluma.com)</span>
+          </div>
+          <div class="ang-policy__contact-card">
+            <span class="ang-policy__contact-label">WhatsApp</span>
+            <span class="ang-policy__contact-value"><a href="tel:+919994892040">+91 99948 92040</a></span>
+          </div>
+          <div class="ang-policy__contact-card">
+            <span class="ang-policy__contact-label">Email</span>
+            <span class="ang-policy__contact-value"><a href="mailto:angaluma.com@gmail.com">angaluma.com@gmail.com</a></span>
+          </div>
+          <div class="ang-policy__contact-card">
+            <span class="ang-policy__contact-label">Address</span>
+            <span class="ang-policy__contact-value">10 LS Building, Municipal Colony, Erode 638011</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="ang-policy__meta">
+    <p>Last updated on 31-Dec-2026</p>
+  </div>
+</div>
