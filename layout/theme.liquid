@@ -139,6 +139,9 @@
     <noscript><link rel="stylesheet" href="{{ 'theme.css' | asset_url }}"></noscript>
     <link rel="stylesheet" href="{{ 'popup.css' | asset_url }}" media="print" onload="this.media='all'">
     <noscript><link rel="stylesheet" href="{{ 'popup.css' | asset_url }}"></noscript>
+    {% if request.page_type == 'policy' or request.page_type == 'page' %}
+      {{ 'store-policy.css' | asset_url | stylesheet_tag }}
+    {% endif %}
     <script src="{{ 'swiper-bundle.min.js' | asset_url }}" defer="defer"></script>
     <script src="{{ 'motion.min.js' | asset_url }}" type="module" defer="defer"></script>
     <script src="{{ 'utils.js' | asset_url }}" defer="defer"></script>
